@@ -32,21 +32,21 @@
       "usage_value": 34.416666666666664,
       "usage_fmt": "34.4",
       "ranks": {
-        "pts_pg": "#13 of 31",
-        "xfp_pg": "#14 of 31",
+        "pts_pg": "#14 of 31",
+        "xfp_pg": "#13 of 31",
         "att_pg": "#10 of 31"
       },
       "card": [
         {
           "stat": "Pts/game",
           "value_fmt": "17.9",
-          "pos_rank": "#13 of 31",
+          "pos_rank": "#14 of 31",
           "means": "Half-PPR fantasy points per game."
         },
         {
           "stat": "Expected pts/g",
           "value_fmt": "18.4",
-          "pos_rank": "#14 of 31",
+          "pos_rank": "#13 of 31",
           "means": "What his volume should score."
         },
         {
@@ -323,74 +323,78 @@
         }
       ],
       "role": {
-        "headline": "Backup QB \u00b7 playing up",
+        "headline": "Backup QB \u00b7 playing up \u00b7 goal line",
         "from_usage": true,
         "games": 4,
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.1161075588633721,
-            "role_avg": 0.1080047789725209,
-            "vs_role": 107.50224200071067,
-            "nfl_avg": 0.11056315622017181,
-            "vs_nfl": 105.01469280793626,
+            "him": 0.1162162946088409,
+            "role_avg": 0.10907777510233566,
+            "vs_role": 106.54443079702347,
+            "nfl_avg": 0.1112176414189837,
+            "vs_nfl": 104.49447868708712,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.34009681738593056,
-            "role_avg": 0.2556390977443609,
-            "vs_role": 133.0378726833199,
-            "nfl_avg": 0.21645021645021645,
-            "vs_nfl": 157.12472963229993,
+            "him": 0.35858727052464817,
+            "role_avg": 0.2789115646258503,
+            "vs_role": 128.56665552956898,
+            "nfl_avg": 0.23754789272030652,
+            "vs_nfl": 150.9536735595696,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.9474803321080013,
-            "role_avg": 0.6569629400227108,
-            "vs_role": 144.221275567728,
-            "nfl_avg": 0.7603199349284891,
-            "vs_nfl": 124.61600552366357,
+            "him": 0.9475505309581482,
+            "role_avg": 0.657864878803507,
+            "vs_role": 144.03421758606532,
+            "nfl_avg": 0.7606617397789681,
+            "vs_nfl": 124.56923773154226,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.21994353655209464,
-            "role_avg": 0.15221442069785113,
-            "vs_role": 144.49586021070058,
-            "nfl_avg": 0.18161029494069367,
-            "vs_nfl": 121.10741663842296,
+            "him": 0.21990684598815494,
+            "role_avg": 0.15203808319294249,
+            "vs_role": 144.63931757748108,
+            "nfl_avg": 0.18163245850014834,
+            "vs_nfl": 121.0724381556369,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "ATL",
+        "opponent": "CAR",
         "home": true,
-        "ease_rank": 9,
+        "ease_rank": 22,
         "out_reason": null,
-        "projection": 16.1,
-        "proj_source": "ffanalytics",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null,
+        "projection": 13.9,
+        "proj_source": "nflverse-est",
+        "matchup_mult": 1.0,
+        "matchup_pct": -0.0,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 28,
+        "matchup_def_pct": -12.5,
+        "matchup_vegas_pct": 3.9,
+        "matchup_baseline": 13.9,
+        "expected_pts": 13.9,
+        "delta_pts": 0.0,
         "ml": {
-          "proj": 16.9,
-          "week": 0.7,
-          "call": "normal",
-          "avg": 18.6,
+          "proj": 17.2,
+          "week": 1.8,
+          "call": "good",
+          "avg": 17.9,
           "why": [
             {
               "label": "Vegas line",
-              "pts": 0.7
+              "pts": 1.5
+            },
+            {
+              "label": "Game setting",
+              "pts": 0.3
             }
           ]
         }

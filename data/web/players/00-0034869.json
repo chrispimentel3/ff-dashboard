@@ -33,7 +33,7 @@
       "usage_fmt": "29.8",
       "ranks": {
         "pts_pg": "#20 of 31",
-        "xfp_pg": "#28 of 31",
+        "xfp_pg": "#27 of 31",
         "att_pg": "#20 of 31"
       },
       "card": [
@@ -46,7 +46,7 @@
         {
           "stat": "Expected pts/g",
           "value_fmt": "13.4",
-          "pos_rank": "#28 of 31",
+          "pos_rank": "#27 of 31",
           "means": "What his volume should score."
         },
         {
@@ -70,7 +70,7 @@
         {
           "stat": "Completion %",
           "value_fmt": "61.3%",
-          "pos_rank": "#22 of 31",
+          "pos_rank": "#24 of 31",
           "means": ""
         },
         {
@@ -261,71 +261,71 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.07520436395648619,
-            "role_avg": 0.1080047789725209,
-            "vs_role": 69.6305891942245,
-            "nfl_avg": 0.11056315622017181,
-            "vs_nfl": 68.01937148639888,
+            "him": 0.07529789815859177,
+            "role_avg": 0.10907777510233566,
+            "vs_role": 69.03138433832927,
+            "nfl_avg": 0.1112176414189837,
+            "vs_nfl": 67.7031963615614,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.9762763619615836,
-            "role_avg": 0.6569629400227108,
-            "vs_role": 148.6044801747621,
-            "nfl_avg": 0.7603199349284891,
-            "vs_nfl": 128.40336246785452,
+            "him": 0.9763387379310193,
+            "role_avg": 0.657864878803507,
+            "vs_role": 148.41022364755773,
+            "nfl_avg": 0.7606617397789681,
+            "vs_nfl": 128.3538643884892,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.20167070701537643,
-            "role_avg": 0.15221442069785113,
-            "vs_role": 132.49119636022994,
-            "nfl_avg": 0.18161029494069367,
-            "vs_nfl": 111.04585622815802,
+            "him": 0.20163257519384728,
+            "role_avg": 0.15203808319294249,
+            "vs_role": 132.61978246461274,
+            "nfl_avg": 0.18163245850014834,
+            "vs_nfl": 111.01131199723459,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "SF",
-        "home": false,
-        "ease_rank": 19,
+        "opponent": "DAL",
+        "home": true,
+        "ease_rank": 1,
         "out_reason": null,
-        "projection": 13.6,
-        "proj_source": "ffanalytics",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null,
+        "projection": 18.6,
+        "proj_source": "FantasyPros",
+        "matchup_mult": 1.156,
+        "matchup_pct": 15.6,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 1,
+        "matchup_def_pct": 26.9,
+        "matchup_vegas_pct": 7.9,
+        "matchup_baseline": 15.2,
+        "expected_pts": 17.5,
+        "delta_pts": 2.4,
         "ml": {
-          "proj": 11.3,
-          "week": -4.5,
-          "call": "bad",
-          "avg": 14.5,
+          "proj": 20.8,
+          "week": 5.6,
+          "call": "good",
+          "avg": 14.8,
           "why": [
             {
-              "label": "Injury report",
-              "pts": -2.3
-            },
-            {
               "label": "Vegas line",
-              "pts": -2.0
-            },
-            {
-              "label": "Game setting",
-              "pts": -1.0
+              "pts": 4.1
             },
             {
               "label": "Quarterback",
               "pts": 0.6
+            },
+            {
+              "label": "Injury report",
+              "pts": 0.4
+            },
+            {
+              "label": "Opposing defense",
+              "pts": 0.3
             }
           ]
         }

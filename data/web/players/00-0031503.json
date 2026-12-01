@@ -112,7 +112,7 @@
         {
           "stat": "INT",
           "value_fmt": "5",
-          "pos_rank": "#9 of 31",
+          "pos_rank": "#8 of 31",
           "means": ""
         }
       ],
@@ -289,85 +289,65 @@
         }
       ],
       "role": {
-        "headline": "Backup QB",
+        "headline": "Backup QB \u00b7 goal line (1 game)",
         "from_usage": true,
         "games": 4,
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.08342804816701252,
-            "role_avg": 0.1080047789725209,
-            "vs_role": 77.24477468560782,
-            "nfl_avg": 0.11056315622017181,
-            "vs_nfl": 75.45736845724326,
+            "him": 0.08352158236911808,
+            "role_avg": 0.10907777510233566,
+            "vs_role": 76.5706692227257,
+            "nfl_avg": 0.1112176414189837,
+            "vs_nfl": 75.09742276809497,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.34009681738593056,
-            "role_avg": 0.2556390977443609,
-            "vs_role": 133.0378726833199,
-            "nfl_avg": 0.21645021645021645,
-            "vs_nfl": 157.12472963229993,
+            "him": 0.3542826221397649,
+            "role_avg": 0.2789115646258503,
+            "vs_role": 127.02328159645229,
+            "nfl_avg": 0.23754789272030652,
+            "vs_nfl": 149.14155544915909,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.1464060123055507,
-            "role_avg": 0.6569629400227108,
-            "vs_role": 22.285277203077776,
-            "nfl_avg": 0.7603199349284891,
-            "vs_nfl": 19.255842912933847,
+            "him": 0.14647419900664274,
+            "role_avg": 0.657864878803507,
+            "vs_role": 22.265088732665436,
+            "nfl_avg": 0.7606617397789681,
+            "vs_nfl": 19.25615439120219,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.08527049934039266,
-            "role_avg": 0.15221442069785113,
-            "vs_role": 56.019987429217636,
-            "nfl_avg": 0.18161029494069367,
-            "vs_nfl": 46.95245903776459,
+            "him": 0.08523267084017114,
+            "role_avg": 0.15203808319294249,
+            "vs_role": 56.060079849867236,
+            "nfl_avg": 0.18163245850014834,
+            "vs_nfl": 46.925902751077686,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "IND",
-        "home": false,
-        "ease_rank": 10,
+        "opponent": "SF",
+        "home": true,
+        "ease_rank": 19,
         "out_reason": null,
-        "projection": 0.8,
-        "proj_source": "ffanalytics",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null,
-        "ml": {
-          "proj": 8.7,
-          "week": 0.6,
-          "call": "normal",
-          "avg": 9.4,
-          "why": [
-            {
-              "label": "Vegas line",
-              "pts": 1.5
-            },
-            {
-              "label": "Opposing defense",
-              "pts": -0.4
-            },
-            {
-              "label": "Quarterback",
-              "pts": -0.3
-            }
-          ]
-        }
+        "projection": 9.9,
+        "proj_source": "nflverse-est",
+        "matchup_mult": 0.991,
+        "matchup_pct": -0.9,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 15,
+        "matchup_def_pct": 1.9,
+        "matchup_vegas_pct": -1.4,
+        "matchup_baseline": 9.9,
+        "expected_pts": 9.8,
+        "delta_pts": -0.1
       }
     },
     "2025": {

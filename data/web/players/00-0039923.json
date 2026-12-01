@@ -100,7 +100,7 @@
         {
           "stat": "Rush yds",
           "value_fmt": "117",
-          "pos_rank": "#16 of 31",
+          "pos_rank": "#17 of 31",
           "means": ""
         },
         {
@@ -244,71 +244,68 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.1745558192840502,
-            "role_avg": 0.11565920990004759,
-            "vs_role": 150.92254169374053,
-            "nfl_avg": 0.11056315622017181,
-            "vs_nfl": 157.87883165748772,
+            "him": 0.17453666083260408,
+            "role_avg": 0.1154394299287411,
+            "vs_role": 151.19328026857266,
+            "nfl_avg": 0.1112176414189837,
+            "vs_nfl": 156.9325321106949,
+            "fmt": "{:.1%}"
+          },
+          {
+            "metric": "inside-10 share",
+            "him": 0.21485219899062727,
+            "role_avg": 0.18421052631578946,
+            "vs_role": 116.63405088062623,
+            "nfl_avg": 0.23754789272030652,
+            "vs_nfl": 90.4458450589576,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.9000818716411657,
-            "role_avg": 0.9579549940781682,
-            "vs_role": 93.95868043960738,
-            "nfl_avg": 0.7603199349284891,
-            "vs_nfl": 118.38199030330853,
+            "him": 0.9000743244900612,
+            "role_avg": 0.9578551642263554,
+            "vs_role": 93.96768510582046,
+            "nfl_avg": 0.7606617397789681,
+            "vs_nfl": 118.32780294058215,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.22545631389945056,
-            "role_avg": 0.2351503624666896,
-            "vs_role": 95.87751068484437,
-            "nfl_avg": 0.18161029494069367,
-            "vs_nfl": 124.14291490087342,
+            "him": 0.22563917198207717,
+            "role_avg": 0.2360027551826028,
+            "vs_role": 95.6087024524324,
+            "nfl_avg": 0.18163245850014834,
+            "vs_nfl": 124.22844124079998,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "IND",
-        "home": false,
-        "ease_rank": 10,
+        "opponent": "SF",
+        "home": true,
+        "ease_rank": 19,
         "out_reason": null,
-        "projection": 16.1,
-        "proj_source": "ffanalytics",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null,
+        "projection": 14.0,
+        "proj_source": "nflverse-est",
+        "matchup_mult": 0.991,
+        "matchup_pct": -0.9,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 15,
+        "matchup_def_pct": 1.9,
+        "matchup_vegas_pct": -1.4,
+        "matchup_baseline": 14.0,
+        "expected_pts": 13.9,
+        "delta_pts": -0.1,
         "ml": {
-          "proj": 15.5,
-          "week": 1.5,
-          "call": "good",
-          "avg": 11.2,
+          "proj": 16.0,
+          "week": 0.8,
+          "call": "normal",
+          "avg": 11.6,
           "why": [
             {
-              "label": "Vegas line",
-              "pts": 1.6
-            },
-            {
-              "label": "Quarterback",
-              "pts": 0.5
-            },
-            {
-              "label": "Opposing defense",
-              "pts": -0.4
-            },
-            {
-              "label": "Teammates out",
-              "pts": -0.3
+              "label": "Game setting",
+              "pts": 0.3
             }
           ]
         }
