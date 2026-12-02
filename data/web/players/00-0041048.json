@@ -26,14 +26,14 @@
     "2026": {
       "games": 10,
       "pts_pg": 5.45,
-      "xfp_pg": 5.228400000000001,
-      "vs_exp_pg": 0.2215999999999994,
+      "xfp_pg": 6.058400000000001,
+      "vs_exp_pg": -0.6084000000000003,
       "usage_label": "Target share",
       "usage_value": 0.1347517730496454,
       "usage_fmt": "13.5%",
       "ranks": {
         "pts_pg": "#76 of 154",
-        "xfp_pg": "#76 of 151",
+        "xfp_pg": "#67 of 151",
         "tgt_share": "#66 of 154"
       },
       "card": [
@@ -45,8 +45,8 @@
         },
         {
           "stat": "Expected pts/g",
-          "value_fmt": "5.2",
-          "pos_rank": "#76 of 151",
+          "value_fmt": "6.1",
+          "pos_rank": "#67 of 151",
           "means": "What his targets should score."
         },
         {
@@ -308,12 +308,12 @@
           "receiving_air_yards": 98,
           "receiving_yards_after_catch": 4,
           "half_ppr": 6.1000000000000005,
-          "xfp": null,
-          "vs_exp": null
+          "xfp": 8.3,
+          "vs_exp": -2.2
         }
       ],
       "role": {
-        "headline": "WR2 \u00b7 downfield (1 game)",
+        "headline": "WR2",
         "from_usage": true,
         "games": 4,
         "rows": [
@@ -328,11 +328,11 @@
           },
           {
             "metric": "air-yards share",
-            "him": 0.33408969764198765,
-            "role_avg": 0.24736470082055378,
-            "vs_role": 135.0595685373666,
-            "nfl_avg": 0.16380259554484797,
-            "vs_nfl": 203.9587324796183,
+            "him": 0.22570865927704473,
+            "role_avg": 0.24042654877830216,
+            "vs_role": 93.87842583273579,
+            "nfl_avg": 0.16180852201155543,
+            "vs_nfl": 139.49120631664005,
             "fmt": "{:.1%}"
           },
           {
@@ -400,11 +400,11 @@
           },
           {
             "metric": "xFP share",
-            "him": 0.0913149300722913,
-            "role_avg": 0.11526796628064602,
-            "vs_role": 79.21969391735809,
-            "nfl_avg": 0.07395088557129367,
-            "vs_nfl": 123.48050921480515,
+            "him": 0.09258262284363332,
+            "role_avg": 0.11575413909879685,
+            "vs_role": 79.9821272607915,
+            "nfl_avg": 0.07406683514934453,
+            "vs_nfl": 124.99875640285494,
             "fmt": "{:.1%}"
           }
         ]
@@ -417,27 +417,15 @@
         "out_reason": null,
         "projection": 6.5,
         "proj_source": "nflverse-est",
-        "matchup_mult": 1.002,
-        "matchup_pct": 0.2,
+        "matchup_mult": 1.003,
+        "matchup_pct": 0.3,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 22,
         "matchup_def_pct": -6.2,
-        "matchup_vegas_pct": 2.5,
+        "matchup_vegas_pct": 2.6,
         "matchup_baseline": 6.5,
-        "expected_pts": 6.5,
-        "delta_pts": 0.0,
-        "ml": {
-          "proj": 5.7,
-          "week": -0.1,
-          "call": "normal",
-          "avg": 5.5,
-          "why": [
-            {
-              "label": "Teammates out",
-              "pts": -0.4
-            }
-          ]
-        }
+        "expected_pts": 6.6,
+        "delta_pts": 0.0
       }
     }
   }
