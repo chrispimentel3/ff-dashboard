@@ -87,13 +87,13 @@
         },
         {
           "stat": "Air-yards share",
-          "value_fmt": "19.1%",
-          "pos_rank": "#65 of 154",
+          "value_fmt": "19.0%",
+          "pos_rank": "#66 of 154",
           "means": "Share of the team's downfield targets."
         },
         {
           "stat": "WOPR",
-          "value_fmt": "0.39",
+          "value_fmt": "0.38",
           "pos_rank": "#57 of 154",
           "means": "1.5 \u00d7 target share + 0.7 \u00d7 air-yards share. About 0.5+ is a starter's role."
         },
@@ -434,15 +434,35 @@
         "out_reason": null,
         "projection": 6.1,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.938,
-        "matchup_pct": -6.2,
+        "matchup_mult": 0.939,
+        "matchup_pct": -6.1,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 11,
         "matchup_def_pct": 3.4,
         "matchup_vegas_pct": -7.3,
         "matchup_baseline": 6.1,
         "expected_pts": 5.7,
-        "delta_pts": -0.4
+        "delta_pts": -0.4,
+        "ml": {
+          "proj": 5.0,
+          "week": -2.3,
+          "call": "bad",
+          "avg": 7.7,
+          "why": [
+            {
+              "label": "Vegas line",
+              "pts": -1.2
+            },
+            {
+              "label": "Quarterback",
+              "pts": -0.5
+            },
+            {
+              "label": "Teammates out",
+              "pts": -0.4
+            }
+          ]
+        }
       }
     },
     "2025": {

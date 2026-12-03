@@ -261,11 +261,11 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.10145779800780798,
-            "role_avg": 0.10976496244245214,
-            "vs_role": 92.43186145214648,
+            "him": 0.10140561902639511,
+            "role_avg": 0.10907777510233566,
+            "vs_role": 92.96634344737724,
             "nfl_avg": 0.1112176414189837,
-            "vs_nfl": 91.22455458805493,
+            "vs_nfl": 91.17763848666388,
             "fmt": "{:.1%}"
           },
           {
@@ -279,20 +279,20 @@
           },
           {
             "metric": "snap %",
-            "him": 0.9753303599642654,
-            "role_avg": 0.6619908561928513,
-            "vs_role": 147.33290510588748,
+            "him": 0.9750292249835835,
+            "role_avg": 0.657864878803507,
+            "vs_role": 148.21116864559175,
             "nfl_avg": 0.7606617397789681,
-            "vs_nfl": 128.2212985035471,
+            "vs_nfl": 128.181709949932,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.2030370172761215,
-            "role_avg": 0.15401368344608798,
-            "vs_role": 131.8305054025891,
+            "him": 0.20274680787268232,
+            "role_avg": 0.15271827715675731,
+            "vs_role": 132.7587055376308,
             "nfl_avg": 0.18205960120676032,
-            "vs_nfl": 111.52227947898099,
+            "vs_nfl": 111.36287596413445,
             "fmt": "{:.1%}"
           }
         ]
@@ -305,15 +305,31 @@
         "out_reason": null,
         "projection": 15.3,
         "proj_source": "nflverse-est",
-        "matchup_mult": 1.005,
-        "matchup_pct": 0.5,
+        "matchup_mult": 1.002,
+        "matchup_pct": 0.2,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 23,
         "matchup_def_pct": -9.2,
-        "matchup_vegas_pct": 3.3,
+        "matchup_vegas_pct": 3.1,
         "matchup_baseline": 15.3,
-        "expected_pts": 15.4,
-        "delta_pts": 0.1
+        "expected_pts": 15.3,
+        "delta_pts": 0.0,
+        "ml": {
+          "proj": 15.4,
+          "week": 0.3,
+          "call": "normal",
+          "avg": 11.4,
+          "why": [
+            {
+              "label": "Injury report",
+              "pts": 0.4
+            },
+            {
+              "label": "Opposing defense",
+              "pts": -0.3
+            }
+          ]
+        }
       }
     },
     "2025": {

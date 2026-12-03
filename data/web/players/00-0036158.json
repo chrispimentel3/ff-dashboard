@@ -20,7 +20,7 @@
     "slot": "BN",
     "waiver_until": null
   },
-  "nfl_status": "Active",
+  "nfl_status": "Released",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -358,7 +358,35 @@
         "matchup_vegas_pct": 5.7,
         "matchup_baseline": 5.1,
         "expected_pts": 5.4,
-        "delta_pts": 0.3
+        "delta_pts": 0.3,
+        "ml": {
+          "proj": 5.1,
+          "week": 0.3,
+          "call": "normal",
+          "avg": 5.8,
+          "why": [
+            {
+              "label": "Vegas line",
+              "pts": 1.1
+            },
+            {
+              "label": "Teammates out",
+              "pts": -1.0
+            },
+            {
+              "label": "Injury report",
+              "pts": -0.5
+            },
+            {
+              "label": "Opposing defense",
+              "pts": 0.4
+            },
+            {
+              "label": "Game setting",
+              "pts": 0.3
+            }
+          ]
+        }
       }
     },
     "2025": {

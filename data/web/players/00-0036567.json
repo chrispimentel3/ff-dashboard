@@ -20,7 +20,7 @@
     "slot": null,
     "waiver_until": null
   },
-  "nfl_status": "Practice squad",
+  "nfl_status": "Released",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -255,7 +255,35 @@
         "matchup_vegas_pct": 3.7,
         "matchup_baseline": 3.9,
         "expected_pts": 4.0,
-        "delta_pts": 0.1
+        "delta_pts": 0.1,
+        "ml": {
+          "proj": 5.7,
+          "week": -2.0,
+          "call": "bad",
+          "avg": 4.9,
+          "why": [
+            {
+              "label": "Teammates out",
+              "pts": -3.2
+            },
+            {
+              "label": "Injury report",
+              "pts": -1.1
+            },
+            {
+              "label": "Vegas line",
+              "pts": 1.0
+            },
+            {
+              "label": "Game setting",
+              "pts": 0.8
+            },
+            {
+              "label": "Opposing defense",
+              "pts": 0.5
+            }
+          ]
+        }
       }
     },
     "2025": {
