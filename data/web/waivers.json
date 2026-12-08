@@ -1,8 +1,8 @@
 {
   "available": true,
   "need_aware": true,
-  "headline": "Nothing on the wire improves your lineup over the next three weeks. Hold the budget.",
-  "subhead": "0 to bid on now, 16 worth a stash or a watch; the league has spent $767 in FAAB so far.",
+  "headline": "Put $1 on Mendoza \u2014 he adds 2.0 points a week over the next three.",
+  "subhead": "2 to bid on now, 13 worth a stash or a watch; the league has spent $767 in FAAB so far.",
   "faab": {
     "known": true,
     "mine": 40,
@@ -21,60 +21,18 @@
     "unlisted_spend": 422.0
   },
   "lanes": {
-    "bid_now": [],
-    "early_signal": [
-      {
-        "player": "Michael Wilson",
-        "pos": "WR",
-        "nfl_team": "ARI",
-        "ppg": 11.98,
-        "lane": "early_signal",
-        "fit_pts": 0.693,
-        "start": 0.424,
-        "cover": 0.244,
-        "insure": 0.025,
-        "next3": 0.032,
-        "mechanism": "START",
-        "handcuff": false,
-        "insures": "",
-        "drop": "Anthony Richardson Sr.",
-        "drop_cost": 0.0,
-        "drop_insure": 0.0,
-        "drop_flip": 0.0,
-        "signal": "TGT",
-        "p_expand": 0.471,
-        "gain_if_expands": 0.668,
-        "signal_score": 0.315,
-        "pct_ros": 33.0,
-        "market_on": true,
-        "flip": 0.0,
-        "bid": 2,
-        "max_bid": 3,
-        "role": "WR2",
-        "why": "on injured reserve, back week 14 \u2014 target hog: 47% chance his role grows within 3 weeks, worth +0.7 pts/wk if it does",
-        "d_title": 0.0005,
-        "se_title": 0.0017,
-        "title_noise": true,
-        "out_status": "IR",
-        "out_back": 14.0,
-        "rival_top": 5,
-        "rival_team": "Undisputed",
-        "rivals_n": 6,
-        "bid_note": "wins 81% of claims like this in this league; Undisputed the likeliest rival"
-      }
-    ],
-    "stash": [
+    "bid_now": [
       {
         "player": "Fernando Mendoza",
         "pos": "QB",
         "nfl_team": "LV",
-        "ppg": 16.46,
-        "lane": "stash",
-        "fit_pts": 1.024,
-        "start": 0.138,
-        "cover": 0.886,
+        "ppg": 16.12,
+        "lane": "bid_now",
+        "fit_pts": 1.16,
+        "start": 0.135,
+        "cover": 1.025,
         "insure": 0.0,
-        "next3": 0.21,
+        "next3": 1.989,
         "mechanism": "COVER",
         "handcuff": false,
         "insures": "",
@@ -92,28 +50,28 @@
         "bid": 1,
         "max_bid": 4,
         "role": "Starting QB",
-        "why": "bye and injury cover: +0.89 pts/wk across the season",
-        "d_title": 0.0153,
+        "why": "+2.0 pts/wk over the next 3 weeks \u2014 covers a bye or injury",
+        "d_title": 0.0178,
         "se_title": 0.0022,
         "title_noise": false,
         "out_status": "",
         "out_back": null,
-        "rival_top": 2,
-        "rival_team": "Don R.I.C.O",
-        "rivals_n": 5,
-        "bid_note": "wins 82% of claims like this in this league; Don R.I.C.O the likeliest rival"
+        "rival_top": 1,
+        "rival_team": "Saquon Hater",
+        "rivals_n": 4,
+        "bid_note": "wins 82% of claims like this in this league; Saquon Hater the likeliest rival"
       },
       {
         "player": "J.J. McCarthy",
         "pos": "QB",
         "nfl_team": "NYG",
-        "ppg": 15.74,
-        "lane": "stash",
-        "fit_pts": 0.707,
+        "ppg": 15.52,
+        "lane": "bid_now",
+        "fit_pts": 0.769,
         "start": 0.102,
-        "cover": 0.604,
+        "cover": 0.667,
         "insure": 0.0,
-        "next3": 0.002,
+        "next3": 1.286,
         "mechanism": "COVER",
         "handcuff": false,
         "insures": "",
@@ -131,28 +89,30 @@
         "bid": 3,
         "max_bid": 3,
         "role": "Starting QB",
-        "why": "bye and injury cover: +0.60 pts/wk across the season",
-        "d_title": 0.0142,
-        "se_title": 0.0021,
+        "why": "+1.3 pts/wk over the next 3 weeks \u2014 covers a bye or injury",
+        "d_title": 0.0085,
+        "se_title": 0.0017,
         "title_noise": false,
         "out_status": "",
         "out_back": null,
         "rival_top": 1,
-        "rival_team": "Saquon Hater",
-        "rivals_n": 4,
-        "bid_note": "78% to win at your $3 ceiling \u2014 the league pays more for players like him; Saquon Hater the likeliest rival"
-      },
+        "rival_team": "Don R.I.C.O",
+        "rivals_n": 2,
+        "bid_note": "78% to win at your $3 ceiling \u2014 the league pays more for players like him; Don R.I.C.O the likeliest rival"
+      }
+    ],
+    "early_signal": [
       {
-        "player": "Sam Darnold",
-        "pos": "QB",
-        "nfl_team": "SEA",
-        "ppg": 15.05,
-        "lane": "stash",
-        "fit_pts": 0.048,
-        "start": 0.053,
-        "cover": -0.006,
-        "insure": 0.0,
-        "next3": 0.088,
+        "player": "Michael Wilson",
+        "pos": "WR",
+        "nfl_team": "ARI",
+        "ppg": 11.53,
+        "lane": "early_signal",
+        "fit_pts": 0.898,
+        "start": 0.545,
+        "cover": 0.333,
+        "insure": 0.019,
+        "next3": 0.303,
         "mechanism": "START",
         "handcuff": false,
         "insures": "",
@@ -160,38 +120,40 @@
         "drop_cost": 0.0,
         "drop_insure": 0.0,
         "drop_flip": 0.0,
-        "signal": "",
-        "p_expand": null,
-        "gain_if_expands": 0.0,
-        "signal_score": 0.0,
-        "pct_ros": 29.0,
-        "market_on": false,
+        "signal": "TGT",
+        "p_expand": 0.471,
+        "gain_if_expands": 0.879,
+        "signal_score": 0.414,
+        "pct_ros": 33.0,
+        "market_on": true,
         "flip": 0.0,
-        "bid": 0,
-        "max_bid": 0,
-        "role": "Backup QB",
-        "why": "+0.05 pts/wk upgrade across the season",
-        "d_title": 0.0067,
-        "se_title": 0.0012,
+        "bid": 2,
+        "max_bid": 3,
+        "role": "WR2",
+        "why": "on injured reserve, back week 15 \u2014 target hog: 47% chance his role grows within 3 weeks, worth +0.9 pts/wk if it does",
+        "d_title": 0.0033,
+        "se_title": 0.0016,
         "title_noise": false,
-        "out_status": "",
-        "out_back": null,
-        "rival_top": 0,
-        "rival_team": "",
-        "rivals_n": 1,
-        "bid_note": "the league pays more for players like him than he's worth to you"
-      },
+        "out_status": "IR",
+        "out_back": 15.0,
+        "rival_top": 4,
+        "rival_team": "Undisputed",
+        "rivals_n": 6,
+        "bid_note": "wins 81% of claims like this in this league; Undisputed the likeliest rival"
+      }
+    ],
+    "stash": [
       {
         "player": "Michael Mayer",
         "pos": "TE",
         "nfl_team": "LV",
-        "ppg": 6.3,
+        "ppg": 6.34,
         "lane": "stash",
-        "fit_pts": 0.039,
-        "start": 0.039,
+        "fit_pts": 0.054,
+        "start": 0.054,
         "cover": 0.0,
         "insure": 0.0,
-        "next3": 0.024,
+        "next3": 0.052,
         "mechanism": "START",
         "handcuff": false,
         "insures": "",
@@ -209,28 +171,28 @@
         "bid": 0,
         "max_bid": 0,
         "role": "TE1 receiving",
-        "why": "+0.04 pts/wk upgrade across the season",
-        "d_title": 0.0023,
-        "se_title": 0.0008,
+        "why": "+0.05 pts/wk upgrade across the season",
+        "d_title": 0.0027,
+        "se_title": 0.0007,
         "title_noise": false,
         "out_status": "",
         "out_back": null,
         "rival_top": 1,
         "rival_team": "Saquon Hater",
-        "rivals_n": 1,
+        "rivals_n": 2,
         "bid_note": "the league pays more for players like him than he's worth to you; Saquon Hater the likeliest rival"
       },
       {
         "player": "Kyle Pitts Sr.",
         "pos": "TE",
         "nfl_team": "ATL",
-        "ppg": 6.94,
+        "ppg": 7.05,
         "lane": "stash",
-        "fit_pts": 0.067,
-        "start": 0.067,
+        "fit_pts": 0.074,
+        "start": 0.074,
         "cover": 0.0,
         "insure": 0.0,
-        "next3": 0.058,
+        "next3": 0.054,
         "mechanism": "START",
         "handcuff": false,
         "insures": "",
@@ -244,31 +206,31 @@
         "signal_score": 0.0,
         "pct_ros": 66.0,
         "market_on": true,
-        "flip": 687.0,
+        "flip": 685.0,
         "bid": 0,
         "max_bid": 0,
         "role": "TE1 receiving",
         "why": "+0.07 pts/wk upgrade across the season",
-        "d_title": 0.0017,
+        "d_title": 0.002,
         "se_title": 0.0007,
         "title_noise": false,
         "out_status": "",
         "out_back": null,
-        "rival_top": 2,
+        "rival_top": 1,
         "rival_team": "Saquon Hater",
-        "rivals_n": 2,
+        "rivals_n": 1,
         "bid_note": "the league pays more for players like him than he's worth to you; Saquon Hater the likeliest rival"
       },
       {
         "player": "Marcus Mariota",
         "pos": "QB",
         "nfl_team": "WAS",
-        "ppg": 1.243,
+        "ppg": 1.102,
         "lane": "stash",
-        "fit_pts": 1.036,
+        "fit_pts": 0.851,
         "start": 0.0,
         "cover": 0.0,
-        "insure": 1.036,
+        "insure": 0.851,
         "next3": 0.0,
         "mechanism": "INSURE",
         "handcuff": true,
@@ -285,168 +247,12 @@
         "market_on": false,
         "flip": 0.0,
         "bid": 1,
-        "max_bid": 4,
-        "role": "Backup QB",
-        "why": "insurance on Jayden Daniels: +1.04 pts/wk in expectation (your own starter)",
-        "d_title": -0.0005,
-        "se_title": 0.0005,
-        "title_noise": true,
-        "out_status": "",
-        "out_back": null,
-        "rival_top": 0,
-        "rival_team": "",
-        "rivals_n": 0,
-        "bid_note": "no other team gains enough from him to bid"
-      },
-      {
-        "player": "Rachaad White",
-        "pos": "RB",
-        "nfl_team": "WAS",
-        "ppg": 7.4,
-        "lane": "stash",
-        "fit_pts": 0.082,
-        "start": 0.0,
-        "cover": 0.037,
-        "insure": 0.045,
-        "next3": 0.068,
-        "mechanism": "INSURE",
-        "handcuff": false,
-        "insures": "Jacory Croskey-Merritt",
-        "drop": "Anthony Richardson Sr.",
-        "drop_cost": 0.0,
-        "drop_insure": 0.0,
-        "drop_flip": 0.0,
-        "signal": "",
-        "p_expand": null,
-        "gain_if_expands": 0.0,
-        "signal_score": 0.0,
-        "pct_ros": 55.0,
-        "market_on": true,
-        "flip": 0.0,
-        "bid": 0,
-        "max_bid": 0,
-        "role": "Backup RB",
-        "why": "insurance on Jacory Croskey-Merritt: +0.04 pts/wk in expectation",
-        "d_title": -0.0002,
-        "se_title": 0.0007,
-        "title_noise": true,
-        "out_status": "",
-        "out_back": null,
-        "rival_top": 1,
-        "rival_team": "Don R.I.C.O",
-        "rivals_n": 5,
-        "bid_note": "the league pays more for players like him than he's worth to you; Don R.I.C.O the likeliest rival"
-      },
-      {
-        "player": "Malachi Fields",
-        "pos": "WR",
-        "nfl_team": "NYG",
-        "ppg": 7.94,
-        "lane": "stash",
-        "fit_pts": 0.075,
-        "start": 0.0,
-        "cover": 0.029,
-        "insure": 0.046,
-        "next3": 0.0,
-        "mechanism": "INSURE",
-        "handcuff": true,
-        "insures": "Malik Nabers",
-        "drop": "Anthony Richardson Sr.",
-        "drop_cost": 0.0,
-        "drop_insure": 0.0,
-        "drop_flip": 0.0,
-        "signal": "",
-        "p_expand": null,
-        "gain_if_expands": 0.0,
-        "signal_score": 0.0,
-        "pct_ros": 6.0,
-        "market_on": false,
-        "flip": 0.0,
-        "bid": 0,
-        "max_bid": 0,
-        "role": "WR2",
-        "why": "insurance on Malik Nabers: +0.05 pts/wk in expectation (your own starter)",
-        "d_title": -0.0008,
-        "se_title": 0.0007,
-        "title_noise": true,
-        "out_status": "",
-        "out_back": null,
-        "rival_top": 2,
-        "rival_team": "Undisputed",
-        "rivals_n": 2,
-        "bid_note": "the league pays more for players like him than he's worth to you; Undisputed the likeliest rival"
-      },
-      {
-        "player": "AJ Barner",
-        "pos": "TE",
-        "nfl_team": "SEA",
-        "ppg": 6.33,
-        "lane": "stash",
-        "fit_pts": 0.022,
-        "start": 0.022,
-        "cover": 0.0,
-        "insure": 0.0,
-        "next3": 0.042,
-        "mechanism": "START",
-        "handcuff": false,
-        "insures": "",
-        "drop": "Anthony Richardson Sr.",
-        "drop_cost": 0.0,
-        "drop_insure": 0.0,
-        "drop_flip": 0.0,
-        "signal": "",
-        "p_expand": null,
-        "gain_if_expands": 0.0,
-        "signal_score": 0.0,
-        "pct_ros": 9.0,
-        "market_on": false,
-        "flip": 0.0,
-        "bid": 0,
-        "max_bid": 0,
-        "role": "TE1 receiving",
-        "why": "+0.02 pts/wk upgrade across the season",
-        "d_title": 0.0013,
-        "se_title": 0.0007,
-        "title_noise": true,
-        "out_status": "",
-        "out_back": null,
-        "rival_top": 1,
-        "rival_team": "Revenge of the Smith",
-        "rivals_n": 1,
-        "bid_note": "the league pays more for players like him than he's worth to you; Revenge of the Smith the likeliest rival"
-      },
-      {
-        "player": "Devin Singletary",
-        "pos": "RB",
-        "nfl_team": "NYG",
-        "ppg": 5.63,
-        "lane": "stash",
-        "fit_pts": 0.644,
-        "start": 0.0,
-        "cover": 0.0,
-        "insure": 0.644,
-        "next3": 0.0,
-        "mechanism": "INSURE",
-        "handcuff": false,
-        "insures": "Cam Skattebo",
-        "drop": "Anthony Richardson Sr.",
-        "drop_cost": 0.0,
-        "drop_insure": 0.0,
-        "drop_flip": 0.0,
-        "signal": "",
-        "p_expand": null,
-        "gain_if_expands": 0.0,
-        "signal_score": 0.0,
-        "pct_ros": 13.0,
-        "market_on": false,
-        "flip": 0.0,
-        "bid": 1,
         "max_bid": 3,
-        "role": "Backup RB",
-        "why": "insurance on Cam Skattebo: +0.64 pts/wk in expectation",
-        "d_title": -0.0008,
+        "role": "Backup QB",
+        "why": "insurance on Jayden Daniels: +0.85 pts/wk in expectation (your own starter)",
+        "d_title": 0.0002,
         "se_title": 0.0004,
-        "title_noise": false,
+        "title_noise": true,
         "out_status": "",
         "out_back": null,
         "rival_top": 0,
@@ -458,12 +264,12 @@
         "player": "Brian Robinson Jr.",
         "pos": "RB",
         "nfl_team": "ATL",
-        "ppg": 5.92,
+        "ppg": 5.78,
         "lane": "stash",
-        "fit_pts": 0.369,
+        "fit_pts": 0.296,
         "start": 0.0,
         "cover": 0.0,
-        "insure": 0.369,
+        "insure": 0.296,
         "next3": 0.0,
         "mechanism": "INSURE",
         "handcuff": false,
@@ -480,14 +286,53 @@
         "market_on": false,
         "flip": 0.0,
         "bid": 1,
-        "max_bid": 2,
+        "max_bid": 1,
         "role": "Committee back",
-        "why": "on injured reserve, back week 14 \u2014 insurance on Bijan Robinson: +0.37 pts/wk in expectation",
-        "d_title": -0.0008,
-        "se_title": 0.0004,
-        "title_noise": false,
+        "why": "on injured reserve, back week 15 \u2014 insurance on Bijan Robinson: +0.30 pts/wk in expectation",
+        "d_title": -0.0003,
+        "se_title": 0.0002,
+        "title_noise": true,
         "out_status": "IR",
-        "out_back": 14.0,
+        "out_back": 15.0,
+        "rival_top": 0,
+        "rival_team": "",
+        "rivals_n": 0,
+        "bid_note": "no other team gains enough from him to bid"
+      },
+      {
+        "player": "Devin Singletary",
+        "pos": "RB",
+        "nfl_team": "NYG",
+        "ppg": 5.98,
+        "lane": "stash",
+        "fit_pts": 0.168,
+        "start": 0.0,
+        "cover": 0.0,
+        "insure": 0.168,
+        "next3": 0.0,
+        "mechanism": "INSURE",
+        "handcuff": false,
+        "insures": "Cam Skattebo",
+        "drop": "Anthony Richardson Sr.",
+        "drop_cost": 0.0,
+        "drop_insure": 0.0,
+        "drop_flip": 0.0,
+        "signal": "",
+        "p_expand": null,
+        "gain_if_expands": 0.0,
+        "signal_score": 0.0,
+        "pct_ros": 13.0,
+        "market_on": false,
+        "flip": 0.0,
+        "bid": 1,
+        "max_bid": 1,
+        "role": "Backup RB",
+        "why": "insurance on Cam Skattebo: +0.17 pts/wk in expectation",
+        "d_title": -0.0003,
+        "se_title": 0.0002,
+        "title_noise": true,
+        "out_status": "",
+        "out_back": null,
         "rival_top": 0,
         "rival_team": "",
         "rivals_n": 0,
@@ -497,12 +342,12 @@
         "player": "MarShawn Lloyd",
         "pos": "RB",
         "nfl_team": "GB",
-        "ppg": 5.77,
+        "ppg": 5.78,
         "lane": "stash",
-        "fit_pts": 0.17,
+        "fit_pts": 0.147,
         "start": 0.0,
         "cover": 0.0,
-        "insure": 0.17,
+        "insure": 0.147,
         "next3": 0.0,
         "mechanism": "INSURE",
         "handcuff": false,
@@ -519,12 +364,12 @@
         "market_on": false,
         "flip": 0.0,
         "bid": 1,
-        "max_bid": 1,
+        "max_bid": 0,
         "role": "Backup RB",
-        "why": "insurance on Josh Jacobs: +0.17 pts/wk in expectation",
-        "d_title": -0.0008,
-        "se_title": 0.0004,
-        "title_noise": false,
+        "why": "insurance on Josh Jacobs: +0.15 pts/wk in expectation",
+        "d_title": -0.0003,
+        "se_title": 0.0002,
+        "title_noise": true,
         "out_status": "",
         "out_back": null,
         "rival_top": 0,
@@ -536,12 +381,12 @@
         "player": "Ty Johnson",
         "pos": "RB",
         "nfl_team": "BUF",
-        "ppg": 4.96,
+        "ppg": 4.98,
         "lane": "stash",
-        "fit_pts": 0.095,
+        "fit_pts": 0.101,
         "start": 0.0,
         "cover": 0.0,
-        "insure": 0.095,
+        "insure": 0.101,
         "next3": 0.0,
         "mechanism": "INSURE",
         "handcuff": false,
@@ -561,9 +406,9 @@
         "max_bid": 0,
         "role": "Receiving back",
         "why": "insurance on James Cook III: +0.10 pts/wk in expectation",
-        "d_title": -0.0008,
-        "se_title": 0.0004,
-        "title_noise": false,
+        "d_title": -0.0003,
+        "se_title": 0.0002,
+        "title_noise": true,
         "out_status": "",
         "out_back": null,
         "rival_top": 0,
@@ -572,15 +417,93 @@
         "bid_note": "no other team gains enough from him to bid"
       },
       {
+        "player": "Emanuel Wilson",
+        "pos": "RB",
+        "nfl_team": "SEA",
+        "ppg": 7.0,
+        "lane": "stash",
+        "fit_pts": 0.094,
+        "start": 0.0,
+        "cover": 0.0,
+        "insure": 0.094,
+        "next3": 0.0,
+        "mechanism": "INSURE",
+        "handcuff": false,
+        "insures": "Zach Charbonnet",
+        "drop": "Anthony Richardson Sr.",
+        "drop_cost": 0.0,
+        "drop_insure": 0.0,
+        "drop_flip": 0.0,
+        "signal": "",
+        "p_expand": null,
+        "gain_if_expands": 0.0,
+        "signal_score": 0.0,
+        "pct_ros": 8.0,
+        "market_on": false,
+        "flip": 0.0,
+        "bid": 1,
+        "max_bid": 0,
+        "role": "Committee back",
+        "why": "insurance on Zach Charbonnet: +0.09 pts/wk in expectation",
+        "d_title": -0.0003,
+        "se_title": 0.0002,
+        "title_noise": true,
+        "out_status": "",
+        "out_back": null,
+        "rival_top": 0,
+        "rival_team": "",
+        "rivals_n": 0,
+        "bid_note": "no other team gains enough from him to bid"
+      },
+      {
+        "player": "Malachi Fields",
+        "pos": "WR",
+        "nfl_team": "NYG",
+        "ppg": 7.9,
+        "lane": "stash",
+        "fit_pts": 0.081,
+        "start": 0.0,
+        "cover": 0.034,
+        "insure": 0.046,
+        "next3": 0.021,
+        "mechanism": "INSURE",
+        "handcuff": true,
+        "insures": "Malik Nabers",
+        "drop": "Anthony Richardson Sr.",
+        "drop_cost": 0.0,
+        "drop_insure": 0.0,
+        "drop_flip": 0.0,
+        "signal": "",
+        "p_expand": null,
+        "gain_if_expands": 0.0,
+        "signal_score": 0.0,
+        "pct_ros": 6.0,
+        "market_on": false,
+        "flip": 0.0,
+        "bid": 0,
+        "max_bid": 0,
+        "role": "WR2",
+        "why": "insurance on Malik Nabers: +0.05 pts/wk in expectation (your own starter)",
+        "d_title": 0.0002,
+        "se_title": 0.0008,
+        "title_noise": true,
+        "out_status": "",
+        "out_back": null,
+        "rival_top": 1,
+        "rival_team": "Don R.I.C.O",
+        "rivals_n": 2,
+        "bid_note": "the league pays more for players like him than he's worth to you; Don R.I.C.O the likeliest rival"
+      },
+      {
         "player": "Seth McGowan",
         "pos": "RB",
         "nfl_team": "IND",
-        "ppg": 5.42,
+        "ppg": 5.41,
         "lane": "stash",
-        "fit_pts": 0.092,
+        "fit_pts": 0.064,
         "start": 0.0,
         "cover": 0.0,
-        "insure": 0.092,
+        "insure": 0.064,
         "next3": 0.0,
         "mechanism": "INSURE",
         "handcuff": false,
@@ -599,10 +522,49 @@
         "bid": 1,
         "max_bid": 0,
         "role": "Backup RB",
-        "why": "insurance on Jonathan Taylor: +0.09 pts/wk in expectation",
-        "d_title": -0.0008,
-        "se_title": 0.0004,
-        "title_noise": false,
+        "why": "insurance on Jonathan Taylor: +0.06 pts/wk in expectation",
+        "d_title": -0.0003,
+        "se_title": 0.0002,
+        "title_noise": true,
+        "out_status": "",
+        "out_back": null,
+        "rival_top": 0,
+        "rival_team": "",
+        "rivals_n": 0,
+        "bid_note": "no other team gains enough from him to bid"
+      },
+      {
+        "player": "Rachaad White",
+        "pos": "RB",
+        "nfl_team": "WAS",
+        "ppg": 7.29,
+        "lane": "stash",
+        "fit_pts": 0.051,
+        "start": 0.0,
+        "cover": 0.001,
+        "insure": 0.05,
+        "next3": 0.001,
+        "mechanism": "INSURE",
+        "handcuff": false,
+        "insures": "Jacory Croskey-Merritt",
+        "drop": "Anthony Richardson Sr.",
+        "drop_cost": 0.0,
+        "drop_insure": 0.0,
+        "drop_flip": 0.0,
+        "signal": "",
+        "p_expand": null,
+        "gain_if_expands": 0.0,
+        "signal_score": 0.0,
+        "pct_ros": 55.0,
+        "market_on": true,
+        "flip": 0.0,
+        "bid": 1,
+        "max_bid": 0,
+        "role": "Backup RB",
+        "why": "insurance on Jacory Croskey-Merritt: +0.05 pts/wk in expectation",
+        "d_title": -0.0003,
+        "se_title": 0.0002,
+        "title_noise": true,
         "out_status": "",
         "out_back": null,
         "rival_top": 0,
@@ -614,12 +576,12 @@
         "player": "Corey Kiner",
         "pos": "RB",
         "nfl_team": "NE",
-        "ppg": 5.7,
+        "ppg": 5.53,
         "lane": "stash",
-        "fit_pts": 0.034,
+        "fit_pts": 0.021,
         "start": 0.0,
         "cover": 0.0,
-        "insure": 0.034,
+        "insure": 0.021,
         "next3": 0.0,
         "mechanism": "INSURE",
         "handcuff": false,
@@ -638,10 +600,10 @@
         "bid": 0,
         "max_bid": 0,
         "role": "Backup RB",
-        "why": "insurance on Rhamondre Stevenson: +0.03 pts/wk in expectation",
-        "d_title": -0.0008,
-        "se_title": 0.0004,
-        "title_noise": false,
+        "why": "insurance on Rhamondre Stevenson: +0.02 pts/wk in expectation",
+        "d_title": -0.0003,
+        "se_title": 0.0002,
+        "title_noise": true,
         "out_status": "",
         "out_back": null,
         "rival_top": 0,
@@ -651,19 +613,10 @@
       }
     ]
   },
-  "trade_chips": [
-    {
-      "player": "Hunter Henry",
-      "pos": "TE",
-      "nfl_team": "NE",
-      "flip": 227.0,
-      "flip_buyers": 3
-    }
-  ],
+  "trade_chips": [],
   "roster_notes": [],
   "meta": {
     "weeks": [
-      13,
       14,
       15,
       16,
@@ -673,8 +626,8 @@
     "fit_min": 0.02,
     "budget_left": 40,
     "title": {
-      "p_playoffs": 0.41383333333333333,
-      "p_title": 0.03883333333333333,
+      "p_playoffs": 0.3546666666666667,
+      "p_title": 0.037333333333333336,
       "posture": "balanced",
       "seasons": 6000
     }
@@ -683,9 +636,9 @@
   "streamers": {
     "available": true,
     "weeks": [
-      13,
       14,
-      15
+      15,
+      16
     ],
     "DEF": {
       "mine": [
@@ -693,19 +646,19 @@
           "player": "Chiefs",
           "weeks": [
             {
-              "week": 13,
-              "opp": "LA",
-              "proj": 5.1
-            },
-            {
               "week": 14,
               "opp": "CIN",
-              "proj": 4.8
+              "proj": 5.1
             },
             {
               "week": 15,
               "opp": "NE",
-              "proj": 8.1
+              "proj": 8.2
+            },
+            {
+              "week": 16,
+              "opp": "SF",
+              "proj": 4.7
             }
           ]
         }
@@ -717,11 +670,6 @@
           "pos": "DEF",
           "weeks": [
             {
-              "week": 13,
-              "opp": "NO",
-              "proj": 9.9
-            },
-            {
               "week": 14,
               "opp": "BUF",
               "proj": 6.8
@@ -729,16 +677,21 @@
             {
               "week": 15,
               "opp": "MIA",
-              "proj": 10.4
+              "proj": 10.3
+            },
+            {
+              "week": 16,
+              "opp": "CHI",
+              "proj": 7.1
             }
           ],
-          "gain_next": 4.8,
-          "gain_avg": 3.05,
+          "gain_next": 1.7,
+          "gain_avg": 2.1,
           "bid": 1,
-          "max_bid": 7,
+          "max_bid": 5,
           "rival_top": 5,
           "rival_team": "deez nuts",
-          "rivals_n": 10,
+          "rivals_n": 9,
           "bid_note": "wins 85% of claims like this in this league; deez nuts the likeliest rival"
         },
         {
@@ -747,100 +700,35 @@
           "pos": "DEF",
           "weeks": [
             {
-              "week": 13,
-              "opp": "CIN",
-              "proj": 5.7
-            },
-            {
               "week": 14,
               "opp": "ATL",
-              "proj": 8.7
+              "proj": 8.9
             },
             {
               "week": 15,
               "opp": "NYG",
               "proj": 8.1
+            },
+            {
+              "week": 16,
+              "opp": "BAL",
+              "proj": 7.1
             }
           ],
-          "gain_next": 0.6,
-          "gain_avg": 1.52,
+          "gain_next": 3.8,
+          "gain_avg": 2.07,
           "bid": 1,
-          "max_bid": 4,
-          "rival_top": 0,
-          "rival_team": "",
-          "rivals_n": 0,
-          "bid_note": "no other team gains enough from him to bid"
-        },
-        {
-          "player": "Bills",
-          "team": "BUF",
-          "pos": "DEF",
-          "weeks": [
-            {
-              "week": 13,
-              "opp": "NE",
-              "proj": 8.0
-            },
-            {
-              "week": 14,
-              "opp": "GB",
-              "proj": 6.1
-            },
-            {
-              "week": 15,
-              "opp": "CHI",
-              "proj": 5.9
-            }
-          ],
-          "gain_next": 2.9,
-          "gain_avg": 1.39,
-          "bid": 1,
-          "max_bid": 3,
-          "rival_top": 0,
-          "rival_team": "",
-          "rivals_n": 0,
-          "bid_note": "no other team gains enough from him to bid"
-        },
-        {
-          "player": "Bengals",
-          "team": "CIN",
-          "pos": "DEF",
-          "weeks": [
-            {
-              "week": 13,
-              "opp": "CLE",
-              "proj": 9.1
-            },
-            {
-              "week": 14,
-              "opp": "KC",
-              "proj": 3.6
-            },
-            {
-              "week": 15,
-              "opp": "CAR",
-              "proj": 6.3
-            }
-          ],
-          "gain_next": 4.0,
-          "gain_avg": 1.35,
-          "bid": 1,
-          "max_bid": 3,
-          "rival_top": 0,
-          "rival_team": "",
-          "rivals_n": 0,
-          "bid_note": "no other team gains enough from him to bid"
+          "max_bid": 5,
+          "rival_top": 2,
+          "rival_team": "Revenge of the Smith",
+          "rivals_n": 2,
+          "bid_note": "wins 85% of claims like this in this league; Revenge of the Smith the likeliest rival"
         },
         {
           "player": "Raiders",
           "team": "LV",
           "pos": "DEF",
           "weeks": [
-            {
-              "week": 13,
-              "opp": null,
-              "proj": 0.0
-            },
             {
               "week": 14,
               "opp": "LAC",
@@ -850,27 +738,57 @@
               "week": 15,
               "opp": "DEN",
               "proj": 4.1
+            },
+            {
+              "week": 16,
+              "opp": "TEN",
+              "proj": 6.0
             }
           ],
-          "gain_next": -5.1,
-          "gain_avg": 1.32,
+          "gain_next": 3.6,
+          "gain_avg": 1.65,
           "bid": 1,
-          "max_bid": 3,
-          "rival_top": 1,
-          "rival_team": "Killa Cam",
-          "rivals_n": 1,
-          "bid_note": "wins 85% of claims like this in this league; Killa Cam the likeliest rival"
+          "max_bid": 4,
+          "rival_top": 0,
+          "rival_team": "",
+          "rivals_n": 0,
+          "bid_note": "no other team gains enough from him to bid"
+        },
+        {
+          "player": "Ravens",
+          "team": "BAL",
+          "pos": "DEF",
+          "weeks": [
+            {
+              "week": 14,
+              "opp": "TB",
+              "proj": 6.5
+            },
+            {
+              "week": 15,
+              "opp": "PIT",
+              "proj": 5.4
+            },
+            {
+              "week": 16,
+              "opp": "CLE",
+              "proj": 7.9
+            }
+          ],
+          "gain_next": 1.4,
+          "gain_avg": 1.54,
+          "bid": 1,
+          "max_bid": 4,
+          "rival_top": 0,
+          "rival_team": "",
+          "rivals_n": 0,
+          "bid_note": "no other team gains enough from him to bid"
         },
         {
           "player": "Panthers",
           "team": "CAR",
           "pos": "DEF",
           "weeks": [
-            {
-              "week": 13,
-              "opp": "MIN",
-              "proj": 5.0
-            },
             {
               "week": 14,
               "opp": "NO",
@@ -880,10 +798,45 @@
               "week": 15,
               "opp": "CIN",
               "proj": 4.5
+            },
+            {
+              "week": 16,
+              "opp": "PIT",
+              "proj": 5.6
             }
           ],
-          "gain_next": -0.0,
-          "gain_avg": 1.19,
+          "gain_next": 3.2,
+          "gain_avg": 1.41,
+          "bid": 1,
+          "max_bid": 3,
+          "rival_top": 0,
+          "rival_team": "",
+          "rivals_n": 0,
+          "bid_note": "no other team gains enough from him to bid"
+        },
+        {
+          "player": "Texans",
+          "team": "HOU",
+          "pos": "DEF",
+          "weeks": [
+            {
+              "week": 14,
+              "opp": "WAS",
+              "proj": 5.5
+            },
+            {
+              "week": 15,
+              "opp": "JAX",
+              "proj": 5.1
+            },
+            {
+              "week": 16,
+              "opp": "PHI",
+              "proj": 7.8
+            }
+          ],
+          "gain_next": 0.4,
+          "gain_avg": 1.17,
           "bid": 1,
           "max_bid": 3,
           "rival_top": 0,
@@ -899,11 +852,6 @@
           "player": "Chase McLaughlin",
           "weeks": [
             {
-              "week": 13,
-              "opp": "LAC",
-              "proj": 9.9
-            },
-            {
               "week": 14,
               "opp": "BAL",
               "proj": 8.5
@@ -912,6 +860,11 @@
               "week": 15,
               "opp": "NO",
               "proj": 10.0
+            },
+            {
+              "week": 16,
+              "opp": "ATL",
+              "proj": 9.4
             }
           ]
         }
@@ -923,29 +876,59 @@
           "pos": "K",
           "weeks": [
             {
-              "week": 13,
-              "opp": "ATL",
-              "proj": 12.5
-            },
-            {
               "week": 14,
               "opp": "TEN",
-              "proj": 13.2
+              "proj": 12.9
             },
             {
               "week": 15,
               "opp": "MIN",
-              "proj": 10.2
+              "proj": 10.1
+            },
+            {
+              "week": 16,
+              "opp": "NYG",
+              "proj": 11.8
             }
           ],
-          "gain_next": 2.6,
-          "gain_avg": 2.49,
+          "gain_next": 4.4,
+          "gain_avg": 2.27,
           "bid": 1,
-          "max_bid": 6,
+          "max_bid": 5,
           "rival_top": 6,
           "rival_team": "Saquon Hater",
           "rivals_n": 11,
           "bid_note": "wins 85% of claims like this in this league; Saquon Hater the likeliest rival"
+        },
+        {
+          "player": "Matt Gay",
+          "team": "LV",
+          "pos": "K",
+          "weeks": [
+            {
+              "week": 14,
+              "opp": "LAC",
+              "proj": 10.0
+            },
+            {
+              "week": 15,
+              "opp": "DEN",
+              "proj": 7.8
+            },
+            {
+              "week": 16,
+              "opp": "TEN",
+              "proj": 10.4
+            }
+          ],
+          "gain_next": 1.4,
+          "gain_avg": 0.84,
+          "bid": 1,
+          "max_bid": 2,
+          "rival_top": 0,
+          "rival_team": "",
+          "rivals_n": 0,
+          "bid_note": "no other team gains enough from him to bid"
         },
         {
           "player": "Justin Tucker",
@@ -953,23 +936,23 @@
           "pos": "K",
           "weeks": [
             {
-              "week": 13,
-              "opp": "LA",
-              "proj": 8.4
-            },
-            {
               "week": 14,
               "opp": "CIN",
-              "proj": 10.0
+              "proj": 10.2
             },
             {
               "week": 15,
               "opp": "NE",
-              "proj": 9.8
+              "proj": 9.9
+            },
+            {
+              "week": 16,
+              "opp": "SF",
+              "proj": 9.4
             }
           ],
-          "gain_next": -1.5,
-          "gain_avg": 0.5,
+          "gain_next": 1.6,
+          "gain_avg": 0.54,
           "bid": 1,
           "max_bid": 1,
           "rival_top": 0,
@@ -983,11 +966,6 @@
           "pos": "K",
           "weeks": [
             {
-              "week": 13,
-              "opp": "NO",
-              "proj": 10.0
-            },
-            {
               "week": 14,
               "opp": "BUF",
               "proj": 9.2
@@ -995,71 +973,16 @@
             {
               "week": 15,
               "opp": "MIA",
-              "proj": 10.8
+              "proj": 10.7
+            },
+            {
+              "week": 16,
+              "opp": "CHI",
+              "proj": 8.1
             }
           ],
-          "gain_next": 0.1,
-          "gain_avg": 0.49,
-          "bid": 1,
-          "max_bid": 1,
-          "rival_top": 0,
-          "rival_team": "",
-          "rivals_n": 0,
-          "bid_note": "no other team gains enough from him to bid"
-        },
-        {
-          "player": "Matt Gay",
-          "team": "LV",
-          "pos": "K",
-          "weeks": [
-            {
-              "week": 13,
-              "opp": null,
-              "proj": 0.0
-            },
-            {
-              "week": 14,
-              "opp": "LAC",
-              "proj": 10.0
-            },
-            {
-              "week": 15,
-              "opp": "DEN",
-              "proj": 7.7
-            }
-          ],
-          "gain_next": -9.9,
-          "gain_avg": 0.48,
-          "bid": 1,
-          "max_bid": 1,
-          "rival_top": 0,
-          "rival_team": "",
-          "rivals_n": 0,
-          "bid_note": "no other team gains enough from him to bid"
-        },
-        {
-          "player": "Ryan Fitzgerald",
-          "team": "CAR",
-          "pos": "K",
-          "weeks": [
-            {
-              "week": 13,
-              "opp": "MIN",
-              "proj": 7.0
-            },
-            {
-              "week": 14,
-              "opp": "NO",
-              "proj": 9.4
-            },
-            {
-              "week": 15,
-              "opp": "CIN",
-              "proj": 8.6
-            }
-          ],
-          "gain_next": -2.9,
-          "gain_avg": 0.29,
+          "gain_next": 0.7,
+          "gain_avg": 0.45,
           "bid": 1,
           "max_bid": 1,
           "rival_top": 0,
@@ -1073,23 +996,53 @@
           "pos": "K",
           "weeks": [
             {
-              "week": 13,
-              "opp": "TEN",
-              "proj": 9.7
-            },
-            {
               "week": 14,
               "opp": "HOU",
-              "proj": 8.9
+              "proj": 9.1
             },
             {
               "week": 15,
               "opp": "ATL",
-              "proj": 10.4
+              "proj": 10.6
+            },
+            {
+              "week": 16,
+              "opp": "MIN",
+              "proj": 8.0
             }
           ],
-          "gain_next": -0.1,
-          "gain_avg": 0.24,
+          "gain_next": 0.6,
+          "gain_avg": 0.36,
+          "bid": 1,
+          "max_bid": 1,
+          "rival_top": 0,
+          "rival_team": "",
+          "rivals_n": 0,
+          "bid_note": "no other team gains enough from him to bid"
+        },
+        {
+          "player": "Ryan Fitzgerald",
+          "team": "CAR",
+          "pos": "K",
+          "weeks": [
+            {
+              "week": 14,
+              "opp": "NO",
+              "proj": 9.4
+            },
+            {
+              "week": 15,
+              "opp": "CIN",
+              "proj": 8.6
+            },
+            {
+              "week": 16,
+              "opp": "PIT",
+              "proj": 7.2
+            }
+          ],
+          "gain_next": 0.9,
+          "gain_avg": 0.29,
           "bid": 1,
           "max_bid": 1,
           "rival_top": 0,

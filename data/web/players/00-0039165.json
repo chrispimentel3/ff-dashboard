@@ -24,13 +24,13 @@
   "out_reason": null,
   "seasons": {
     "2026": {
-      "games": 4,
-      "pts_pg": 7.85,
-      "xfp_pg": 9.46775,
-      "vs_exp_pg": -1.617750000000001,
+      "games": 5,
+      "pts_pg": 11.379999999999999,
+      "xfp_pg": 7.5742,
+      "vs_exp_pg": 3.805799999999999,
       "usage_label": "Carry share",
-      "usage_value": 0.5089285714285714,
-      "usage_fmt": "51%",
+      "usage_value": 0.5228758169934641,
+      "usage_fmt": "52%",
       "ranks": {
         "pts_pg": null,
         "xfp_pg": null,
@@ -39,13 +39,13 @@
       "card": [
         {
           "stat": "Pts/game",
-          "value_fmt": "7.8",
+          "value_fmt": "11.4",
           "pos_rank": "\u2014",
           "means": "Half-PPR fantasy points per game."
         },
         {
           "stat": "Expected pts/g",
-          "value_fmt": "9.5",
+          "value_fmt": "7.6",
           "pos_rank": "\u2014",
           "means": "What his touches should score."
         },
@@ -57,31 +57,31 @@
         },
         {
           "stat": "Carry share",
-          "value_fmt": "51%",
+          "value_fmt": "52%",
           "pos_rank": "\u2014",
           "means": "His share of his team's carries."
         },
         {
           "stat": "Carries/g",
-          "value_fmt": "14.2",
+          "value_fmt": "16.0",
           "pos_rank": "\u2014",
           "means": ""
         },
         {
           "stat": "Yds/carry",
-          "value_fmt": "4.4",
+          "value_fmt": "4.5",
           "pos_rank": "\u2014",
           "means": ""
         },
         {
           "stat": "Rush EPA/carry",
-          "value_fmt": "-0.06",
+          "value_fmt": "-0.01",
           "pos_rank": "\u2014",
           "means": "Points added per carry. Above 0 is rare for backs."
         },
         {
           "stat": "Target share",
-          "value_fmt": "8.7%",
+          "value_fmt": "9.5%",
           "pos_rank": "\u2014",
           "means": "Receiving role \u2014 worth more than carries in half-PPR."
         },
@@ -99,13 +99,13 @@
         },
         {
           "stat": "Rec yds/g",
-          "value_fmt": "6.8",
+          "value_fmt": "8.2",
           "pos_rank": "\u2014",
           "means": ""
         },
         {
           "stat": "Rush TD",
-          "value_fmt": "0",
+          "value_fmt": "2",
           "pos_rank": "\u2014",
           "means": ""
         }
@@ -174,6 +174,22 @@
           "half_ppr": 8.5,
           "xfp": 9.734,
           "vs_exp": -1.234
+        },
+        {
+          "week": 13,
+          "game": "vs DAL",
+          "snap_pct": 0.57,
+          "carries": 23,
+          "rushing_yards": 111,
+          "rushing_tds": 2,
+          "targets": 2,
+          "tgt_pct": 0.15384615384615385,
+          "receptions": 2,
+          "receiving_yards": 14,
+          "receiving_tds": 0,
+          "half_ppr": 25.5,
+          "xfp": null,
+          "vs_exp": null
         }
       ],
       "role": {
@@ -183,112 +199,104 @@
         "rows": [
           {
             "metric": "target share",
-            "him": 0.09112791180238539,
-            "role_avg": 0.10821529745042494,
-            "vs_role": 84.20982425717811,
-            "nfl_avg": 0.05604171661472069,
-            "vs_nfl": 162.60728133807464,
+            "him": 0.09090619654982729,
+            "role_avg": 0.11100832562442182,
+            "vs_role": 81.8913320586361,
+            "nfl_avg": 0.05569254826487039,
+            "vs_nfl": 163.22865335140156,
             "fmt": "{:.1%}"
           },
           {
             "metric": "1D per target",
-            "him": 0.21451150844611278,
-            "role_avg": 0.2643979057591623,
-            "vs_role": 81.1320754716981,
-            "nfl_avg": 0.24385026737967913,
-            "vs_nfl": 87.96853526189274,
+            "him": 0.24770240700218818,
+            "role_avg": 0.26666666666666666,
+            "vs_role": 92.88840262582056,
+            "nfl_avg": 0.2451403887688985,
+            "vs_nfl": 101.04512285639923,
             "fmt": "{:.3f}"
           },
           {
             "metric": "1D per touch",
-            "him": 0.22395018679950188,
-            "role_avg": 0.24363636363636362,
-            "vs_role": 91.91985279084032,
-            "nfl_avg": 0.23429084380610413,
-            "vs_nfl": 95.58640156882953,
+            "him": 0.23841255144407952,
+            "role_avg": 0.24746743849493488,
+            "vs_role": 96.34097839056079,
+            "nfl_avg": 0.23491137536459503,
+            "vs_nfl": 101.49042423937559,
             "fmt": "{:.3f}"
           },
           {
             "metric": "carry share",
-            "him": 0.5167479750224855,
-            "role_avg": 0.5993680884676146,
-            "vs_role": 86.21546341308205,
-            "nfl_avg": 0.2560240963855422,
-            "vs_nfl": 201.83567965584137,
+            "him": 0.5559181028909338,
+            "role_avg": 0.6024299696253796,
+            "vs_role": 92.27929069276398,
+            "nfl_avg": 0.25512497446026017,
+            "vs_nfl": 217.90030712086443,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.585254482681813,
-            "role_avg": 0.6504065040650406,
-            "vs_role": 89.98287671232875,
-            "nfl_avg": 0.4218289085545723,
-            "vs_nfl": 138.7421465938004,
+            "him": 0.6193817878028404,
+            "role_avg": 0.6444444444444445,
+            "vs_role": 96.11096707285454,
+            "nfl_avg": 0.40852130325814534,
+            "vs_nfl": 151.61554192229036,
             "fmt": "{:.1%}"
           },
           {
             "metric": "rush yds over exp/att",
-            "him": 0.6803318402043184,
-            "role_avg": 0.3495877119113346,
-            "vs_role": 194.60976945804944,
-            "nfl_avg": 0.22359630218301735,
-            "vs_nfl": 304.2679299979904,
+            "him": 0.8091553206469261,
+            "role_avg": 0.4013958862371426,
+            "vs_role": 201.58535460646982,
+            "nfl_avg": 0.22581801938191015,
+            "vs_nfl": 358.3218570695453,
             "fmt": "{:+.2f}"
           },
           {
             "metric": "snap %",
-            "him": 0.5716728843478249,
-            "role_avg": 0.6287777480609789,
-            "vs_role": 90.91811631546224,
-            "nfl_avg": 0.31864165956237567,
-            "vs_nfl": 179.40933559439898,
+            "him": 0.620196460109219,
+            "role_avg": 0.6453102453102453,
+            "vs_role": 96.10826181925063,
+            "nfl_avg": 0.31752706196550845,
+            "vs_nfl": 195.32081967129724,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.17084213990294364,
-            "role_avg": 0.19352733822965915,
-            "vs_role": 88.27803940557745,
-            "nfl_avg": 0.08456323612952588,
-            "vs_nfl": 202.02885760103126,
+            "him": 0.1866158408597554,
+            "role_avg": 0.19648537805308441,
+            "vs_role": 94.97696098756899,
+            "nfl_avg": 0.08425439569402697,
+            "vs_nfl": 221.490925574326,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "DAL",
+        "opponent": "NYG",
         "home": true,
-        "ease_rank": 3,
+        "ease_rank": 19,
         "out_reason": null,
-        "projection": 15.1,
-        "proj_source": "FantasyPros",
-        "matchup_mult": 1.14,
-        "matchup_pct": 14.0,
+        "projection": 11.9,
+        "proj_source": "nflverse-est",
+        "matchup_mult": 1.048,
+        "matchup_pct": 4.8,
         "matchup_basis": "defense+vegas",
-        "matchup_def_rank": 1,
-        "matchup_def_pct": 9.8,
-        "matchup_vegas_pct": 8.0,
-        "matchup_baseline": 9.2,
-        "expected_pts": 10.5,
-        "delta_pts": 1.3,
+        "matchup_def_rank": 5,
+        "matchup_def_pct": 7.6,
+        "matchup_vegas_pct": 0.4,
+        "matchup_baseline": 11.9,
+        "expected_pts": 12.4,
+        "delta_pts": 0.6,
         "ml": {
-          "proj": 15.2,
-          "week": 1.3,
-          "call": "good",
-          "avg": 7.8,
+          "proj": 12.0,
+          "week": -2.7,
+          "call": "bad",
+          "avg": 11.4,
           "why": [
             {
-              "label": "Vegas line",
-              "pts": 1.9
-            },
-            {
               "label": "Teammates out",
-              "pts": -1.0
-            },
-            {
-              "label": "Opposing defense",
-              "pts": 0.4
+              "pts": -2.8
             }
           ]
         }

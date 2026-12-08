@@ -88,7 +88,7 @@
         {
           "stat": "EPA/dropback",
           "value_fmt": "+0.18",
-          "pos_rank": "#5 of 30",
+          "pos_rank": "#4 of 30",
           "means": "Points added per dropback, sacks included. Above +0.10 is good."
         },
         {
@@ -329,72 +329,76 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.09813103606516344,
-            "role_avg": 0.11752988047808766,
-            "vs_role": 83.49454255035938,
-            "nfl_avg": 0.11588582066397767,
-            "vs_nfl": 84.6790707464583,
+            "him": 0.0982615149667749,
+            "role_avg": 0.11894052973513243,
+            "vs_role": 82.6139880035784,
+            "nfl_avg": 0.11541428791853109,
+            "vs_nfl": 85.1380853609182,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.15838880355009388,
-            "role_avg": 0.17204301075268819,
+            "him": 0.18083900226757368,
+            "role_avg": 0.19642857142857142,
             "vs_role": 92.06349206349206,
-            "nfl_avg": 0.23333333333333334,
-            "vs_nfl": 67.88091580718309,
+            "nfl_avg": 0.24187725631768953,
+            "vs_nfl": 74.76478153450435,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.9482273663353168,
-            "role_avg": 0.9590557760601629,
-            "vs_role": 98.87093013825226,
-            "nfl_avg": 0.7626752259924015,
-            "vs_nfl": 124.32911598793218,
+            "him": 0.948089423725661,
+            "role_avg": 0.9571788413098237,
+            "vs_role": 99.05039505765458,
+            "nfl_avg": 0.7591804673692479,
+            "vs_nfl": 124.88327406670909,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.23879683794616585,
-            "role_avg": 0.2394908868332609,
-            "vs_role": 99.71019820575543,
-            "nfl_avg": 0.1833851927449909,
-            "vs_nfl": 130.21598656453602,
+            "him": 0.23876032741150227,
+            "role_avg": 0.23930928230173457,
+            "vs_role": 99.77060860951471,
+            "nfl_avg": 0.18299558161479937,
+            "vs_nfl": 130.47327443898953,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "LA",
+        "opponent": "CIN",
         "home": false,
-        "ease_rank": 26,
+        "ease_rank": 15,
         "out_reason": null,
-        "projection": 16.9,
+        "projection": 18.9,
         "proj_source": "FantasyPros",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null,
+        "matchup_mult": 1.045,
+        "matchup_pct": 4.5,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 7,
+        "matchup_def_pct": 12.2,
+        "matchup_vegas_pct": 1.1,
+        "matchup_baseline": 18.7,
+        "expected_pts": 19.5,
+        "delta_pts": 0.8,
         "ml": {
-          "proj": 16.4,
-          "week": -1.3,
-          "call": "bad",
-          "avg": 19.4,
+          "proj": 19.2,
+          "week": 1.2,
+          "call": "good",
+          "avg": 19.1,
           "why": [
             {
               "label": "Vegas line",
-              "pts": -2.1
+              "pts": 0.9
             },
             {
               "label": "Opposing defense",
-              "pts": 0.6
+              "pts": 0.5
+            },
+            {
+              "label": "Injury report",
+              "pts": -0.4
             }
           ]
         }
