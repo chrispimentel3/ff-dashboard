@@ -5,14 +5,14 @@
   "team": "SEA",
   "last_team": null,
   "bio": {
-    "jersey_number": 10,
-    "age": 33,
-    "height": "6'2\"",
-    "weight": 208,
-    "college": "Eastern Washington",
-    "draft_number": 69,
-    "entry_year": 2017,
-    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kjixprihktsfog6wx9sq"
+    "jersey_number": null,
+    "age": null,
+    "height": null,
+    "weight": null,
+    "college": null,
+    "draft_number": null,
+    "entry_year": null,
+    "headshot_url": null
   },
   "ownership": {
     "kind": "waivers",
@@ -20,14 +20,14 @@
     "slot": null,
     "waiver_until": "Dec 2"
   },
-  "nfl_status": "Active",
+  "nfl_status": null,
   "out_reason": null,
   "seasons": {
     "2026": {
       "games": 12,
       "pts_pg": 5.8500000000000005,
-      "xfp_pg": 4.606666666666667,
-      "vs_exp_pg": 1.243333333333333,
+      "xfp_pg": 4.693833333333334,
+      "vs_exp_pg": 1.1561666666666663,
       "usage_label": "Target share",
       "usage_value": 0.12386706948640483,
       "usage_fmt": "12.4%",
@@ -45,7 +45,7 @@
         },
         {
           "stat": "Expected pts/g",
-          "value_fmt": "4.6",
+          "value_fmt": "4.7",
           "pos_rank": "#84 of 143",
           "means": "What his targets should score."
         },
@@ -342,8 +342,8 @@
           "receiving_air_yards": 4,
           "receiving_yards_after_catch": 8,
           "half_ppr": 1.7000000000000002,
-          "xfp": null,
-          "vs_exp": null
+          "xfp": 1.046,
+          "vs_exp": 0.6540000000000001
         }
       ],
       "role": {
@@ -362,11 +362,11 @@
           },
           {
             "metric": "air-yards share",
-            "him": 0.18815204949695924,
-            "role_avg": 0.23989151105153225,
-            "vs_role": 78.43214154274155,
-            "nfl_avg": 0.15890274314214464,
-            "vs_nfl": 118.40704935386167,
+            "him": 0.16289304235301583,
+            "role_avg": 0.23808787128712872,
+            "vs_role": 68.41719465691321,
+            "nfl_avg": 0.15828195921685523,
+            "vs_nfl": 102.91320827653084,
             "fmt": "{:.1%}"
           },
           {
@@ -434,11 +434,11 @@
           },
           {
             "metric": "xFP share",
-            "him": 0.09698211636619464,
-            "role_avg": 0.11942785690811887,
-            "vs_role": 81.20560719833335,
-            "nfl_avg": 0.07363211456093435,
-            "vs_nfl": 131.71170887118413,
+            "him": 0.07754761633558527,
+            "role_avg": 0.11850490472686563,
+            "vs_role": 65.43831794499967,
+            "nfl_avg": 0.0736953140676634,
+            "vs_nfl": 105.22733679428366,
             "fmt": "{:.1%}"
           }
         ]
@@ -449,29 +449,17 @@
         "home": true,
         "ease_rank": 18,
         "out_reason": null,
-        "projection": 6.5,
+        "projection": 6.4,
         "proj_source": "nflverse-est",
         "matchup_mult": 0.988,
         "matchup_pct": -1.2,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 21,
-        "matchup_def_pct": -4.1,
+        "matchup_def_pct": -4.0,
         "matchup_vegas_pct": 0.3,
-        "matchup_baseline": 6.5,
-        "expected_pts": 6.4,
-        "delta_pts": -0.1,
-        "ml": {
-          "proj": 4.3,
-          "week": -0.4,
-          "call": "normal",
-          "avg": 5.9,
-          "why": [
-            {
-              "label": "Teammates out",
-              "pts": -0.4
-            }
-          ]
-        }
+        "matchup_baseline": 6.4,
+        "expected_pts": 6.3,
+        "delta_pts": -0.1
       }
     },
     "2025": {
