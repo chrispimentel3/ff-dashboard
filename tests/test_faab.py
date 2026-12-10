@@ -36,6 +36,14 @@ def test_budgets_parse():
     assert row["seat"] == 8
 
 
+def test_budgets_parse_clinched_rows():
+    # Yahoo prefixes a clinched team's rank with "*" once the playoff race settles.
+    df = faab.parse_budgets("*1\t Crabcakes and Football\t10-3-0\t1468.38\t1236.88\tW-5\t$75\t12\t13\n"
+                            "8\t TaylorMade\t5-8-0\t1317.54\t1412.12\tL-6\t$33\t5\t25\n")
+    assert df["team"].tolist() == ["Crabcakes and Football", "TaylorMade"]
+    assert df["faab_left"].tolist() == [75, 33]
+
+
 def test_bids_parse_winner_and_losers():
     df = faab.parse_bids(OFFERS)
     assert len(df) == 2

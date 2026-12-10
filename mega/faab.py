@@ -50,8 +50,9 @@ SATURATION = 90.0
 
 # "1  Don R.I.C.O  2-0-0  267.18  155.36  W-2  $93  12  1"  — tab-separated on the league
 # home page. Team names contain spaces and apostrophes, so anchor on the money column.
+# Once a team clinches, Yahoo marks its rank ("*1"); from 2026-12-01 those rows went unread.
 _HOME_ROW = re.compile(
-    r"^\s*(?P<rank>\d{1,2})\s*\t\s*(?P<team>.+?)\t.*?\$(?P<faab>\d+)\b",
+    r"^\s*[^\d\t\n]{0,3}(?P<rank>\d{1,2})\s*\t\s*(?P<team>.+?)\t.*?\$(?P<faab>\d+)\b",
     re.MULTILINE,
 )
 
