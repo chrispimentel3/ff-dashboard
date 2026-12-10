@@ -5,22 +5,22 @@
   "team": "NO",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 30,
+    "age": 23,
+    "height": "5'11\"",
+    "weight": 227,
+    "college": "Notre Dame",
+    "draft_number": 147,
+    "entry_year": 2024,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lcoend1mysjfhl8f4rrt"
   },
   "ownership": {
-    "kind": "free_agent",
-    "team": null,
-    "slot": null,
+    "kind": "other_team",
+    "team": "deez nuts",
+    "slot": "BN",
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -287,7 +287,27 @@
         "matchup_vegas_pct": -2.0,
         "matchup_baseline": 6.5,
         "expected_pts": 6.7,
-        "delta_pts": 0.2
+        "delta_pts": 0.2,
+        "ml": {
+          "proj": 7.0,
+          "week": -2.1,
+          "call": "bad",
+          "avg": 7.3,
+          "why": [
+            {
+              "label": "Teammates out",
+              "pts": -2.6
+            },
+            {
+              "label": "Opposing defense",
+              "pts": 0.7
+            },
+            {
+              "label": "Vegas line",
+              "pts": -0.3
+            }
+          ]
+        }
       }
     },
     "2025": {

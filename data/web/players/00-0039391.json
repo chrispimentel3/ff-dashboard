@@ -5,22 +5,22 @@
   "team": "LAC",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 28,
+    "age": 25,
+    "height": "5'8\"",
+    "weight": 215,
+    "college": "Troy",
+    "draft_number": 181,
+    "entry_year": 2024,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqdctdun0bv60d5ziwtl"
   },
   "ownership": {
-    "kind": "other_team",
-    "team": "Saquon Hater",
-    "slot": "BN",
-    "waiver_until": null
+    "kind": "waivers",
+    "team": null,
+    "slot": null,
+    "waiver_until": "Dec 12"
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -350,15 +350,35 @@
         "out_reason": null,
         "projection": 5.7,
         "proj_source": "nflverse-est",
-        "matchup_mult": 1.059,
-        "matchup_pct": 5.9,
+        "matchup_mult": 1.06,
+        "matchup_pct": 6.0,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 4,
         "matchup_def_pct": 7.7,
         "matchup_vegas_pct": 1.5,
         "matchup_baseline": 5.7,
         "expected_pts": 6.0,
-        "delta_pts": 0.3
+        "delta_pts": 0.3,
+        "ml": {
+          "proj": 3.5,
+          "week": -1.0,
+          "call": "bad",
+          "avg": 5.3,
+          "why": [
+            {
+              "label": "Teammates out",
+              "pts": -0.5
+            },
+            {
+              "label": "Injury report",
+              "pts": -0.5
+            },
+            {
+              "label": "Game setting",
+              "pts": -0.5
+            }
+          ]
+        }
       }
     },
     "2025": {

@@ -5,22 +5,22 @@
   "team": "LAC",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 86,
+    "age": 23,
+    "height": "6'5\"",
+    "weight": 236,
+    "college": "Syracuse",
+    "draft_number": 165,
+    "entry_year": 2025,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r8b4oghjwhw8x9nv1wbs"
   },
   "ownership": {
-    "kind": "waivers",
+    "kind": "free_agent",
     "team": null,
     "slot": null,
-    "waiver_until": "Dec 2"
+    "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -416,15 +416,31 @@
         "out_reason": null,
         "projection": 3.0,
         "proj_source": "nflverse-est",
-        "matchup_mult": 1.037,
-        "matchup_pct": 3.7,
+        "matchup_mult": 1.038,
+        "matchup_pct": 3.8,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 9,
         "matchup_def_pct": 7.2,
-        "matchup_vegas_pct": 1.8,
+        "matchup_vegas_pct": 1.9,
         "matchup_baseline": 3.0,
         "expected_pts": 3.2,
-        "delta_pts": 0.1
+        "delta_pts": 0.1,
+        "ml": {
+          "proj": 3.2,
+          "week": 0.2,
+          "call": "normal",
+          "avg": 3.1,
+          "why": [
+            {
+              "label": "Teammates out",
+              "pts": -0.5
+            },
+            {
+              "label": "Vegas line",
+              "pts": 0.4
+            }
+          ]
+        }
       }
     },
     "2025": {

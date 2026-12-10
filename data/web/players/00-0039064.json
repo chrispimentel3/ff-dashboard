@@ -5,14 +5,14 @@
   "team": "BAL",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 4,
+    "age": 26,
+    "height": "5'9\"",
+    "weight": 183,
+    "college": "Boston College",
+    "draft_number": 22,
+    "entry_year": 2023,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xzhto2dejy2pflkfx40c"
   },
   "ownership": {
     "kind": "other_team",
@@ -20,7 +20,7 @@
     "slot": "WR",
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -432,8 +432,8 @@
         "home": true,
         "ease_rank": 19,
         "out_reason": null,
-        "projection": 13.1,
-        "proj_source": "FantasyPros",
+        "projection": 12.3,
+        "proj_source": "nflverse-est",
         "matchup_mult": 0.967,
         "matchup_pct": -3.3,
         "matchup_basis": "defense+vegas",
@@ -442,7 +442,31 @@
         "matchup_vegas_pct": 0.7,
         "matchup_baseline": 12.3,
         "expected_pts": 11.9,
-        "delta_pts": -0.4
+        "delta_pts": -0.4,
+        "ml": {
+          "proj": 12.0,
+          "week": -0.3,
+          "call": "normal",
+          "avg": 13.3,
+          "why": [
+            {
+              "label": "Teammates out",
+              "pts": -0.5
+            },
+            {
+              "label": "Game setting",
+              "pts": -0.5
+            },
+            {
+              "label": "Quarterback",
+              "pts": 0.3
+            },
+            {
+              "label": "Injury report",
+              "pts": 0.3
+            }
+          ]
+        }
       }
     },
     "2025": {

@@ -5,14 +5,14 @@
   "team": "CHI",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 4,
+    "age": 27,
+    "height": "5'8\"",
+    "weight": 204,
+    "college": "Georgia",
+    "draft_number": 35,
+    "entry_year": 2020,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo"
   },
   "ownership": {
     "kind": "other_team",
@@ -20,7 +20,7 @@
     "slot": "RB",
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -391,15 +391,35 @@
         "out_reason": null,
         "projection": 14.2,
         "proj_source": "nflverse-est",
-        "matchup_mult": 1.075,
-        "matchup_pct": 7.5,
+        "matchup_mult": 1.056,
+        "matchup_pct": 5.6,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 12,
         "matchup_def_pct": 3.2,
-        "matchup_vegas_pct": 5.5,
+        "matchup_vegas_pct": 3.7,
         "matchup_baseline": 14.2,
-        "expected_pts": 15.3,
-        "delta_pts": 1.1
+        "expected_pts": 15.0,
+        "delta_pts": 0.8,
+        "ml": {
+          "proj": 12.6,
+          "week": 0.6,
+          "call": "normal",
+          "avg": 15.2,
+          "why": [
+            {
+              "label": "Teammates out",
+              "pts": -1.0
+            },
+            {
+              "label": "Vegas line",
+              "pts": 0.8
+            },
+            {
+              "label": "Opposing defense",
+              "pts": 0.6
+            }
+          ]
+        }
       }
     },
     "2025": {

@@ -5,22 +5,22 @@
   "team": "IND",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 28,
+    "age": 27,
+    "height": "5'10\"",
+    "weight": 226,
+    "college": "Wisconsin",
+    "draft_number": 41,
+    "entry_year": 2020,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/d7pmatz5wylijbsplnkg"
   },
   "ownership": {
     "kind": "other_team",
     "team": "MAYE DAY MAYE DAY",
-    "slot": "RB",
+    "slot": "BN",
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -389,8 +389,8 @@
         "home": false,
         "ease_rank": 17,
         "out_reason": null,
-        "projection": 15.1,
-        "proj_source": "FantasyPros",
+        "projection": 15.9,
+        "proj_source": "nflverse-est",
         "matchup_mult": 1.003,
         "matchup_pct": 0.3,
         "matchup_basis": "defense+vegas",
@@ -399,7 +399,27 @@
         "matchup_vegas_pct": -1.2,
         "matchup_baseline": 15.9,
         "expected_pts": 15.9,
-        "delta_pts": 0.0
+        "delta_pts": 0.0,
+        "ml": {
+          "proj": 15.4,
+          "week": -0.4,
+          "call": "normal",
+          "avg": 15.7,
+          "why": [
+            {
+              "label": "Teammates out",
+              "pts": -0.5
+            },
+            {
+              "label": "Vegas line",
+              "pts": -0.4
+            },
+            {
+              "label": "Opposing defense",
+              "pts": 0.4
+            }
+          ]
+        }
       }
     },
     "2025": {

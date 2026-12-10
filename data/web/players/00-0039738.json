@@ -5,14 +5,14 @@
   "team": "LA",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 24,
+    "age": 26,
+    "height": "5'8\"",
+    "weight": 202,
+    "college": "Michigan",
+    "draft_number": 83,
+    "entry_year": 2024,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/axzqbqjkrbwfzodwwakq"
   },
   "ownership": {
     "kind": "other_team",
@@ -20,7 +20,7 @@
     "slot": "RB",
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -389,8 +389,8 @@
         "home": false,
         "ease_rank": 30,
         "out_reason": null,
-        "projection": 14.2,
-        "proj_source": "nflverse-est",
+        "projection": 14.3,
+        "proj_source": "FantasyPros",
         "matchup_mult": 0.909,
         "matchup_pct": -9.1,
         "matchup_basis": "defense+vegas",
@@ -399,7 +399,27 @@
         "matchup_vegas_pct": -6.8,
         "matchup_baseline": 14.2,
         "expected_pts": 12.9,
-        "delta_pts": -1.3
+        "delta_pts": -1.3,
+        "ml": {
+          "proj": 11.6,
+          "week": -2.9,
+          "call": "bad",
+          "avg": 12.4,
+          "why": [
+            {
+              "label": "Vegas line",
+              "pts": -1.6
+            },
+            {
+              "label": "Teammates out",
+              "pts": -0.8
+            },
+            {
+              "label": "Opposing defense",
+              "pts": -0.5
+            }
+          ]
+        }
       }
     },
     "2025": {

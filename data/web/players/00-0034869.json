@@ -5,22 +5,22 @@
   "team": "SEA",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 14,
+    "age": 29,
+    "height": "6'3\"",
+    "weight": 225,
+    "college": "USC",
+    "draft_number": 3,
+    "entry_year": 2018,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fyay8vruj0cqmhopufzk"
   },
   "ownership": {
     "kind": "waivers",
     "team": null,
     "slot": null,
-    "waiver_until": "Dec 2"
+    "waiver_until": "Dec 12"
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -313,15 +313,39 @@
         "out_reason": null,
         "projection": 14.2,
         "proj_source": "nflverse-est",
-        "matchup_mult": 1.044,
-        "matchup_pct": 4.4,
+        "matchup_mult": 1.048,
+        "matchup_pct": 4.8,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 3,
         "matchup_def_pct": 14.8,
-        "matchup_vegas_pct": 0.4,
+        "matchup_vegas_pct": 0.7,
         "matchup_baseline": 14.2,
-        "expected_pts": 14.8,
-        "delta_pts": 0.6
+        "expected_pts": 14.9,
+        "delta_pts": 0.7,
+        "ml": {
+          "proj": 15.8,
+          "week": 0.7,
+          "call": "normal",
+          "avg": 13.8,
+          "why": [
+            {
+              "label": "Vegas line",
+              "pts": -0.5
+            },
+            {
+              "label": "Quarterback",
+              "pts": 0.5
+            },
+            {
+              "label": "Injury report",
+              "pts": 0.4
+            },
+            {
+              "label": "Opposing defense",
+              "pts": 0.3
+            }
+          ]
+        }
       }
     },
     "2025": {

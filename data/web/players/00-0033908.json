@@ -5,22 +5,22 @@
   "team": "SEA",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 10,
+    "age": 33,
+    "height": "6'2\"",
+    "weight": 208,
+    "college": "Eastern Washington",
+    "draft_number": 69,
+    "entry_year": 2017,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kjixprihktsfog6wx9sq"
   },
   "ownership": {
-    "kind": "waivers",
+    "kind": "free_agent",
     "team": null,
     "slot": null,
-    "waiver_until": "Dec 2"
+    "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -451,15 +451,27 @@
         "out_reason": null,
         "projection": 6.4,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.988,
-        "matchup_pct": -1.2,
+        "matchup_mult": 0.991,
+        "matchup_pct": -0.9,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 21,
         "matchup_def_pct": -4.0,
-        "matchup_vegas_pct": 0.3,
+        "matchup_vegas_pct": 0.6,
         "matchup_baseline": 6.4,
-        "expected_pts": 6.3,
-        "delta_pts": -0.1
+        "expected_pts": 6.4,
+        "delta_pts": -0.1,
+        "ml": {
+          "proj": 4.4,
+          "week": -0.4,
+          "call": "normal",
+          "avg": 5.9,
+          "why": [
+            {
+              "label": "Teammates out",
+              "pts": -0.4
+            }
+          ]
+        }
       }
     },
     "2025": {

@@ -5,22 +5,22 @@
   "team": "ATL",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 4,
+    "age": 26,
+    "height": "5'11\"",
+    "weight": 182,
+    "college": "Penn State",
+    "draft_number": 16,
+    "entry_year": 2022,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mzzh72ip9p7gqhkpsn4u"
   },
   "ownership": {
-    "kind": "waivers",
+    "kind": "free_agent",
     "team": null,
     "slot": null,
-    "waiver_until": "Dec 2"
+    "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -417,15 +417,31 @@
         "out_reason": null,
         "projection": 5.9,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.922,
-        "matchup_pct": -7.8,
+        "matchup_mult": 0.919,
+        "matchup_pct": -8.1,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 17,
         "matchup_def_pct": -1.5,
-        "matchup_vegas_pct": -7.2,
+        "matchup_vegas_pct": -7.6,
         "matchup_baseline": 5.9,
         "expected_pts": 5.4,
-        "delta_pts": -0.5
+        "delta_pts": -0.5,
+        "ml": {
+          "proj": 2.9,
+          "week": -2.9,
+          "call": "bad",
+          "avg": 6.3,
+          "why": [
+            {
+              "label": "Vegas line",
+              "pts": -1.5
+            },
+            {
+              "label": "Injury report",
+              "pts": -0.6
+            }
+          ]
+        }
       }
     },
     "2025": {

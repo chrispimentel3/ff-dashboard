@@ -5,14 +5,14 @@
   "team": "PIT",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
+    "jersey_number": 30,
+    "age": 28,
+    "height": "5'8\"",
+    "weight": 215,
+    "college": "Oklahoma State",
     "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "entry_year": 2022,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dkiteytgnxar1mpaxcxv"
   },
   "ownership": {
     "kind": "other_team",
@@ -20,7 +20,7 @@
     "slot": "RB",
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -391,15 +391,35 @@
         "out_reason": null,
         "projection": 9.9,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.859,
-        "matchup_pct": -14.1,
+        "matchup_mult": 0.85,
+        "matchup_pct": -15.0,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 30,
         "matchup_def_pct": -11.7,
-        "matchup_vegas_pct": -7.7,
+        "matchup_vegas_pct": -8.7,
         "matchup_baseline": 9.9,
-        "expected_pts": 8.5,
-        "delta_pts": -1.4
+        "expected_pts": 8.4,
+        "delta_pts": -1.5,
+        "ml": {
+          "proj": 11.2,
+          "week": -2.2,
+          "call": "bad",
+          "avg": 12.8,
+          "why": [
+            {
+              "label": "Vegas line",
+              "pts": -1.4
+            },
+            {
+              "label": "Teammates out",
+              "pts": -0.8
+            },
+            {
+              "label": "Opposing defense",
+              "pts": -0.3
+            }
+          ]
+        }
       }
     },
     "2025": {
