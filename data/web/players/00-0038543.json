@@ -33,7 +33,7 @@
       "usage_fmt": "36.3%",
       "ranks": {
         "pts_pg": "#1 of 144",
-        "xfp_pg": "#10 of 143",
+        "xfp_pg": "#11 of 143",
         "tgt_share": "#2 of 144"
       },
       "card": [
@@ -46,13 +46,13 @@
         {
           "stat": "Expected pts/g",
           "value_fmt": "14.1",
-          "pos_rank": "#10 of 143",
+          "pos_rank": "#11 of 143",
           "means": "What his targets should score."
         },
         {
           "stat": "Snap share",
           "value_fmt": "83%",
-          "pos_rank": "#15 of 142",
+          "pos_rank": "#15 of 143",
           "means": "Share of his offense's plays he was on the field for."
         },
         {
@@ -76,13 +76,13 @@
         {
           "stat": "Targets per route (est.)",
           "value_fmt": "35.9%",
-          "pos_rank": "#4 of 127",
+          "pos_rank": "#4 of 128",
           "means": "How often he's thrown to when he's actually in a route. Around 20%+ is a featured receiver. This is what separates a real role from empty snaps."
         },
         {
           "stat": "1st downs per route (est.)",
           "value_fmt": "18.9%",
-          "pos_rank": "#2 of 127",
+          "pos_rank": "#2 of 128",
           "means": "The single best read on a receiver. 12%+ is the league-winner line for a WR. Tight ends read lower \u2014 the route estimate counts their blocking snaps, so judge a TE against TEs."
         },
         {
@@ -118,7 +118,7 @@
         {
           "stat": "Yds per route (est.)",
           "value_fmt": "4.12",
-          "pos_rank": "#1 of 127",
+          "pos_rank": "#1 of 128",
           "means": "Receiving yards per route run. About 2.0+ is a WR1's efficiency; on the same route estimate."
         },
         {
@@ -362,11 +362,11 @@
           },
           {
             "metric": "air-yards share",
-            "him": 0.5140710063987011,
-            "role_avg": 0.34005243227497817,
-            "vs_role": 151.17404188510713,
-            "nfl_avg": 0.15947057722422853,
-            "vs_nfl": 322.3610369678889,
+            "him": 0.5133701907269395,
+            "role_avg": 0.3373013579890205,
+            "vs_role": 152.19926589908667,
+            "nfl_avg": 0.1579732889505986,
+            "vs_nfl": 324.97278124498666,
             "fmt": "{:.1%}"
           },
           {
@@ -383,8 +383,8 @@
             "him": 0.3323755651823124,
             "role_avg": 0.2929512854940856,
             "vs_role": 113.45762303849756,
-            "nfl_avg": 0.20779501999870909,
-            "vs_nfl": 159.95357597327276,
+            "nfl_avg": 0.2069777924027951,
+            "vs_nfl": 160.58513395267227,
             "fmt": "{:.3f}"
           },
           {
@@ -392,8 +392,8 @@
             "him": 0.15098597198019914,
             "role_avg": 0.12319850572134997,
             "vs_role": 122.5550351411719,
-            "nfl_avg": 0.078981540667512,
-            "vs_nfl": 191.1661518680721,
+            "nfl_avg": 0.07867091775363422,
+            "vs_nfl": 191.92094905137205,
             "fmt": "{:.3f}"
           },
           {
@@ -428,17 +428,17 @@
             "him": 0.7801272563635656,
             "role_avg": 0.7399529964747356,
             "vs_role": 105.42929889874455,
-            "nfl_avg": 0.46397268278431086,
-            "vs_nfl": 168.14077322009646,
+            "nfl_avg": 0.46579869987583084,
+            "vs_nfl": 167.4816302775268,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.17206990699290267,
-            "role_avg": 0.15870799274618477,
-            "vs_role": 108.419181677943,
-            "nfl_avg": 0.07315632447789731,
-            "vs_nfl": 235.20851849916278,
+            "him": 0.17224054092382077,
+            "role_avg": 0.15939921448649558,
+            "vs_role": 108.05607887008321,
+            "nfl_avg": 0.07334897609497662,
+            "vs_nfl": 234.82337463142423,
             "fmt": "{:.1%}"
           }
         ]
@@ -449,23 +449,28 @@
         "home": true,
         "ease_rank": 18,
         "out_reason": null,
-        "projection": 18.0,
+        "projection": 17.8,
         "proj_source": "FantasyPros",
-        "matchup_mult": 0.991,
-        "matchup_pct": -0.9,
+        "matchup_mult": 0.997,
+        "matchup_pct": -0.3,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 21,
-        "matchup_def_pct": -4.1,
-        "matchup_vegas_pct": 0.6,
-        "matchup_baseline": 17.6,
-        "expected_pts": 17.5,
-        "delta_pts": -0.2,
+        "matchup_def_pct": -4.0,
+        "matchup_vegas_pct": 1.2,
+        "matchup_baseline": 17.9,
+        "expected_pts": 17.9,
+        "delta_pts": -0.1,
         "ml": {
           "proj": 15.7,
           "week": -0.4,
           "call": "normal",
           "avg": 20.9,
-          "why": []
+          "why": [
+            {
+              "label": "Teammates out",
+              "pts": -0.3
+            }
+          ]
         }
       }
     },
