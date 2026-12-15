@@ -5,14 +5,14 @@
   "team": "GB",
   "last_team": null,
   "bio": {
-    "jersey_number": 10,
-    "age": 28,
-    "height": "6'4\"",
-    "weight": 220,
-    "college": "Utah State",
-    "draft_number": 26,
-    "entry_year": 2020,
-    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thz8stjkbjwddxqnozi5"
+    "jersey_number": null,
+    "age": null,
+    "height": null,
+    "weight": null,
+    "college": null,
+    "draft_number": null,
+    "entry_year": null,
+    "headshot_url": null
   },
   "ownership": {
     "kind": "other_team",
@@ -20,39 +20,39 @@
     "slot": "QB",
     "waiver_until": null
   },
-  "nfl_status": "Active",
+  "nfl_status": null,
   "out_reason": null,
   "seasons": {
     "2026": {
-      "games": 12,
-      "pts_pg": 19.85,
-      "xfp_pg": 20.1912,
-      "vs_exp_pg": -0.3411999999999982,
+      "games": 13,
+      "pts_pg": 20.575384615384618,
+      "xfp_pg": 20.09503076923077,
+      "vs_exp_pg": 0.48035384615384547,
       "usage_label": "Pass att/g",
-      "usage_value": 35.666666666666664,
-      "usage_fmt": "35.7",
+      "usage_value": 35.61538461538461,
+      "usage_fmt": "35.6",
       "ranks": {
-        "pts_pg": "#6 of 30",
-        "xfp_pg": "#7 of 30",
-        "att_pg": "#7 of 30"
+        "pts_pg": "#5 of 30",
+        "xfp_pg": "#6 of 30",
+        "att_pg": "#8 of 30"
       },
       "card": [
         {
           "stat": "Pts/game",
-          "value_fmt": "19.9",
-          "pos_rank": "#6 of 30",
+          "value_fmt": "20.6",
+          "pos_rank": "#5 of 30",
           "means": "Half-PPR fantasy points per game."
         },
         {
           "stat": "Expected pts/g",
-          "value_fmt": "20.2",
-          "pos_rank": "#7 of 30",
+          "value_fmt": "20.1",
+          "pos_rank": "#6 of 30",
           "means": "What his volume should score."
         },
         {
           "stat": "Pass att/g",
-          "value_fmt": "35.7",
-          "pos_rank": "#7 of 30",
+          "value_fmt": "35.6",
+          "pos_rank": "#8 of 30",
           "means": "Dropback volume."
         },
         {
@@ -63,38 +63,38 @@
         },
         {
           "stat": "Pass TD",
-          "value_fmt": "24",
-          "pos_rank": "#6 of 30",
+          "value_fmt": "27",
+          "pos_rank": "#4 of 30",
           "means": ""
         },
         {
           "stat": "Completion %",
-          "value_fmt": "62.6%",
-          "pos_rank": "#20 of 30",
+          "value_fmt": "63.3%",
+          "pos_rank": "#19 of 30",
           "means": ""
         },
         {
           "stat": "CPOE",
-          "value_fmt": "+0.7",
-          "pos_rank": "#14 of 30",
+          "value_fmt": "+1.0",
+          "pos_rank": "#16 of 30",
           "means": "Completion % over expected, given throw difficulty. Plus is accurate."
         },
         {
           "stat": "Yds/att",
           "value_fmt": "7.9",
-          "pos_rank": "#8 of 30",
+          "pos_rank": "#5 of 30",
           "means": ""
         },
         {
           "stat": "EPA/dropback",
-          "value_fmt": "+0.12",
-          "pos_rank": "#9 of 30",
+          "value_fmt": "+0.14",
+          "pos_rank": "#7 of 30",
           "means": "Points added per dropback, sacks included. Above +0.10 is good."
         },
         {
           "stat": "Carries/g",
           "value_fmt": "1.2",
-          "pos_rank": "#29 of 30",
+          "pos_rank": "#30 of 30",
           "means": "Rushing volume \u2014 the fantasy QB cheat code."
         },
         {
@@ -105,14 +105,14 @@
         },
         {
           "stat": "Rush TD",
-          "value_fmt": "2",
-          "pos_rank": "#8 of 30",
+          "value_fmt": "3",
+          "pos_rank": "#5 of 30",
           "means": ""
         },
         {
           "stat": "INT",
           "value_fmt": "10",
-          "pos_rank": "#21 of 30",
+          "pos_rank": "#20 of 30",
           "means": ""
         }
       ],
@@ -320,6 +320,23 @@
           "half_ppr": 24.759999999999998,
           "xfp": 21.3444,
           "vs_exp": 3.4155999999999977
+        },
+        {
+          "week": 14,
+          "game": "vs BUF",
+          "snap_pct": 1.0,
+          "completions": 25,
+          "attempts": 35,
+          "passing_yards": 282,
+          "passing_tds": 3,
+          "passing_interceptions": 0,
+          "sacks_suffered": 0,
+          "carries": 2,
+          "rushing_yards": 0,
+          "rushing_tds": 1,
+          "half_ppr": 29.28,
+          "xfp": 18.941,
+          "vs_exp": 10.339000000000002
         }
       ],
       "role": {
@@ -329,68 +346,72 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.04277881139751409,
-            "role_avg": 0.11894052973513243,
-            "vs_role": 35.966555296817525,
-            "nfl_avg": 0.11570502931194077,
-            "vs_nfl": 36.97230073049151,
+            "him": 0.05698560904574268,
+            "role_avg": 0.12583518930957685,
+            "vs_role": 45.285908781484004,
+            "nfl_avg": 0.11886421990635855,
+            "vs_nfl": 47.94176842336243,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.14606227106227107,
-            "role_avg": 0.19642857142857142,
-            "vs_role": 74.35897435897436,
-            "nfl_avg": 0.24187725631768953,
-            "vs_nfl": 60.38693893171506,
+            "him": 0.2534246575342466,
+            "role_avg": 0.23275862068965517,
+            "vs_role": 108.87874175545409,
+            "nfl_avg": 0.2483221476510067,
+            "vs_nfl": 102.05479452054794,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.952021255750251,
-            "role_avg": 0.9571788413098237,
-            "vs_role": 99.46116803496042,
-            "nfl_avg": 0.7624877250409166,
-            "vs_nfl": 124.85725664621862,
+            "him": 0.9854437570676318,
+            "role_avg": 0.973093121197941,
+            "vs_role": 101.26921417905886,
+            "nfl_avg": 0.7720715522215811,
+            "vs_nfl": 127.63632518671194,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.24712771444528192,
-            "role_avg": 0.23904223056396928,
-            "vs_role": 103.38244998058991,
-            "nfl_avg": 0.18279286184422633,
-            "vs_nfl": 135.19549502752517,
+            "him": 0.2475723682036359,
+            "role_avg": 0.24250620484723096,
+            "vs_role": 102.08908607497133,
+            "nfl_avg": 0.18507653884646247,
+            "vs_nfl": 133.76755894977015,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "BUF",
+        "opponent": "MIA",
         "home": true,
-        "ease_rank": 24,
+        "ease_rank": 16,
         "out_reason": null,
-        "projection": 17.4,
-        "proj_source": "nflverse-est",
-        "matchup_mult": 0.973,
-        "matchup_pct": -2.7,
+        "projection": 21.1,
+        "proj_source": "FantasyPros",
+        "matchup_mult": 1.094,
+        "matchup_pct": 9.4,
         "matchup_basis": "defense+vegas",
-        "matchup_def_rank": 25,
-        "matchup_def_pct": -9.6,
-        "matchup_vegas_pct": 0.2,
-        "matchup_baseline": 17.4,
-        "expected_pts": 16.9,
-        "delta_pts": -0.5,
+        "matchup_def_rank": 10,
+        "matchup_def_pct": 8.8,
+        "matchup_vegas_pct": 6.8,
+        "matchup_baseline": 19.4,
+        "expected_pts": 21.3,
+        "delta_pts": 1.8,
         "ml": {
-          "proj": 18.8,
-          "week": 0.7,
-          "call": "normal",
-          "avg": 19.9,
+          "proj": 20.8,
+          "week": 1.8,
+          "call": "good",
+          "avg": 20.6,
           "why": [
             {
               "label": "Vegas line",
-              "pts": 0.9
+              "pts": 2.3
+            },
+            {
+              "label": "Opposing defense",
+              "pts": -0.3
             }
           ]
         }

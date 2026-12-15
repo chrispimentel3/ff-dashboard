@@ -5,14 +5,14 @@
   "team": "LAC",
   "last_team": null,
   "bio": {
-    "jersey_number": 44,
-    "age": 26,
-    "height": "6'4\"",
-    "weight": 296,
-    "college": "Boise State",
-    "draft_number": 200,
-    "entry_year": 2023,
-    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/biif35k2hwpqmhlxn0sa"
+    "jersey_number": null,
+    "age": null,
+    "height": null,
+    "weight": null,
+    "college": null,
+    "draft_number": null,
+    "entry_year": null,
+    "headshot_url": null
   },
   "ownership": {
     "kind": "free_agent",
@@ -20,11 +20,11 @@
     "slot": null,
     "waiver_until": null
   },
-  "nfl_status": "Active",
+  "nfl_status": null,
   "out_reason": null,
   "seasons": {
     "2026": {
-      "games": 2,
+      "games": 3,
       "pts_pg": 0.0,
       "xfp_pg": null,
       "vs_exp_pg": null,
@@ -142,59 +142,75 @@
           "half_ppr": 0.0,
           "xfp": null,
           "vs_exp": null
+        },
+        {
+          "week": 14,
+          "game": "@ LV",
+          "snap_pct": 0.33,
+          "carries": 0,
+          "rushing_yards": 0,
+          "rushing_tds": 0,
+          "targets": 0,
+          "tgt_pct": 0.0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "receiving_tds": 0,
+          "half_ppr": 0.0,
+          "xfp": null,
+          "vs_exp": null
         }
       ],
       "role": {
         "headline": "Backup RB",
         "from_usage": true,
-        "games": 2,
+        "games": 3,
         "rows": [
           {
             "metric": "target share",
-            "him": 0.005686713112464171,
-            "role_avg": 0.020784181552634534,
-            "vs_role": 27.360774818401943,
-            "nfl_avg": 0.05579553635709143,
-            "vs_nfl": 10.192057436403527,
+            "him": 0.005037275687686622,
+            "role_avg": 0.023982781592702673,
+            "vs_role": 21.003717472118964,
+            "nfl_avg": 0.052989449003517,
+            "vs_nfl": 9.506186198222762,
             "fmt": "{:.1%}"
           },
           {
             "metric": "carry share",
-            "him": 0.013770647679278245,
-            "role_avg": 0.08522212148685404,
-            "vs_role": 16.158536585365855,
-            "nfl_avg": 0.25467400911006866,
-            "vs_nfl": 5.407166489976073,
+            "him": 0.01077681657319067,
+            "role_avg": 0.09312796208530806,
+            "vs_role": 11.572052401746724,
+            "nfl_avg": 0.25222870165560696,
+            "vs_nfl": 4.272636897566612,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.3510051705054099,
-            "role_avg": 0.14644060544472376,
-            "vs_role": 239.69114948647368,
-            "nfl_avg": 0.31761835872124355,
-            "vs_nfl": 110.51161271614913,
+            "him": 0.3459825160242268,
+            "role_avg": 0.16032661842362605,
+            "vs_role": 215.79854887854486,
+            "nfl_avg": 0.3166805903648009,
+            "vs_nfl": 109.25283283881448,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "LV",
-        "home": false,
-        "ease_rank": 5,
+        "opponent": "SF",
+        "home": true,
+        "ease_rank": 29,
         "out_reason": null,
-        "projection": 1.0,
+        "projection": 0.8,
         "proj_source": "nflverse-est",
-        "matchup_mult": 1.059,
-        "matchup_pct": 5.9,
+        "matchup_mult": 0.956,
+        "matchup_pct": -4.4,
         "matchup_basis": "defense+vegas",
-        "matchup_def_rank": 5,
-        "matchup_def_pct": 7.6,
-        "matchup_vegas_pct": 1.5,
-        "matchup_baseline": 1.0,
-        "expected_pts": 1.0,
-        "delta_pts": 0.1
+        "matchup_def_rank": 25,
+        "matchup_def_pct": -5.4,
+        "matchup_vegas_pct": -1.3,
+        "matchup_baseline": 0.8,
+        "expected_pts": 0.7,
+        "delta_pts": -0.0
       }
     },
     "2025": {

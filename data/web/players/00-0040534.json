@@ -5,14 +5,14 @@
   "team": "ARI",
   "last_team": null,
   "bio": {
-    "jersey_number": 81,
-    "age": 24,
-    "height": "5'9\"",
-    "weight": 189,
-    "college": "Indiana",
+    "jersey_number": null,
+    "age": null,
+    "height": null,
+    "weight": null,
+    "college": null,
     "draft_number": null,
-    "entry_year": 2025,
-    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r7enwgccqv93feuoeurz"
+    "entry_year": null,
+    "headshot_url": null
   },
   "ownership": {
     "kind": "free_agent",
@@ -20,7 +20,7 @@
     "slot": null,
     "waiver_until": null
   },
-  "nfl_status": "Active",
+  "nfl_status": null,
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -183,35 +183,50 @@
         "rows": [
           {
             "metric": "target share",
-            "him": 0.014555798082590898,
-            "role_avg": 0.05384357166834508,
-            "vs_role": 27.033492822966515,
-            "nfl_avg": 0.11489312713457922,
-            "vs_nfl": 12.668989386581037,
+            "him": 0.014206974417350856,
+            "role_avg": 0.05255323280046599,
+            "vs_role": 27.033492822966508,
+            "nfl_avg": 0.11323236498928933,
+            "vs_nfl": 12.546743520454328,
             "fmt": "{:.1%}"
           },
           {
             "metric": "air-yards share",
-            "him": 0.02460564198090585,
-            "role_avg": 0.08136043513802427,
-            "vs_role": 30.242761041240133,
-            "nfl_avg": 0.1579732889505986,
-            "vs_nfl": 15.575824333568523,
+            "him": 0.024305880722177795,
+            "role_avg": 0.08036925163358402,
+            "vs_role": 30.24276104124013,
+            "nfl_avg": 0.1564862140954575,
+            "vs_nfl": 15.532282420323025,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.03931182047101424,
-            "role_avg": 0.2759279910785407,
-            "vs_role": 14.24713031735314,
-            "nfl_avg": 0.46579869987583084,
-            "vs_nfl": 8.439658694086885,
+            "him": 0.0396482322284194,
+            "role_avg": 0.27828925085445083,
+            "vs_role": 14.247130317353141,
+            "nfl_avg": 0.46817366343738787,
+            "vs_nfl": 8.468701963565671,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
-        "bye": true
+        "bye": false,
+        "opponent": "NYJ",
+        "home": true,
+        "ease_rank": 27,
+        "out_reason": null,
+        "projection": 0.3,
+        "proj_source": "nflverse-est",
+        "matchup_mult": 1.014,
+        "matchup_pct": 1.4,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 16,
+        "matchup_def_pct": 0.2,
+        "matchup_vegas_pct": 1.3,
+        "matchup_baseline": 0.3,
+        "expected_pts": 0.3,
+        "delta_pts": 0.0
       }
     },
     "2025": {

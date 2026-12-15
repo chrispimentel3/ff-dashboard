@@ -5,14 +5,14 @@
   "team": "LAC",
   "last_team": null,
   "bio": {
-    "jersey_number": 35,
-    "age": 23,
-    "height": "5'10\"",
-    "weight": 205,
-    "college": "South Dakota State",
+    "jersey_number": null,
+    "age": null,
+    "height": null,
+    "weight": null,
+    "college": null,
     "draft_number": null,
-    "entry_year": 2025,
-    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qw1s7luuaia2f08p19aq"
+    "entry_year": null,
+    "headshot_url": null
   },
   "ownership": {
     "kind": "free_agent",
@@ -20,11 +20,11 @@
     "slot": null,
     "waiver_until": null
   },
-  "nfl_status": "Practice squad",
+  "nfl_status": null,
   "out_reason": null,
   "seasons": {
     "2026": {
-      "games": 1,
+      "games": 2,
       "pts_pg": 0.0,
       "xfp_pg": null,
       "vs_exp_pg": null,
@@ -51,7 +51,7 @@
         },
         {
           "stat": "Snap share",
-          "value_fmt": "7%",
+          "value_fmt": "15%",
           "pos_rank": "\u2014",
           "means": "Share of his offense's plays he was on the field for."
         },
@@ -126,59 +126,75 @@
           "half_ppr": 0.0,
           "xfp": null,
           "vs_exp": null
+        },
+        {
+          "week": 14,
+          "game": "@ LV",
+          "snap_pct": 0.22,
+          "carries": 0,
+          "rushing_yards": 0,
+          "rushing_tds": 0,
+          "targets": 0,
+          "tgt_pct": 0.0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "receiving_tds": 0,
+          "half_ppr": 0.0,
+          "xfp": null,
+          "vs_exp": null
         }
       ],
       "role": {
         "headline": "Backup RB",
-        "from_usage": false,
-        "games": 1,
+        "from_usage": true,
+        "games": 2,
         "rows": [
           {
             "metric": "target share",
-            "him": 0.00947021175583751,
-            "role_avg": 0.020784181552634534,
-            "vs_role": 45.564516129032256,
-            "nfl_avg": 0.05579553635709143,
-            "vs_nfl": 16.97306339207523,
+            "him": 0.00726556117955872,
+            "role_avg": 0.023982781592702673,
+            "vs_role": 30.294906166219842,
+            "nfl_avg": 0.052989449003517,
+            "vs_nfl": 13.711335588857494,
             "fmt": "{:.1%}"
           },
           {
             "metric": "carry share",
-            "him": 0.02771026036075622,
-            "role_avg": 0.08522212148685404,
-            "vs_role": 32.51533742331288,
-            "nfl_avg": 0.25467400911006866,
-            "vs_nfl": 10.880678581056147,
+            "him": 0.016845672322598385,
+            "role_avg": 0.09312796208530806,
+            "vs_role": 18.088737201365184,
+            "nfl_avg": 0.25222870165560696,
+            "vs_nfl": 6.678729348414703,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.09440608222215276,
-            "role_avg": 0.14644060544472376,
-            "vs_role": 64.46714825812967,
-            "nfl_avg": 0.31761835872124355,
-            "vs_nfl": 29.723118840560435,
+            "him": 0.15313968180870408,
+            "role_avg": 0.16032661842362605,
+            "vs_role": 95.51731541176017,
+            "nfl_avg": 0.3166805903648009,
+            "vs_nfl": 48.35777324789451,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "LV",
-        "home": false,
-        "ease_rank": 5,
+        "opponent": "SF",
+        "home": true,
+        "ease_rank": 29,
         "out_reason": null,
-        "projection": 0.5,
+        "projection": 0.6,
         "proj_source": "nflverse-est",
-        "matchup_mult": 1.059,
-        "matchup_pct": 5.9,
+        "matchup_mult": 0.956,
+        "matchup_pct": -4.4,
         "matchup_basis": "defense+vegas",
-        "matchup_def_rank": 5,
-        "matchup_def_pct": 7.6,
-        "matchup_vegas_pct": 1.5,
-        "matchup_baseline": 0.5,
-        "expected_pts": 0.5,
-        "delta_pts": 0.0
+        "matchup_def_rank": 25,
+        "matchup_def_pct": -5.4,
+        "matchup_vegas_pct": -1.3,
+        "matchup_baseline": 0.6,
+        "expected_pts": 0.6,
+        "delta_pts": -0.0
       }
     },
     "2025": {
