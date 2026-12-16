@@ -5,14 +5,14 @@
   "team": "HOU",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 83,
+    "age": 24,
+    "height": "6'6\"",
+    "weight": 248,
+    "college": "Michigan",
+    "draft_number": 59,
+    "entry_year": 2026,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bbmetjgefc5y3xo4f7pc"
   },
   "ownership": {
     "kind": "free_agent",
@@ -20,7 +20,7 @@
     "slot": null,
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -243,11 +243,11 @@
           },
           {
             "metric": "air-yards share",
-            "him": 0.03333787991176283,
-            "role_avg": 0.03771424868507738,
-            "vs_role": 88.3959804957054,
-            "nfl_avg": 0.05808767105768001,
-            "vs_nfl": 57.39235074282617,
+            "him": 0.03330789816854463,
+            "role_avg": 0.03752377472840395,
+            "vs_role": 88.76478555163035,
+            "nfl_avg": 0.05765446986766526,
+            "vs_nfl": 57.77157997462557,
             "fmt": "{:.1%}"
           },
           {
@@ -297,11 +297,11 @@
           },
           {
             "metric": "xFP share",
-            "him": 0.046593306828647256,
-            "role_avg": 0.031647867196152056,
-            "vs_role": 147.22416060413815,
-            "nfl_avg": 0.045218761348061895,
-            "vs_nfl": 103.0397680953821,
+            "him": 0.04659595527398955,
+            "role_avg": 0.031661481710787635,
+            "vs_role": 147.1692187359427,
+            "nfl_avg": 0.04518136644517112,
+            "vs_nfl": 103.13091201111651,
             "fmt": "{:.1%}"
           }
         ]
@@ -314,21 +314,26 @@
         "out_reason": null,
         "projection": 4.0,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.927,
-        "matchup_pct": -7.3,
+        "matchup_mult": 0.921,
+        "matchup_pct": -7.9,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 30,
         "matchup_def_pct": -22.1,
-        "matchup_vegas_pct": -0.9,
+        "matchup_vegas_pct": -1.5,
         "matchup_baseline": 4.0,
-        "expected_pts": 3.8,
+        "expected_pts": 3.7,
         "delta_pts": -0.3,
         "ml": {
-          "proj": 3.3,
-          "week": -0.4,
+          "proj": 3.1,
+          "week": -0.6,
           "call": "normal",
           "avg": 5.1,
-          "why": []
+          "why": [
+            {
+              "label": "Opposing defense",
+              "pts": -0.3
+            }
+          ]
         }
       }
     }

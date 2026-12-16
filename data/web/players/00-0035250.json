@@ -5,14 +5,14 @@
   "team": "NYG",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 26,
+    "age": 29,
+    "height": "5'7\"",
+    "weight": 203,
+    "college": "Florida Atlantic",
+    "draft_number": 74,
+    "entry_year": 2019,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xy2r2msxjqneml2c1cdc"
   },
   "ownership": {
     "kind": "mine",
@@ -20,7 +20,7 @@
     "slot": "RB",
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -333,11 +333,11 @@
           },
           {
             "metric": "xFP share",
-            "him": 0.05882659844271901,
-            "role_avg": 0.0308224427107009,
-            "vs_role": 190.85638018655692,
-            "nfl_avg": 0.08197107361298508,
-            "vs_nfl": 71.7650701032178,
+            "him": 0.05884184317022553,
+            "role_avg": 0.030894811835090075,
+            "vs_role": 190.45865527296544,
+            "nfl_avg": 0.08195164978915587,
+            "vs_nfl": 71.8006816477924,
             "fmt": "{:.1%}"
           }
         ]
@@ -350,24 +350,28 @@
         "out_reason": null,
         "projection": 5.1,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.987,
-        "matchup_pct": -1.3,
+        "matchup_mult": 1.01,
+        "matchup_pct": 1.0,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 21,
-        "matchup_def_pct": -3.1,
-        "matchup_vegas_pct": 0.5,
+        "matchup_def_pct": -3.0,
+        "matchup_vegas_pct": 2.7,
         "matchup_baseline": 5.1,
-        "expected_pts": 5.1,
-        "delta_pts": -0.1,
+        "expected_pts": 5.2,
+        "delta_pts": 0.1,
         "ml": {
-          "proj": 3.1,
-          "week": -1.3,
-          "call": "bad",
+          "proj": 3.7,
+          "week": -0.7,
+          "call": "normal",
           "avg": 5.1,
           "why": [
             {
               "label": "Teammates out",
-              "pts": -1.7
+              "pts": -1.5
+            },
+            {
+              "label": "Vegas line",
+              "pts": 0.6
             }
           ]
         }

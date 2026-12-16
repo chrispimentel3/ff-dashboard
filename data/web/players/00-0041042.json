@@ -5,14 +5,14 @@
   "team": "NYG",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 88,
+    "age": 23,
+    "height": "6'4\"",
+    "weight": 222,
+    "college": "Notre Dame",
+    "draft_number": 74,
+    "entry_year": 2026,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tpls1aptxx9x8xaqvjtj"
   },
   "ownership": {
     "kind": "waivers",
@@ -20,7 +20,7 @@
     "slot": null,
     "waiver_until": "Dec 12"
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -379,11 +379,11 @@
           },
           {
             "metric": "air-yards share",
-            "him": 0.27679976501283876,
-            "role_avg": 0.2565195896675318,
-            "vs_role": 107.9058973124008,
-            "nfl_avg": 0.1564862140954575,
-            "vs_nfl": 176.88444097956724,
+            "him": 0.27660189930471707,
+            "role_avg": 0.2549362812835867,
+            "vs_role": 108.49844436109504,
+            "nfl_avg": 0.15503461310439207,
+            "vs_nfl": 178.41299679218605,
             "fmt": "{:.1%}"
           },
           {
@@ -451,11 +451,11 @@
           },
           {
             "metric": "xFP share",
-            "him": 0.12812915829761212,
-            "role_avg": 0.12265499526216572,
-            "vs_role": 104.46305755729378,
-            "nfl_avg": 0.07207016111775941,
-            "vs_nfl": 177.7839209881255,
+            "him": 0.12809238551388671,
+            "role_avg": 0.1224804290615943,
+            "vs_role": 104.58192096099714,
+            "nfl_avg": 0.07219783378059638,
+            "vs_nfl": 177.41859943215132,
             "fmt": "{:.1%}"
           }
         ]
@@ -468,24 +468,28 @@
         "out_reason": null,
         "projection": 7.0,
         "proj_source": "nflverse-est",
-        "matchup_mult": 1.0,
-        "matchup_pct": -0.0,
+        "matchup_mult": 1.017,
+        "matchup_pct": 1.7,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 18,
         "matchup_def_pct": -1.2,
-        "matchup_vegas_pct": 0.4,
+        "matchup_vegas_pct": 2.2,
         "matchup_baseline": 7.0,
-        "expected_pts": 7.0,
-        "delta_pts": 0.0,
+        "expected_pts": 7.1,
+        "delta_pts": 0.1,
         "ml": {
-          "proj": 6.9,
-          "week": -0.6,
+          "proj": 7.2,
+          "week": -0.2,
           "call": "normal",
           "avg": 6.2,
           "why": [
             {
+              "label": "Vegas line",
+              "pts": 0.3
+            },
+            {
               "label": "Teammates out",
-              "pts": -0.4
+              "pts": -0.3
             }
           ]
         }

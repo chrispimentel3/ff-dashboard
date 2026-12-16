@@ -5,14 +5,14 @@
   "team": "JAX",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 19,
+    "age": 23,
+    "height": "6'1\"",
+    "weight": 224,
+    "college": "Baylor",
+    "draft_number": 191,
+    "entry_year": 2026,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jwb3wyhoqqq52mfiyxxc"
   },
   "ownership": {
     "kind": "other_team",
@@ -20,20 +20,20 @@
     "slot": "WR",
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
       "games": 13,
       "pts_pg": 5.161538461538461,
-      "xfp_pg": 4.255000000000001,
-      "vs_exp_pg": 0.9065384615384607,
+      "xfp_pg": 4.776307692307693,
+      "vs_exp_pg": 0.3852307692307683,
       "usage_label": "Target share",
       "usage_value": 0.1065989847715736,
       "usage_fmt": "10.7%",
       "ranks": {
         "pts_pg": "#80 of 149",
-        "xfp_pg": "#91 of 148",
+        "xfp_pg": "#87 of 148",
         "tgt_share": "#84 of 149"
       },
       "card": [
@@ -45,8 +45,8 @@
         },
         {
           "stat": "Expected pts/g",
-          "value_fmt": "4.3",
-          "pos_rank": "#91 of 148",
+          "value_fmt": "4.8",
+          "pos_rank": "#87 of 148",
           "means": "What his targets should score."
         },
         {
@@ -359,8 +359,8 @@
           "receiving_air_yards": 23,
           "receiving_yards_after_catch": 23,
           "half_ppr": 7.4,
-          "xfp": null,
-          "vs_exp": null
+          "xfp": 6.777,
+          "vs_exp": 0.6230000000000002
         }
       ],
       "role": {
@@ -379,11 +379,11 @@
           },
           {
             "metric": "air-yards share",
-            "him": 0.16809027870859616,
-            "role_avg": 0.18836483758487796,
-            "vs_role": 89.2365480010854,
-            "nfl_avg": 0.1564862140954575,
-            "vs_nfl": 107.41539098521491,
+            "him": 0.13863096190394134,
+            "role_avg": 0.18652322454023407,
+            "vs_role": 74.323700035562,
+            "nfl_avg": 0.15503461310439207,
+            "vs_nfl": 89.41936199150226,
             "fmt": "{:.1%}"
           },
           {
@@ -451,11 +451,11 @@
           },
           {
             "metric": "xFP share",
-            "him": 0.10155567582549443,
-            "role_avg": 0.08383622467121762,
-            "vs_role": 121.1357932967134,
-            "nfl_avg": 0.07207016111775941,
-            "vs_nfl": 140.9122364241104,
+            "him": 0.10154569324022183,
+            "role_avg": 0.08399288769308279,
+            "vs_role": 120.89796651744908,
+            "nfl_avg": 0.07219783378059638,
+            "vs_nfl": 140.6492243919829,
             "fmt": "{:.1%}"
           }
         ]
@@ -468,28 +468,28 @@
         "out_reason": null,
         "projection": 5.5,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.947,
-        "matchup_pct": -5.3,
+        "matchup_mult": 0.913,
+        "matchup_pct": -8.7,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 22,
         "matchup_def_pct": -5.7,
-        "matchup_vegas_pct": -3.2,
+        "matchup_vegas_pct": -6.8,
         "matchup_baseline": 5.5,
-        "expected_pts": 5.2,
-        "delta_pts": -0.3,
+        "expected_pts": 5.0,
+        "delta_pts": -0.5,
         "ml": {
-          "proj": 7.2,
-          "week": -0.8,
-          "call": "normal",
+          "proj": 6.7,
+          "week": -1.4,
+          "call": "bad",
           "avg": 5.2,
           "why": [
             {
-              "label": "Teammates out",
-              "pts": -0.5
+              "label": "Vegas line",
+              "pts": -0.9
             },
             {
-              "label": "Vegas line",
-              "pts": -0.4
+              "label": "Teammates out",
+              "pts": -0.5
             }
           ]
         }
