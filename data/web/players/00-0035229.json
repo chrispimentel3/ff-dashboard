@@ -76,13 +76,13 @@
         {
           "stat": "Targets per route (est.)",
           "value_fmt": "24.3%",
-          "pos_rank": "#7 of 73",
+          "pos_rank": "#6 of 73",
           "means": "How often he's thrown to when he's actually in a route. Around 20%+ is a featured receiver. This is what separates a real role from empty snaps."
         },
         {
           "stat": "1st downs per route (est.)",
           "value_fmt": "10.9%",
-          "pos_rank": "#4 of 73",
+          "pos_rank": "#3 of 73",
           "means": "The single best read on a receiver. 12%+ is the league-winner line for a WR. Tight ends read lower \u2014 the route estimate counts their blocking snaps, so judge a TE against TEs."
         },
         {
@@ -118,7 +118,7 @@
         {
           "stat": "Yds per route (est.)",
           "value_fmt": "2.01",
-          "pos_rank": "#8 of 73",
+          "pos_rank": "#6 of 73",
           "means": "Receiving yards per route run. About 2.0+ is a WR1's efficiency; on the same route estimate."
         },
         {
@@ -380,20 +380,20 @@
           },
           {
             "metric": "TPRR (est.)",
-            "him": 0.2222731664875242,
-            "role_avg": 0.19749955528391133,
-            "vs_role": 112.5436288542524,
-            "nfl_avg": 0.1493295222240545,
-            "vs_nfl": 148.84743698170067,
+            "him": 0.22147116012130086,
+            "role_avg": 0.19529840513819732,
+            "vs_role": 113.40141767393499,
+            "nfl_avg": 0.1478802960198038,
+            "vs_nfl": 149.7638063232183,
             "fmt": "{:.3f}"
           },
           {
             "metric": "1D/RR (est.)",
-            "him": 0.10237824307915977,
-            "role_avg": 0.06978621699408415,
-            "vs_role": 146.70266922168668,
-            "nfl_avg": 0.05457529427469827,
-            "vs_nfl": 187.5908218906728,
+            "him": 0.10218026234829443,
+            "role_avg": 0.06900844338601429,
+            "vs_role": 148.06921781545788,
+            "nfl_avg": 0.054045647186904626,
+            "vs_nfl": 189.06288973638735,
             "fmt": "{:.3f}"
           },
           {
@@ -416,11 +416,11 @@
           },
           {
             "metric": "separation",
-            "him": 2.901123719089,
-            "role_avg": 2.5977804780330405,
-            "vs_role": 111.6770159611655,
-            "nfl_avg": 1.573025344013781,
-            "vs_nfl": 184.42955990056726,
+            "him": 2.901179636139359,
+            "role_avg": 2.5978923121337587,
+            "vs_role": 111.67436088821162,
+            "nfl_avg": 1.5730677841238694,
+            "vs_nfl": 184.42813878838606,
             "fmt": "{:.2f}"
           },
           {
@@ -461,8 +461,8 @@
         "expected_pts": 9.3,
         "delta_pts": 0.5,
         "ml": {
-          "proj": 8.4,
-          "week": -0.1,
+          "proj": 8.2,
+          "week": -0.2,
           "call": "normal",
           "avg": 9.1,
           "why": [
@@ -472,6 +472,10 @@
             },
             {
               "label": "Teammates out",
+              "pts": -0.3
+            },
+            {
+              "label": "Injury report",
               "pts": -0.3
             }
           ]

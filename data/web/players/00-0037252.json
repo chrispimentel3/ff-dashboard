@@ -380,20 +380,20 @@
           },
           {
             "metric": "TPRR (est.)",
-            "him": 0.2160019906537265,
-            "role_avg": 0.19749955528391133,
-            "vs_role": 109.36834280118624,
-            "nfl_avg": 0.1493295222240545,
-            "vs_nfl": 144.6478817026123,
+            "him": 0.2151537794186364,
+            "role_avg": 0.19529840513819732,
+            "vs_role": 110.16668531747045,
+            "nfl_avg": 0.1478802960198038,
+            "vs_nfl": 145.49185064508086,
             "fmt": "{:.3f}"
           },
           {
             "metric": "1D/RR (est.)",
-            "him": 0.07170294089700542,
-            "role_avg": 0.06978621699408415,
-            "vs_role": 102.74656513202852,
-            "nfl_avg": 0.05457529427469827,
-            "vs_nfl": 131.38351675411437,
+            "him": 0.07149144927866162,
+            "role_avg": 0.06900844338601429,
+            "vs_role": 103.59811897039624,
+            "nfl_avg": 0.054045647186904626,
+            "vs_nfl": 132.2797542444531,
             "fmt": "{:.3f}"
           },
           {
@@ -416,11 +416,11 @@
           },
           {
             "metric": "separation",
-            "him": 2.5674702612034035,
-            "role_avg": 2.5977804780330405,
-            "vs_role": 98.8332263989994,
-            "nfl_avg": 1.573025344013781,
-            "vs_nfl": 163.21862015599606,
+            "him": 2.5675297474271894,
+            "role_avg": 2.5978923121337587,
+            "vs_role": 98.83126161293302,
+            "nfl_avg": 1.5730677841238694,
+            "vs_nfl": 163.2179981905352,
             "fmt": "{:.2f}"
           },
           {
@@ -451,21 +451,26 @@
         "out_reason": null,
         "projection": 6.2,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.878,
-        "matchup_pct": -12.2,
+        "matchup_mult": 0.872,
+        "matchup_pct": -12.8,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 32,
         "matchup_def_pct": -26.1,
-        "matchup_vegas_pct": -4.8,
+        "matchup_vegas_pct": -5.5,
         "matchup_baseline": 6.2,
-        "expected_pts": 5.5,
+        "expected_pts": 5.4,
         "delta_pts": -0.8,
         "ml": {
-          "proj": 4.6,
-          "week": -0.8,
+          "proj": 4.5,
+          "week": -0.9,
           "call": "normal",
           "avg": 5.5,
-          "why": []
+          "why": [
+            {
+              "label": "Vegas line",
+              "pts": -0.3
+            }
+          ]
         }
       }
     },
