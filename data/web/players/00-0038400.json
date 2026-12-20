@@ -24,13 +24,13 @@
   "out_reason": null,
   "seasons": {
     "2026": {
-      "games": 4,
-      "pts_pg": 8.5,
-      "xfp_pg": 10.5251,
-      "vs_exp_pg": -2.0251,
+      "games": 5,
+      "pts_pg": 7.151999999999999,
+      "xfp_pg": 8.42008,
+      "vs_exp_pg": -1.2680800000000005,
       "usage_label": "Pass att/g",
-      "usage_value": 30.5,
-      "usage_fmt": "30.5",
+      "usage_value": 25.6,
+      "usage_fmt": "25.6",
       "ranks": {
         "pts_pg": null,
         "xfp_pg": null,
@@ -39,25 +39,25 @@
       "card": [
         {
           "stat": "Pts/game",
-          "value_fmt": "8.5",
+          "value_fmt": "7.2",
           "pos_rank": "\u2014",
           "means": "Half-PPR fantasy points per game."
         },
         {
           "stat": "Expected pts/g",
-          "value_fmt": "10.5",
+          "value_fmt": "8.4",
           "pos_rank": "\u2014",
           "means": "What his volume should score."
         },
         {
           "stat": "Pass att/g",
-          "value_fmt": "30.5",
+          "value_fmt": "25.6",
           "pos_rank": "\u2014",
           "means": "Dropback volume."
         },
         {
           "stat": "Pass yds/g",
-          "value_fmt": "171",
+          "value_fmt": "141",
           "pos_rank": "\u2014",
           "means": ""
         },
@@ -69,37 +69,37 @@
         },
         {
           "stat": "Completion %",
-          "value_fmt": "64.8%",
+          "value_fmt": "63.3%",
           "pos_rank": "\u2014",
           "means": ""
         },
         {
           "stat": "CPOE",
-          "value_fmt": "-1.0",
+          "value_fmt": "-1.3",
           "pos_rank": "\u2014",
           "means": "Completion % over expected, given throw difficulty. Plus is accurate."
         },
         {
           "stat": "Yds/att",
-          "value_fmt": "5.6",
+          "value_fmt": "5.5",
           "pos_rank": "\u2014",
           "means": ""
         },
         {
           "stat": "EPA/dropback",
-          "value_fmt": "-0.15",
+          "value_fmt": "-0.14",
           "pos_rank": "\u2014",
           "means": "Points added per dropback, sacks included. Above +0.10 is good."
         },
         {
           "stat": "Carries/g",
-          "value_fmt": "1.5",
+          "value_fmt": "1.6",
           "pos_rank": "\u2014",
           "means": "Rushing volume \u2014 the fantasy QB cheat code."
         },
         {
           "stat": "Rush yds",
-          "value_fmt": "26",
+          "value_fmt": "46",
           "pos_rank": "\u2014",
           "means": ""
         },
@@ -111,7 +111,7 @@
         },
         {
           "stat": "INT",
-          "value_fmt": "2",
+          "value_fmt": "3",
           "pos_rank": "\u2014",
           "means": ""
         }
@@ -184,6 +184,23 @@
           "half_ppr": 1.8800000000000001,
           "xfp": 3.7531999999999996,
           "vs_exp": -1.8731999999999995
+        },
+        {
+          "week": 15,
+          "game": "vs SEA",
+          "snap_pct": 0.13,
+          "completions": 2,
+          "attempts": 6,
+          "passing_yards": 19,
+          "passing_tds": 0,
+          "passing_interceptions": 1,
+          "sacks_suffered": 0,
+          "carries": 2,
+          "rushing_yards": 20,
+          "rushing_tds": 0,
+          "half_ppr": 1.76,
+          "xfp": null,
+          "vs_exp": null
         }
       ],
       "role": {
@@ -193,29 +210,29 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.07773689178407571,
-            "role_avg": 0.11306001690617075,
-            "vs_role": 68.75719101350397,
-            "nfl_avg": 0.11833157019797491,
-            "vs_nfl": 65.6941268116512,
+            "him": 0.07758922239472524,
+            "role_avg": 0.11258697027197975,
+            "vs_role": 68.91492168879809,
+            "nfl_avg": 0.11900452488687782,
+            "vs_nfl": 65.19854809594783,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.8438481935562527,
-            "role_avg": 0.68947887702933,
-            "vs_role": 122.38927422868039,
-            "nfl_avg": 0.770878628980688,
-            "vs_nfl": 109.46576566431091,
+            "him": 0.6377850462949913,
+            "role_avg": 0.6843142524411001,
+            "vs_role": 93.2006083491424,
+            "nfl_avg": 0.7669331627758235,
+            "vs_nfl": 83.16044699209564,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.16451182974491826,
-            "role_avg": 0.15951466630979536,
-            "vs_role": 103.13272976756748,
-            "nfl_avg": 0.18506991391780128,
-            "vs_nfl": 88.89172003288773,
+            "him": 0.1596156917568508,
+            "role_avg": 0.15814181618470613,
+            "vs_role": 100.93199610811554,
+            "nfl_avg": 0.18415500293819115,
+            "vs_nfl": 86.67464321369722,
             "fmt": "{:.1%}"
           }
         ]
@@ -224,28 +241,28 @@
         "bye": false,
         "opponent": "SEA",
         "home": true,
-        "ease_rank": 31,
+        "ease_rank": 29,
         "out_reason": null,
-        "projection": 6.2,
+        "projection": 5.5,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.822,
-        "matchup_pct": -17.8,
-        "matchup_basis": "defense+vegas",
-        "matchup_def_rank": 31,
-        "matchup_def_pct": -23.2,
-        "matchup_vegas_pct": -11.3,
-        "matchup_baseline": 6.2,
-        "expected_pts": 5.1,
-        "delta_pts": -1.1,
+        "matchup_mult": null,
+        "matchup_pct": null,
+        "matchup_basis": null,
+        "matchup_def_rank": null,
+        "matchup_def_pct": null,
+        "matchup_vegas_pct": null,
+        "matchup_baseline": null,
+        "expected_pts": null,
+        "delta_pts": null,
         "ml": {
-          "proj": 3.4,
-          "week": -2.0,
+          "proj": 5.0,
+          "week": -1.1,
           "call": "bad",
           "avg": 8.5,
           "why": [
             {
               "label": "Vegas line",
-              "pts": -3.1
+              "pts": -2.7
             },
             {
               "label": "Injury report",
@@ -258,10 +275,6 @@
             {
               "label": "Game setting",
               "pts": 0.5
-            },
-            {
-              "label": "Opposing defense",
-              "pts": -0.3
             }
           ]
         }
