@@ -5,14 +5,14 @@
   "team": "NE",
   "last_team": null,
   "bio": {
-    "jersey_number": 10,
-    "age": 24,
-    "height": "6'4\"",
-    "weight": 225,
-    "college": "North Carolina",
-    "draft_number": 3,
-    "entry_year": 2024,
-    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mkauzrg7vo8lfziigsbg"
+    "jersey_number": null,
+    "age": null,
+    "height": null,
+    "weight": null,
+    "college": null,
+    "draft_number": null,
+    "entry_year": null,
+    "headshot_url": null
   },
   "ownership": {
     "kind": "waivers",
@@ -20,7 +20,7 @@
     "slot": null,
     "waiver_until": "Dec 16"
   },
-  "nfl_status": "Active",
+  "nfl_status": null,
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -32,21 +32,21 @@
       "usage_value": 27.6,
       "usage_fmt": "27.6",
       "ranks": {
-        "pts_pg": "#8 of 30",
-        "xfp_pg": "#18 of 30",
+        "pts_pg": "#9 of 30",
+        "xfp_pg": "#19 of 30",
         "att_pg": "#24 of 30"
       },
       "card": [
         {
           "stat": "Pts/game",
           "value_fmt": "19.3",
-          "pos_rank": "#8 of 30",
+          "pos_rank": "#9 of 30",
           "means": "Half-PPR fantasy points per game."
         },
         {
           "stat": "Expected pts/g",
           "value_fmt": "16.6",
-          "pos_rank": "#18 of 30",
+          "pos_rank": "#19 of 30",
           "means": "What his volume should score."
         },
         {
@@ -64,19 +64,19 @@
         {
           "stat": "Pass TD",
           "value_fmt": "18",
-          "pos_rank": "#14 of 30",
+          "pos_rank": "#16 of 30",
           "means": ""
         },
         {
           "stat": "Completion %",
           "value_fmt": "65.6%",
-          "pos_rank": "#9 of 30",
+          "pos_rank": "#10 of 30",
           "means": ""
         },
         {
           "stat": "CPOE",
           "value_fmt": "+7.0",
-          "pos_rank": "#2 of 30",
+          "pos_rank": "#1 of 30",
           "means": "Completion % over expected, given throw difficulty. Plus is accurate."
         },
         {
@@ -106,13 +106,13 @@
         {
           "stat": "Rush TD",
           "value_fmt": "3",
-          "pos_rank": "#5 of 30",
+          "pos_rank": "#7 of 30",
           "means": ""
         },
         {
           "stat": "INT",
           "value_fmt": "11",
-          "pos_rank": "#23 of 30",
+          "pos_rank": "#22 of 30",
           "means": ""
         }
       ],
@@ -295,38 +295,38 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.14954155398506877,
-            "role_avg": 0.11258697027197975,
-            "vs_role": 132.823144297974,
-            "nfl_avg": 0.11900452488687782,
-            "vs_nfl": 125.66039327262433,
+            "him": 0.1492814157238906,
+            "role_avg": 0.11009356957993231,
+            "vs_role": 135.59503637994618,
+            "nfl_avg": 0.1164838337182448,
+            "vs_nfl": 128.1563380588741,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.316289592760181,
-            "role_avg": 0.2529411764705882,
-            "vs_role": 125.04472271914132,
-            "nfl_avg": 0.24752475247524752,
-            "vs_nfl": 127.78099547511312,
+            "him": 0.31285493030459477,
+            "role_avg": 0.2483221476510067,
+            "vs_role": 125.987525987526,
+            "nfl_avg": 0.25384615384615383,
+            "vs_nfl": 123.2458816351434,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.7368301467386511,
-            "role_avg": 0.6843142524411001,
-            "vs_role": 107.67423652367538,
-            "nfl_avg": 0.7669331627758235,
-            "vs_nfl": 96.07488403184732,
+            "him": 0.7362469122737639,
+            "role_avg": 0.6772076372315036,
+            "vs_role": 108.71804625293642,
+            "nfl_avg": 0.7595547309833024,
+            "vs_nfl": 96.93138390707345,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.1816404136137866,
-            "role_avg": 0.15814181618470613,
-            "vs_role": 114.85919284095905,
-            "nfl_avg": 0.18415500293819115,
-            "vs_nfl": 98.63452565269242,
+            "him": 0.18114656919480346,
+            "role_avg": 0.15609057532864815,
+            "vs_role": 116.05221443600935,
+            "nfl_avg": 0.1827853388806347,
+            "vs_nfl": 99.1034457709426,
             "fmt": "{:.1%}"
           }
         ]
@@ -339,15 +339,39 @@
         "out_reason": null,
         "projection": 18.2,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.809,
-        "matchup_pct": -19.1,
+        "matchup_mult": 0.807,
+        "matchup_pct": -19.3,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 29,
-        "matchup_def_pct": -13.8,
+        "matchup_def_pct": -14.8,
         "matchup_vegas_pct": -15.5,
         "matchup_baseline": 18.2,
         "expected_pts": 14.7,
-        "delta_pts": -3.5
+        "delta_pts": -3.5,
+        "ml": {
+          "proj": 4.6,
+          "week": -11.6,
+          "call": "bad",
+          "avg": 19.3,
+          "why": [
+            {
+              "label": "Vegas line",
+              "pts": -6.4
+            },
+            {
+              "label": "Injury report",
+              "pts": -4.1
+            },
+            {
+              "label": "Quarterback",
+              "pts": -1.3
+            },
+            {
+              "label": "Teammates out",
+              "pts": 0.3
+            }
+          ]
+        }
       }
     },
     "2025": {
