@@ -5,14 +5,14 @@
   "team": "TB",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
+    "jersey_number": 18,
+    "age": 26,
+    "height": "5'8\"",
+    "weight": 210,
+    "college": "LSU",
     "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "entry_year": 2025,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c2zxbiz8153usfggosvv"
   },
   "ownership": {
     "kind": "free_agent",
@@ -20,7 +20,7 @@
     "slot": null,
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -186,8 +186,8 @@
             "him": 0.07201054239944661,
             "role_avg": 0.11631663974151858,
             "vs_role": 61.909063535079795,
-            "nfl_avg": 0.053680620884289744,
-            "vs_nfl": 134.14625466919912,
+            "nfl_avg": 0.053459304031453554,
+            "vs_nfl": 134.70160845543026,
             "fmt": "{:.1%}"
           },
           {
@@ -195,8 +195,8 @@
             "him": 0.2944325481798715,
             "role_avg": 0.2777777777777778,
             "vs_role": 105.99571734475374,
-            "nfl_avg": 0.25301204819277107,
-            "vs_nfl": 116.37095951871113,
+            "nfl_avg": 0.2502744237102086,
+            "vs_nfl": 117.64388218941357,
             "fmt": "{:.3f}"
           },
           {
@@ -204,8 +204,8 @@
             "him": 0.25119511781657905,
             "role_avg": 0.24495677233429394,
             "vs_role": 102.54671280276816,
-            "nfl_avg": 0.22813186813186814,
-            "vs_nfl": 110.1096133011016,
+            "nfl_avg": 0.22829440282062582,
+            "vs_nfl": 110.03122052621967,
             "fmt": "{:.3f}"
           },
           {
@@ -213,8 +213,17 @@
             "him": 0.033862233239584386,
             "role_avg": 0.19019442096365174,
             "vs_role": 17.804009743301478,
-            "nfl_avg": 0.2509475885505163,
-            "vs_nfl": 13.49374721437813,
+            "nfl_avg": 0.24923616979782878,
+            "vs_nfl": 13.5864041190539,
+            "fmt": "{:.1%}"
+          },
+          {
+            "metric": "inside-10 share",
+            "him": 0.14020950846091865,
+            "role_avg": 0.17647058823529413,
+            "vs_role": 79.45205479452056,
+            "nfl_avg": 0.4066193853427896,
+            "vs_nfl": 34.481757022656154,
             "fmt": "{:.1%}"
           },
           {
@@ -222,8 +231,8 @@
             "him": 0.23404242682508547,
             "role_avg": 0.37117903930131,
             "vs_role": 63.053783226993616,
-            "nfl_avg": 0.315853355769496,
-            "vs_nfl": 74.09844554442073,
+            "nfl_avg": 0.31427864390002475,
+            "vs_nfl": 74.46972022048585,
             "fmt": "{:.1%}"
           },
           {
@@ -231,29 +240,41 @@
             "him": 0.05032420557369636,
             "role_avg": 0.09480435857574322,
             "vs_role": 53.082164501424494,
-            "nfl_avg": 0.08308362029493946,
-            "vs_nfl": 60.570549760650664,
+            "nfl_avg": 0.08261291795389634,
+            "vs_nfl": 60.91566164238468,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "NO",
-        "home": true,
-        "ease_rank": 1,
+        "opponent": "ATL",
+        "home": false,
+        "ease_rank": 5,
         "out_reason": null,
         "projection": 3.4,
         "proj_source": "nflverse-est",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null
+        "matchup_mult": 1.037,
+        "matchup_pct": 3.7,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 13,
+        "matchup_def_pct": 3.2,
+        "matchup_vegas_pct": 1.8,
+        "matchup_baseline": 3.4,
+        "expected_pts": 3.5,
+        "delta_pts": 0.1,
+        "ml": {
+          "proj": 3.0,
+          "week": -2.5,
+          "call": "bad",
+          "avg": 4.1,
+          "why": [
+            {
+              "label": "Teammates out",
+              "pts": -2.4
+            }
+          ]
+        }
       }
     },
     "2025": {

@@ -5,14 +5,14 @@
   "team": "ARI",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
+    "jersey_number": 15,
+    "age": 25,
+    "height": "6'2\"",
+    "weight": 223,
+    "college": "BYU",
     "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "entry_year": 2024,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nm8a2s0az2xryr4l2aho"
   },
   "ownership": {
     "kind": "free_agent",
@@ -20,7 +20,7 @@
     "slot": null,
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -176,59 +176,75 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.06660773083222382,
-            "role_avg": 0.11009356957993231,
-            "vs_role": 60.5010184394684,
-            "nfl_avg": 0.1164838337182448,
-            "vs_nfl": 57.181952813586946,
+            "him": 0.06654489250051324,
+            "role_avg": 0.10945570123162494,
+            "vs_role": 60.79618672369939,
+            "nfl_avg": 0.1163929703255546,
+            "vs_nfl": 57.17260442308947,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.2118041847611528,
-            "role_avg": 0.2483221476510067,
+            "him": 0.20570934256055362,
+            "role_avg": 0.2411764705882353,
             "vs_role": 85.29411764705883,
-            "nfl_avg": 0.25384615384615383,
-            "vs_nfl": 83.43801217863594,
+            "nfl_avg": 0.25483870967741934,
+            "vs_nfl": 80.72138758705269,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.5929586783755479,
-            "role_avg": 0.6772076372315036,
-            "vs_role": 87.55936078919986,
-            "nfl_avg": 0.7595547309833024,
-            "vs_nfl": 78.06661642511489,
+            "him": 0.5930833485203868,
+            "role_avg": 0.6785258319857009,
+            "vs_role": 87.40762997699478,
+            "nfl_avg": 0.7610160064272913,
+            "vs_nfl": 77.93309779444843,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.1323106430425996,
-            "role_avg": 0.15609057532864815,
-            "vs_role": 84.76529909894944,
-            "nfl_avg": 0.1827853388806347,
-            "vs_nfl": 72.38580722768096,
+            "him": 0.13223131495713245,
+            "role_avg": 0.15581973243632838,
+            "vs_role": 84.8617263613678,
+            "nfl_avg": 0.18251563150587857,
+            "vs_nfl": 72.44930961043382,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "NYJ",
-        "home": true,
-        "ease_rank": 14,
+        "opponent": "NO",
+        "home": false,
+        "ease_rank": 16,
         "out_reason": null,
         "projection": 3.5,
         "proj_source": "nflverse-est",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null
+        "matchup_mult": 0.974,
+        "matchup_pct": -2.6,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 24,
+        "matchup_def_pct": -8.2,
+        "matchup_vegas_pct": -0.2,
+        "matchup_baseline": 3.5,
+        "expected_pts": 3.4,
+        "delta_pts": -0.1,
+        "ml": {
+          "proj": 8.2,
+          "week": 0.1,
+          "call": "normal",
+          "avg": 11.3,
+          "why": [
+            {
+              "label": "Vegas line",
+              "pts": 0.9
+            },
+            {
+              "label": "Quarterback",
+              "pts": -0.9
+            }
+          ]
+        }
       }
     },
     "2025": {

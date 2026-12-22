@@ -5,14 +5,14 @@
   "team": "IND",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 5,
+    "age": 24,
+    "height": "6'4\"",
+    "weight": 244,
+    "college": "Florida",
+    "draft_number": 4,
+    "entry_year": 2023,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wrddeyklfcgk9qybgofq"
   },
   "ownership": {
     "kind": "mine",
@@ -20,7 +20,7 @@
     "slot": "QB",
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -210,83 +210,59 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.24630162203328704,
-            "role_avg": 0.11009356957993231,
-            "vs_role": 223.72026174922257,
-            "nfl_avg": 0.1164838337182448,
-            "vs_nfl": 211.44704305410318,
+            "him": 0.24624985017653314,
+            "role_avg": 0.10945570123162494,
+            "vs_role": 224.97672337362397,
+            "nfl_avg": 0.1163929703255546,
+            "vs_nfl": 211.56763117889767,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.30444853596246363,
-            "role_avg": 0.2483221476510067,
-            "vs_role": 122.60224826596509,
-            "nfl_avg": 0.25384615384615383,
-            "vs_nfl": 119.93427174278871,
+            "him": 0.3045955882352941,
+            "role_avg": 0.2411764705882353,
+            "vs_role": 126.29573170731706,
+            "nfl_avg": 0.25483870967741934,
+            "vs_nfl": 119.52485107967237,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.803681434314428,
-            "role_avg": 0.6772076372315036,
-            "vs_role": 118.67577831814812,
-            "nfl_avg": 0.7595547309833024,
-            "vs_nfl": 105.80954887529963,
+            "him": 0.803782907898206,
+            "role_avg": 0.6785258319857009,
+            "vs_role": 118.46017793396916,
+            "nfl_avg": 0.7610160064272913,
+            "vs_nfl": 105.61971116372317,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.23943245420622133,
-            "role_avg": 0.15609057532864815,
-            "vs_role": 153.39328060140542,
-            "nfl_avg": 0.1827853388806347,
-            "vs_nfl": 130.99106070130668,
+            "him": 0.23937205707618142,
+            "role_avg": 0.15581973243632838,
+            "vs_role": 153.62114498174645,
+            "nfl_avg": 0.18251563150587857,
+            "vs_nfl": 131.15153759773807,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "TEN",
-        "home": false,
-        "ease_rank": 1,
+        "opponent": "CIN",
+        "home": true,
+        "ease_rank": 11,
         "out_reason": null,
-        "projection": 18.9,
-        "proj_source": "FantasyPros",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null,
-        "ml": {
-          "proj": 15.3,
-          "week": 2.0,
-          "call": "good",
-          "avg": 11.3,
-          "why": [
-            {
-              "label": "Vegas line",
-              "pts": 3.5
-            },
-            {
-              "label": "Quarterback",
-              "pts": -1.6
-            },
-            {
-              "label": "Injury report",
-              "pts": 0.7
-            },
-            {
-              "label": "Game setting",
-              "pts": -0.3
-            }
-          ]
-        }
+        "projection": 8.0,
+        "proj_source": "nflverse-est",
+        "matchup_mult": 1.075,
+        "matchup_pct": 7.5,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 9,
+        "matchup_def_pct": 9.1,
+        "matchup_vegas_pct": 4.8,
+        "matchup_baseline": 8.0,
+        "expected_pts": 8.6,
+        "delta_pts": 0.6
       }
     },
     "2025": {

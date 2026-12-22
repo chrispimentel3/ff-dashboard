@@ -5,14 +5,14 @@
   "team": "CAR",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 9,
+    "age": 25,
+    "height": "5'10\"",
+    "weight": 204,
+    "college": "Alabama",
+    "draft_number": 1,
+    "entry_year": 2023,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vcvhmxvxw2a3armle0af"
   },
   "ownership": {
     "kind": "other_team",
@@ -20,7 +20,7 @@
     "slot": "BN",
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -363,63 +363,68 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.043099787685774944,
-            "role_avg": 0.13333333333333333,
-            "vs_role": 32.324840764331206,
-            "nfl_avg": 0.1164838337182448,
-            "vs_nfl": 37.00066035775078,
+            "him": 0.043214791224345364,
+            "role_avg": 0.13469601677148846,
+            "vs_role": 32.083199087957574,
+            "nfl_avg": 0.1163929703255546,
+            "vs_nfl": 37.12835156923335,
+            "fmt": "{:.1%}"
+          },
+          {
+            "metric": "inside-10 share",
+            "him": 0.2315126050420168,
+            "role_avg": 0.2714285714285714,
+            "vs_role": 85.29411764705883,
+            "nfl_avg": 0.25483870967741934,
+            "vs_nfl": 90.84671843420914,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.9705651031552154,
-            "role_avg": 0.9772420009013069,
-            "vs_role": 99.31676107454106,
-            "nfl_avg": 0.7595547309833024,
-            "vs_nfl": 127.78079887656597,
+            "him": 0.9707446208634437,
+            "role_avg": 0.9796931407942239,
+            "vs_role": 99.08659971595537,
+            "nfl_avg": 0.7610160064272913,
+            "vs_nfl": 127.55902801844553,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.21857583447591997,
-            "role_avg": 0.24941574398429867,
-            "vs_role": 87.63513921947118,
-            "nfl_avg": 0.1827853388806347,
-            "vs_nfl": 119.58061615579449,
+            "him": 0.2186890013803123,
+            "role_avg": 0.2499822656954732,
+            "vs_role": 87.48180626809658,
+            "nfl_avg": 0.18251563150587857,
+            "vs_nfl": 119.81932702200832,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "CIN",
-        "home": true,
-        "ease_rank": 11,
+        "opponent": "PIT",
+        "home": false,
+        "ease_rank": 31,
         "out_reason": null,
-        "projection": 18.7,
-        "proj_source": "FantasyPros",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null,
+        "projection": 20.1,
+        "proj_source": "nflverse-est",
+        "matchup_mult": 1.0,
+        "matchup_pct": 0.0,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 17,
+        "matchup_def_pct": 0.0,
+        "matchup_vegas_pct": 0.0,
+        "matchup_baseline": 20.1,
+        "expected_pts": 20.1,
+        "delta_pts": 0.0,
         "ml": {
-          "proj": 21.9,
-          "week": 4.6,
-          "call": "good",
-          "avg": 18.9,
+          "proj": 17.1,
+          "week": -0.9,
+          "call": "normal",
+          "avg": 19.8,
           "why": [
             {
               "label": "Vegas line",
-              "pts": 3.8
-            },
-            {
-              "label": "Opposing defense",
-              "pts": 0.4
+              "pts": -0.5
             }
           ]
         }

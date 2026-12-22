@@ -5,14 +5,14 @@
   "team": "LV",
   "last_team": null,
   "bio": {
-    "jersey_number": null,
-    "age": null,
-    "height": null,
-    "weight": null,
-    "college": null,
-    "draft_number": null,
-    "entry_year": null,
-    "headshot_url": null
+    "jersey_number": 15,
+    "age": 23,
+    "height": "6'5\"",
+    "weight": 225,
+    "college": "Indiana",
+    "draft_number": 1,
+    "entry_year": 2026,
+    "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/umygvel2pumkyvxt3jm9"
   },
   "ownership": {
     "kind": "free_agent",
@@ -20,7 +20,7 @@
     "slot": null,
     "waiver_until": null
   },
-  "nfl_status": null,
+  "nfl_status": "Active",
   "out_reason": null,
   "seasons": {
     "2026": {
@@ -227,72 +227,80 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.1558052434456929,
-            "role_avg": 0.13333333333333333,
-            "vs_role": 116.85393258426969,
-            "nfl_avg": 0.1164838337182448,
-            "vs_nfl": 133.7569673595738,
+            "him": 0.1559211699661138,
+            "role_avg": 0.13469601677148846,
+            "vs_role": 115.75781801375297,
+            "nfl_avg": 0.1163929703255546,
+            "vs_nfl": 133.96098538425272,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.2405262405262405,
-            "role_avg": 0.26126126126126126,
-            "vs_role": 92.06349206349206,
-            "nfl_avg": 0.25384615384615383,
-            "vs_nfl": 94.75276141942808,
+            "him": 0.24991394148020646,
+            "role_avg": 0.2714285714285714,
+            "vs_role": 92.0735573874445,
+            "nfl_avg": 0.25483870967741934,
+            "vs_nfl": 98.06749602387849,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.9371635709589172,
-            "role_avg": 0.9772420009013069,
-            "vs_role": 95.89882240986107,
-            "nfl_avg": 0.7595547309833024,
-            "vs_nfl": 123.38328401242218,
+            "him": 0.9373394262861547,
+            "role_avg": 0.9796931407942239,
+            "vs_role": 95.67683872179268,
+            "nfl_avg": 0.7610160064272913,
+            "vs_nfl": 123.16947585460672,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.21893080421728345,
-            "role_avg": 0.24941574398429867,
-            "vs_role": 87.7774597224567,
-            "nfl_avg": 0.1827853388806347,
-            "vs_nfl": 119.77481649130132,
+            "him": 0.2190632338643642,
+            "role_avg": 0.2499822656954732,
+            "vs_role": 87.63150988127519,
+            "nfl_avg": 0.18251563150587857,
+            "vs_nfl": 120.02436835516112,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "DEN",
+        "opponent": "TEN",
         "home": true,
-        "ease_rank": 17,
+        "ease_rank": 1,
         "out_reason": null,
-        "projection": 15.2,
-        "proj_source": "nflverse-est",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null,
+        "projection": 19.4,
+        "proj_source": "FantasyPros",
+        "matchup_mult": 1.157,
+        "matchup_pct": 15.7,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 3,
+        "matchup_def_pct": 17.5,
+        "matchup_vegas_pct": 10.5,
+        "matchup_baseline": 15.2,
+        "expected_pts": 17.6,
+        "delta_pts": 2.4,
         "ml": {
-          "proj": 11.9,
-          "week": 1.6,
+          "proj": 20.2,
+          "week": 7.8,
           "call": "good",
-          "avg": 12.5,
+          "avg": 15.2,
           "why": [
             {
-              "label": "Injury report",
-              "pts": 1.1
+              "label": "Vegas line",
+              "pts": 6.2
             },
             {
-              "label": "Vegas line",
-              "pts": 0.8
+              "label": "Injury report",
+              "pts": 1.0
+            },
+            {
+              "label": "Game setting",
+              "pts": 0.5
+            },
+            {
+              "label": "Opposing defense",
+              "pts": 0.4
             }
           ]
         }
