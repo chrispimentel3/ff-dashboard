@@ -77,10 +77,10 @@ def parse_budgets(page_text: str) -> pd.DataFrame:
 
 def refresh_budgets() -> pd.DataFrame:
     """Scrape the league home page and cache the balances."""
-    from .yahoo import BASE, LeagueSession
+    from .yahoo import BUDGETS_URL, LeagueSession
 
     with LeagueSession() as s:
-        df = parse_budgets(s.get_text(BASE))
+        df = parse_budgets(s.get_text(BUDGETS_URL))
     if not df.empty:
         df.to_csv(FAAB_CSV, index=False)
     return df

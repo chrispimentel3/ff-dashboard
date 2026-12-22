@@ -188,6 +188,17 @@ def daily_due(now) -> bool:
     return now.hour >= DAILY_AT and last != now.date().isoformat()
 
 
+def awake() -> bool:
+    """False while a sleeping Mac is only up for a few seconds of background work (a dark wake:
+    no Graphics capability). The 7 AM run used to start in one and time out page by page
+    (2026-12-12 to 12-22). If pmset can't say, assume awake rather than never refresh."""
+    try:
+        out = subprocess.run(["/usr/bin/pmset", "-g", "systemstate"], capture_output=True, text=True, timeout=20).stdout
+    except (OSError, subprocess.TimeoutExpired):
+        return True
+    return "Capabilities" not in out or "Graphics" in out
+
+
 def daily(now) -> None:
     DAILY_DONE.write_text(now.date().isoformat())       # marked first: a failing run mustn't retry every minute
     log("daily refresh")
@@ -206,6 +217,10 @@ def main() -> int:
             return 0                       # the previous minute's run is still refreshing
         now = dt.datetime.now(ET)
         if daily_due(now):
+            if not awake():
+                return 0                   # try again next minute; runs once the Mac really wakes
+            # no idle sleep until this process exits (closing the lid still sleeps the Mac)
+            subprocess.Popen(["/usr/bin/caffeinate", "-i", "-w", str(os.getpid())])
             try:
                 daily(now)
             except Exception as e:

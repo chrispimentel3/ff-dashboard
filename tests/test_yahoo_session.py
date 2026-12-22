@@ -52,3 +52,10 @@ def test_two_slow_loads_still_fail_the_pull():
     with pytest.raises(PWTimeout):
         s.get("https://football.fantasysports.yahoo.com/f1/1/transactions")
     assert len(s._ctx.pages) == 2 and all(p.closed for p in s._ctx.pages)
+
+
+def test_budgets_come_from_the_standings_tab():
+    """In the playoffs the plain home page opens on the bracket, which has no balances."""
+    from mega.yahoo import BUDGETS_URL
+
+    assert BUDGETS_URL.endswith("?lhst=stand")

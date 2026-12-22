@@ -33,6 +33,10 @@ from .config import DATA, LEAGUE_ID, N_TEAMS, TEAM_BY_SEAT
 STATE = DATA / "yahoo_state.json"
 MANUAL = DATA / "manual"
 BASE = f"https://football.fantasysports.yahoo.com/f1/{LEAGUE_ID}"
+# The home page with its Standings tab open: the table with FAAB balances. From the first
+# playoff week Yahoo opens the plain home page on the bracket, which has no balances
+# (2026-12-15: 0 of 12 teams read, so every pull was rolled back).
+BUDGETS_URL = BASE + "?lhst=stand"
 
 # Players page: status=A (available), pos filter, stat1 selects the stat block.
 #   S_S_2025  -> 2025 full-season totals   |   S_PSP -> preseason proj   |   S_PW_<n> -> week n proj
@@ -527,7 +531,7 @@ def pull(manual: bool = False, fa_pages: int = 4) -> dict[str, pd.DataFrame]:
             # does, and this repo is public, which is why budgets are not read from there.
             from . import faab as _faab
 
-            out["faab"] = _faab.parse_budgets(s.get_text(BASE))
+            out["faab"] = _faab.parse_budgets(s.get_text(BUDGETS_URL))
             out["faab_bids"] = _faab.parse_bids(s.get_text(BASE + "?transactionsfilter=faab"))
 
     if "faab_bids" in out:
