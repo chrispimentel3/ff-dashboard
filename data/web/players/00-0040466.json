@@ -15,10 +15,10 @@
     "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctackzywfc6vahyqwo4f"
   },
   "ownership": {
-    "kind": "free_agent",
+    "kind": "waivers",
     "team": null,
     "slot": null,
-    "waiver_until": null
+    "waiver_until": "Dec 23"
   },
   "nfl_status": "Active",
   "out_reason": null,
@@ -329,8 +329,8 @@
             "him": 0.12534404966800194,
             "role_avg": 0.1303864660982904,
             "vs_role": 96.13271485823743,
-            "nfl_avg": 0.08261291795389634,
-            "vs_nfl": 151.7245156961439,
+            "nfl_avg": 0.08277458614245979,
+            "vs_nfl": 151.42818044692808,
             "fmt": "{:.1%}"
           }
         ]
@@ -343,24 +343,28 @@
         "out_reason": null,
         "projection": 8.1,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.974,
-        "matchup_pct": -2.6,
+        "matchup_mult": 0.983,
+        "matchup_pct": -1.7,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 23,
         "matchup_def_pct": -4.5,
-        "matchup_vegas_pct": 0.1,
+        "matchup_vegas_pct": 1.0,
         "matchup_baseline": 8.1,
-        "expected_pts": 7.9,
-        "delta_pts": -0.2,
+        "expected_pts": 8.0,
+        "delta_pts": -0.1,
         "ml": {
-          "proj": 5.3,
-          "week": -0.9,
+          "proj": 5.4,
+          "week": -0.7,
           "call": "normal",
           "avg": 6.6,
           "why": [
             {
               "label": "Teammates out",
               "pts": -0.8
+            },
+            {
+              "label": "Vegas line",
+              "pts": 0.4
             },
             {
               "label": "Opposing defense",
