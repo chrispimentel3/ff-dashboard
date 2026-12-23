@@ -15,10 +15,10 @@
     "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fyay8vruj0cqmhopufzk"
   },
   "ownership": {
-    "kind": "waivers",
+    "kind": "free_agent",
     "team": null,
     "slot": null,
-    "waiver_until": "Dec 23"
+    "waiver_until": null
   },
   "nfl_status": "Active",
   "out_reason": null,
@@ -357,14 +357,18 @@
         "expected_pts": 14.7,
         "delta_pts": -0.8,
         "ml": {
-          "proj": 14.0,
-          "week": -1.6,
-          "call": "bad",
+          "proj": 14.6,
+          "week": -1.0,
+          "call": "normal",
           "avg": 15.5,
           "why": [
             {
               "label": "Vegas line",
               "pts": -1.7
+            },
+            {
+              "label": "Teammates out",
+              "pts": 0.4
             },
             {
               "label": "Game setting",
