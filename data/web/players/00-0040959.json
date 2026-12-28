@@ -24,13 +24,13 @@
   "out_reason": null,
   "seasons": {
     "2026": {
-      "games": 6,
-      "pts_pg": 0.5166666666666667,
-      "xfp_pg": 0.5998333333333333,
-      "vs_exp_pg": -0.08316666666666661,
+      "games": 7,
+      "pts_pg": 0.44285714285714295,
+      "xfp_pg": 0.5141428571428571,
+      "vs_exp_pg": -0.07128571428571424,
       "usage_label": "Carry share",
-      "usage_value": 0.048484848484848485,
-      "usage_fmt": "5%",
+      "usage_value": 0.04081632653061224,
+      "usage_fmt": "4%",
       "ranks": {
         "pts_pg": null,
         "xfp_pg": null,
@@ -39,13 +39,13 @@
       "card": [
         {
           "stat": "Pts/game",
-          "value_fmt": "0.5",
+          "value_fmt": "0.4",
           "pos_rank": "\u2014",
           "means": "Half-PPR fantasy points per game."
         },
         {
           "stat": "Expected pts/g",
-          "value_fmt": "0.6",
+          "value_fmt": "0.5",
           "pos_rank": "\u2014",
           "means": "What his touches should score."
         },
@@ -57,13 +57,13 @@
         },
         {
           "stat": "Carry share",
-          "value_fmt": "5%",
+          "value_fmt": "4%",
           "pos_rank": "\u2014",
           "means": "His share of his team's carries."
         },
         {
           "stat": "Carries/g",
-          "value_fmt": "1.3",
+          "value_fmt": "1.1",
           "pos_rank": "\u2014",
           "means": ""
         },
@@ -206,6 +206,22 @@
           "half_ppr": 0.0,
           "xfp": null,
           "vs_exp": null
+        },
+        {
+          "week": 16,
+          "game": "vs SF",
+          "snap_pct": 0.0,
+          "carries": 0,
+          "rushing_yards": 0,
+          "rushing_tds": 0,
+          "targets": 0,
+          "tgt_pct": 0.0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "receiving_tds": 0,
+          "half_ppr": 0.0,
+          "xfp": null,
+          "vs_exp": null
         }
       ],
       "role": {
@@ -215,47 +231,29 @@
         "rows": [
           {
             "metric": "target share",
-            "him": 0.0035779391239516324,
-            "role_avg": 0.022734161867232493,
-            "vs_role": 15.738161559888582,
-            "nfl_avg": 0.05363382250174703,
-            "vs_nfl": 6.671050014820568,
+            "him": 0.0035700338310728093,
+            "role_avg": 0.022052067381316997,
+            "vs_role": 16.189111747851005,
+            "nfl_avg": 0.0527264271596326,
+            "vs_nfl": 6.770862399351099,
             "fmt": "{:.1%}"
           },
           {
-            "metric": "1D per touch",
-            "him": 0.20117350231766706,
-            "role_avg": 0.20966183574879227,
-            "vs_role": 95.95141700404858,
-            "nfl_avg": 0.23036534675125794,
-            "vs_nfl": 87.32802270598823,
-            "fmt": "{:.3f}"
-          },
-          {
             "metric": "carry share",
-            "him": 0.0505175226852393,
-            "role_avg": 0.09829204841081325,
-            "vs_role": 51.395330041450016,
-            "nfl_avg": 0.2506172839506173,
-            "vs_nfl": 20.157238115785137,
+            "him": 0.008283894388329608,
+            "role_avg": 0.09346733668341708,
+            "vs_role": 8.862876254180602,
+            "nfl_avg": 0.2476019951400435,
+            "vs_nfl": 3.3456492883444837,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.06349343361865205,
-            "role_avg": 0.1613056945437217,
-            "vs_role": 39.362177385152535,
-            "nfl_avg": 0.31617989215230063,
-            "vs_nfl": 20.081426806252406,
-            "fmt": "{:.1%}"
-          },
-          {
-            "metric": "xFP share",
-            "him": 0.013749416641147533,
-            "role_avg": 0.032568521878053536,
-            "vs_role": 42.21688872657327,
-            "nfl_avg": 0.0817266914287147,
-            "vs_nfl": 16.82365503948037,
+            "him": 0.019874643921767254,
+            "role_avg": 0.1586856246136288,
+            "vs_role": 12.524539617346226,
+            "nfl_avg": 0.3138026487190621,
+            "vs_nfl": 6.333485075060795,
             "fmt": "{:.1%}"
           }
         ]
@@ -266,17 +264,17 @@
         "home": true,
         "ease_rank": 30,
         "out_reason": null,
-        "projection": 1.6,
+        "projection": 1.4,
         "proj_source": "nflverse-est",
-        "matchup_mult": 0.941,
-        "matchup_pct": -5.9,
-        "matchup_basis": "defense+vegas",
-        "matchup_def_rank": 25,
-        "matchup_def_pct": -4.9,
-        "matchup_vegas_pct": -3.1,
-        "matchup_baseline": 1.6,
-        "expected_pts": 1.5,
-        "delta_pts": -0.1
+        "matchup_mult": null,
+        "matchup_pct": null,
+        "matchup_basis": null,
+        "matchup_def_rank": null,
+        "matchup_def_pct": null,
+        "matchup_vegas_pct": null,
+        "matchup_baseline": null,
+        "expected_pts": null,
+        "delta_pts": null
       }
     }
   }

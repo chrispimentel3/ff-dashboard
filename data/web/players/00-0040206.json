@@ -26,8 +26,8 @@
     "2026": {
       "games": 1,
       "pts_pg": 0.48,
-      "xfp_pg": null,
-      "vs_exp_pg": null,
+      "xfp_pg": 0.5107999999999999,
+      "vs_exp_pg": -0.03079999999999994,
       "usage_label": "Pass att/g",
       "usage_value": 2.0,
       "usage_fmt": "2.0",
@@ -45,7 +45,7 @@
         },
         {
           "stat": "Expected pts/g",
-          "value_fmt": "\u2014",
+          "value_fmt": "0.5",
           "pos_rank": "\u2014",
           "means": "What his volume should score."
         },
@@ -131,8 +131,8 @@
           "rushing_yards": 0,
           "rushing_tds": 0,
           "half_ppr": 0.48,
-          "xfp": null,
-          "vs_exp": null
+          "xfp": 0.5107999999999999,
+          "vs_exp": -0.03079999999999994
         }
       ],
       "role": {
@@ -142,20 +142,29 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.02912248211975732,
-            "role_avg": 0.10879719735305567,
-            "vs_role": 26.767676767676765,
-            "nfl_avg": 0.11509353134370984,
-            "vs_nfl": 25.303317901322643,
+            "him": 0.026864531815969636,
+            "role_avg": 0.10036183584079222,
+            "vs_role": 26.767676767676768,
+            "nfl_avg": 0.11264656616415411,
+            "vs_nfl": 23.84851374592397,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.2274347750578317,
-            "role_avg": 0.6760397373295167,
-            "vs_role": 33.642219902078764,
-            "nfl_avg": 0.7580051527419949,
-            "vs_nfl": 30.004383774320402,
+            "him": 0.22920897689416211,
+            "role_avg": 0.683531746031746,
+            "vs_role": 33.53304045127945,
+            "nfl_avg": 0.7611742766047044,
+            "vs_nfl": 30.112548983732367,
+            "fmt": "{:.1%}"
+          },
+          {
+            "metric": "xFP share",
+            "him": 0.07593412381823365,
+            "role_avg": 0.15328403305759092,
+            "vs_role": 49.5381823556953,
+            "nfl_avg": 0.1826646726847784,
+            "vs_nfl": 41.57022959183355,
             "fmt": "{:.1%}"
           }
         ]
@@ -164,7 +173,7 @@
         "bye": false,
         "opponent": "CIN",
         "home": true,
-        "ease_rank": 11,
+        "ease_rank": 10,
         "out_reason": null,
         "projection": 6.3,
         "proj_source": "nflverse-est",

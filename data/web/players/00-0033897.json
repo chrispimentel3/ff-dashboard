@@ -26,8 +26,8 @@
     "2026": {
       "games": 1,
       "pts_pg": 2.2,
-      "xfp_pg": null,
-      "vs_exp_pg": null,
+      "xfp_pg": 3.701,
+      "vs_exp_pg": -1.501,
       "usage_label": "Carry share",
       "usage_value": 0.1891891891891892,
       "usage_fmt": "19%",
@@ -45,7 +45,7 @@
         },
         {
           "stat": "Expected pts/g",
-          "value_fmt": "\u2014",
+          "value_fmt": "3.7",
           "pos_rank": "\u2014",
           "means": "What his touches should score."
         },
@@ -124,58 +124,67 @@
           "receiving_yards": 4,
           "receiving_tds": 0,
           "half_ppr": 2.2,
-          "xfp": null,
-          "vs_exp": null
+          "xfp": 3.701,
+          "vs_exp": -1.501
         }
       ],
       "role": {
-        "headline": "Backup RB",
+        "headline": "Backup RB \u00b7 playing up",
         "from_usage": true,
         "games": 1,
         "rows": [
           {
             "metric": "target share",
-            "him": 0.033197194258759964,
-            "role_avg": 0.022734161867232493,
-            "vs_role": 146.0233918128655,
-            "nfl_avg": 0.05363382250174703,
-            "vs_nfl": 61.89600649418307,
+            "him": 0.032859138658284305,
+            "role_avg": 0.022052067381316997,
+            "vs_role": 149.00706627680316,
+            "nfl_avg": 0.0527264271596326,
+            "vs_nfl": 62.32005547958177,
             "fmt": "{:.1%}"
           },
           {
             "metric": "1D per target",
-            "him": 0.18629722921914357,
-            "role_avg": 0.19111111111111112,
-            "vs_role": 97.48110831234256,
-            "nfl_avg": 0.256243213897937,
-            "vs_nfl": 72.70328309780984,
+            "him": 0.20308564231738038,
+            "role_avg": 0.20833333333333334,
+            "vs_role": 97.48110831234258,
+            "nfl_avg": 0.25248070562293273,
+            "vs_nfl": 80.43610374753888,
             "fmt": "{:.3f}"
           },
           {
             "metric": "1D per touch",
-            "him": 0.19640258921922438,
-            "role_avg": 0.20966183574879227,
+            "him": 0.1931654975133236,
+            "role_avg": 0.2062062062062062,
             "vs_role": 93.67588932806325,
-            "nfl_avg": 0.23036534675125794,
-            "vs_nfl": 85.25700240466045,
+            "nfl_avg": 0.22659667541557305,
+            "vs_nfl": 85.24639523464435,
             "fmt": "{:.3f}"
           },
           {
             "metric": "carry share",
-            "him": 0.16894738893181974,
-            "role_avg": 0.09829204841081325,
-            "vs_role": 171.88306853236114,
-            "nfl_avg": 0.2506172839506173,
-            "vs_nfl": 67.41250494323842,
+            "him": 0.16787297833706347,
+            "role_avg": 0.09346733668341708,
+            "vs_role": 179.6060359627722,
+            "nfl_avg": 0.2476019951400435,
+            "vs_nfl": 67.79952570338322,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.16129422569040347,
-            "role_avg": 0.1613056945437217,
-            "vs_role": 99.99288998857067,
-            "nfl_avg": 0.31617989215230063,
-            "vs_nfl": 51.01343560858376,
+            "him": 0.16062896124365306,
+            "role_avg": 0.1586856246136288,
+            "vs_role": 101.2246456695469,
+            "nfl_avg": 0.3138026487190621,
+            "vs_nfl": 51.187892103313395,
+            "fmt": "{:.1%}"
+          },
+          {
+            "metric": "xFP share",
+            "him": 0.046092625488188745,
+            "role_avg": 0.030993514949701532,
+            "vs_role": 148.71699954971584,
+            "nfl_avg": 0.0813245473611929,
+            "vs_nfl": 56.67738337783062,
             "fmt": "{:.1%}"
           }
         ]
@@ -186,7 +195,7 @@
         "home": true,
         "ease_rank": 31,
         "out_reason": null,
-        "projection": 4.2,
+        "projection": 4.3,
         "proj_source": "nflverse-est",
         "matchup_mult": null,
         "matchup_pct": null,
