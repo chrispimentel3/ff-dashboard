@@ -282,8 +282,8 @@
             "him": 0.11218409190053803,
             "role_avg": 0.10695652173913044,
             "vs_role": 104.88756559806401,
-            "nfl_avg": 0.0527264271596326,
-            "vs_nfl": 212.76634496946585,
+            "nfl_avg": 0.05262545792870849,
+            "vs_nfl": 213.17456667553068,
             "fmt": "{:.1%}"
           },
           {
@@ -291,8 +291,8 @@
             "him": 0.31584629729597097,
             "role_avg": 0.2764227642276423,
             "vs_role": 114.26204284530715,
-            "nfl_avg": 0.25248070562293273,
-            "vs_nfl": 125.09720159277104,
+            "nfl_avg": 0.2541436464088398,
+            "vs_nfl": 124.27865176211031,
             "fmt": "{:.3f}"
           },
           {
@@ -300,8 +300,8 @@
             "him": 0.2460483717387164,
             "role_avg": 0.24719101123595505,
             "vs_role": 99.537750385208,
-            "nfl_avg": 0.22659667541557305,
-            "vs_nfl": 108.58428142754937,
+            "nfl_avg": 0.22640683161813005,
+            "vs_nfl": 108.67533014803848,
             "fmt": "{:.3f}"
           },
           {
@@ -309,8 +309,8 @@
             "him": 0.16511656323171703,
             "role_avg": 0.16226783968719452,
             "vs_role": 101.75556878677502,
-            "nfl_avg": 0.2476019951400435,
-            "vs_nfl": 66.6862814002477,
+            "nfl_avg": 0.24740816587738385,
+            "vs_nfl": 66.73852604911563,
             "fmt": "{:.1%}"
           },
           {
@@ -318,8 +318,8 @@
             "him": 0.20068027210884357,
             "role_avg": 0.1836734693877551,
             "vs_role": 109.25925925925927,
-            "nfl_avg": 0.39412484700122397,
-            "vs_nfl": 50.91794481767863,
+            "nfl_avg": 0.39195979899497485,
+            "vs_nfl": 51.19919762776907,
             "fmt": "{:.1%}"
           },
           {
@@ -327,8 +327,8 @@
             "him": 0.3551938656323632,
             "role_avg": 0.35807504078303426,
             "vs_role": 99.19537113104268,
-            "nfl_avg": 0.3138026487190621,
-            "vs_nfl": 113.1902063549366,
+            "nfl_avg": 0.31270871229603886,
+            "vs_nfl": 113.58617514183744,
             "fmt": "{:.1%}"
           },
           {
@@ -336,29 +336,49 @@
             "him": 0.09063940123723528,
             "role_avg": 0.08569266701411006,
             "vs_role": 105.77264589315524,
-            "nfl_avg": 0.0813245473611929,
-            "vs_nfl": 111.45392649364724,
+            "nfl_avg": 0.08091970709745655,
+            "vs_nfl": 112.01152906803371,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "MIA",
-        "home": false,
-        "ease_rank": 9,
+        "opponent": "KC",
+        "home": true,
+        "ease_rank": 28,
         "out_reason": null,
-        "projection": 5.7,
-        "proj_source": "nflverse-est",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null
+        "projection": 3.4,
+        "proj_source": "ffanalytics",
+        "matchup_mult": 0.893,
+        "matchup_pct": -10.7,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 30,
+        "matchup_def_pct": -12.3,
+        "matchup_vegas_pct": -3.6,
+        "matchup_baseline": 5.7,
+        "expected_pts": 5.1,
+        "delta_pts": -0.6,
+        "ml": {
+          "proj": 1.4,
+          "week": -3.1,
+          "call": "bad",
+          "avg": 5.3,
+          "why": [
+            {
+              "label": "Injury report",
+              "pts": -2.0
+            },
+            {
+              "label": "Teammates out",
+              "pts": -0.6
+            },
+            {
+              "label": "Vegas line",
+              "pts": -0.4
+            }
+          ]
+        }
       }
     },
     "2025": {

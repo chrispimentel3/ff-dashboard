@@ -26,14 +26,14 @@
     "2026": {
       "games": 14,
       "pts_pg": 17.60857142857143,
-      "xfp_pg": 18.82991428571429,
-      "vs_exp_pg": -1.221342857142858,
+      "xfp_pg": 18.827414285714287,
+      "vs_exp_pg": -1.2188428571428562,
       "usage_label": "Pass att/g",
       "usage_value": 30.5,
       "usage_fmt": "30.5",
       "ranks": {
         "pts_pg": "#12 of 32",
-        "xfp_pg": "#11 of 32",
+        "xfp_pg": "#10 of 32",
         "att_pg": "#18 of 32"
       },
       "card": [
@@ -46,7 +46,7 @@
         {
           "stat": "Expected pts/g",
           "value_fmt": "18.8",
-          "pos_rank": "#11 of 32",
+          "pos_rank": "#10 of 32",
           "means": "What his volume should score."
         },
         {
@@ -76,7 +76,7 @@
         {
           "stat": "CPOE",
           "value_fmt": "+1.2",
-          "pos_rank": "#12 of 32",
+          "pos_rank": "#13 of 32",
           "means": "Completion % over expected, given throw difficulty. Plus is accurate."
         },
         {
@@ -352,8 +352,8 @@
           "rushing_yards": 20,
           "rushing_tds": 0,
           "half_ppr": 14.64,
-          "xfp": 18.33,
-          "vs_exp": -3.6899999999999977
+          "xfp": 18.294999999999995,
+          "vs_exp": -3.654999999999994
         }
       ],
       "role": {
@@ -363,76 +363,68 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.15203335774950633,
-            "role_avg": 0.14636696288552012,
-            "vs_role": 103.87136191957343,
-            "nfl_avg": 0.11264656616415411,
-            "vs_nfl": 134.96492873822345,
+            "him": 0.1520055818307265,
+            "role_avg": 0.14602998334258746,
+            "vs_role": 104.09203531450129,
+            "nfl_avg": 0.11207499650202882,
+            "vs_nfl": 135.6284511041451,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.20861856132869483,
-            "role_avg": 0.30597014925373134,
-            "vs_role": 68.18265175132953,
-            "nfl_avg": 0.26644736842105265,
-            "vs_nfl": 78.29634894311509,
+            "him": 0.20567165946361968,
+            "role_avg": 0.2992125984251969,
+            "vs_role": 68.73763355757815,
+            "nfl_avg": 0.2651006711409396,
+            "vs_nfl": 77.5824740761502,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.9975765246593589,
-            "role_avg": 0.9686326485531257,
-            "vs_role": 102.98811692435389,
-            "nfl_avg": 0.7611742766047044,
-            "vs_nfl": 131.05757187554352,
+            "him": 0.997617181751917,
+            "role_avg": 0.9691588785046729,
+            "vs_role": 102.93639194547264,
+            "nfl_avg": 0.7610997473228251,
+            "vs_nfl": 131.07574733286194,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.25264265185960233,
-            "role_avg": 0.25467315909538313,
-            "vs_role": 99.20270073101017,
-            "nfl_avg": 0.1826646726847784,
-            "vs_nfl": 138.309530872225,
+            "him": 0.25271741607821174,
+            "role_avg": 0.25545058763329037,
+            "vs_role": 98.93005861509224,
+            "nfl_avg": 0.18240555838569084,
+            "vs_nfl": 138.54699292871803,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "DAL",
-        "home": false,
-        "ease_rank": 5,
+        "opponent": "WAS",
+        "home": true,
+        "ease_rank": 8,
         "out_reason": null,
-        "projection": 21.4,
-        "proj_source": "FantasyPros",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null,
+        "projection": 19.4,
+        "proj_source": "ffanalytics",
+        "matchup_mult": 1.063,
+        "matchup_pct": 6.3,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 5,
+        "matchup_def_pct": 15.2,
+        "matchup_vegas_pct": 2.1,
+        "matchup_baseline": 17.2,
+        "expected_pts": 18.3,
+        "delta_pts": 1.1,
         "ml": {
-          "proj": 21.2,
-          "week": 3.7,
+          "proj": 19.8,
+          "week": 1.3,
           "call": "good",
-          "avg": 17.8,
+          "avg": 17.6,
           "why": [
             {
               "label": "Vegas line",
-              "pts": 5.0
-            },
-            {
-              "label": "Injury report",
-              "pts": -1.1
-            },
-            {
-              "label": "Opposing defense",
-              "pts": -0.3
+              "pts": 0.7
             }
           ]
         }

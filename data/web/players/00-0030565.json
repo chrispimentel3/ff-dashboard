@@ -94,7 +94,7 @@
         {
           "stat": "Carries/g",
           "value_fmt": "2.1",
-          "pos_rank": "#27 of 32",
+          "pos_rank": "#26 of 32",
           "means": "Rushing volume \u2014 the fantasy QB cheat code."
         },
         {
@@ -380,65 +380,78 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.05426537994557468,
-            "role_avg": 0.10036183584079222,
-            "vs_role": 54.06973626076141,
-            "nfl_avg": 0.11264656616415411,
-            "vs_nfl": 48.173132829008296,
+            "him": 0.05428493599571811,
+            "role_avg": 0.10063598952487841,
+            "vs_role": 53.94187134444406,
+            "nfl_avg": 0.11207499650202882,
+            "vs_nfl": 48.43625937096097,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.22958309537407195,
-            "role_avg": 0.23529411764705882,
-            "vs_role": 97.57281553398059,
-            "nfl_avg": 0.26644736842105265,
-            "vs_nfl": 86.16451974533071,
+            "him": 0.23210128882075734,
+            "role_avg": 0.23976608187134502,
+            "vs_role": 96.80322045938904,
+            "nfl_avg": 0.2651006711409396,
+            "vs_nfl": 87.55213173238694,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.7263241305570004,
-            "role_avg": 0.683531746031746,
-            "vs_role": 106.26048238047262,
-            "nfl_avg": 0.7611742766047044,
-            "vs_nfl": 95.42152866710676,
+            "him": 0.7267024471008348,
+            "role_avg": 0.6889483065953654,
+            "vs_role": 105.4799670953605,
+            "nfl_avg": 0.7610997473228251,
+            "vs_nfl": 95.48057920883785,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.15466124701252412,
-            "role_avg": 0.15328403305759092,
-            "vs_role": 100.89847189394851,
-            "nfl_avg": 0.1826646726847784,
-            "vs_nfl": 84.66949013147202,
+            "him": 0.15497714671797816,
+            "role_avg": 0.15479206641893725,
+            "vs_role": 100.11956704456674,
+            "nfl_avg": 0.18240555838569084,
+            "vs_nfl": 84.96295183630525,
             "fmt": "{:.1%}"
           }
         ]
       },
       "this_week": {
         "bye": false,
-        "opponent": "NE",
+        "opponent": "MIN",
         "home": true,
-        "ease_rank": 22,
+        "ease_rank": 32,
         "out_reason": null,
         "projection": 12.4,
-        "proj_source": "nflverse-est",
-        "matchup_mult": null,
-        "matchup_pct": null,
-        "matchup_basis": null,
-        "matchup_def_rank": null,
-        "matchup_def_pct": null,
-        "matchup_vegas_pct": null,
-        "matchup_baseline": null,
-        "expected_pts": null,
-        "delta_pts": null,
+        "proj_source": "ffanalytics",
+        "matchup_mult": 0.831,
+        "matchup_pct": -16.9,
+        "matchup_basis": "defense+vegas",
+        "matchup_def_rank": 32,
+        "matchup_def_pct": -29.8,
+        "matchup_vegas_pct": -8.0,
+        "matchup_baseline": 12.4,
+        "expected_pts": 10.3,
+        "delta_pts": -2.1,
         "ml": {
-          "proj": 14.6,
-          "week": -0.0,
-          "call": "normal",
-          "avg": 14.2,
-          "why": []
+          "proj": 7.9,
+          "week": -3.8,
+          "call": "bad",
+          "avg": 13.6,
+          "why": [
+            {
+              "label": "Vegas line",
+              "pts": -3.4
+            },
+            {
+              "label": "Opposing defense",
+              "pts": -0.4
+            },
+            {
+              "label": "Quarterback",
+              "pts": -0.3
+            }
+          ]
         }
       }
     },
