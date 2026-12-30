@@ -366,8 +366,8 @@
             "him": 0.329051906779661,
             "role_avg": 0.3813559322033898,
             "vs_role": 86.28472222222223,
-            "nfl_avg": 0.39195979899497485,
-            "vs_nfl": 83.9504223707084,
+            "nfl_avg": 0.39424280350438046,
+            "vs_nfl": 83.464277306968,
             "fmt": "{:.1%}"
           },
           {
@@ -390,11 +390,11 @@
           },
           {
             "metric": "xFP share",
-            "him": 0.08695049006048315,
-            "role_avg": 0.12460126069461804,
-            "vs_role": 69.78299382827902,
-            "nfl_avg": 0.08091970709745655,
-            "vs_nfl": 107.45279880433002,
+            "him": 0.08685913734733834,
+            "role_avg": 0.12416876343099037,
+            "vs_role": 69.95248639615573,
+            "nfl_avg": 0.08119260401774696,
+            "vs_nfl": 106.97912500546576,
             "fmt": "{:.1%}"
           }
         ]
@@ -407,28 +407,28 @@
         "out_reason": null,
         "projection": 5.4,
         "proj_source": "ffanalytics",
-        "matchup_mult": 1.02,
-        "matchup_pct": 2.0,
+        "matchup_mult": 1.003,
+        "matchup_pct": 0.3,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 17,
         "matchup_def_pct": -0.2,
-        "matchup_vegas_pct": 2.1,
+        "matchup_vegas_pct": 0.4,
         "matchup_baseline": 8.0,
-        "expected_pts": 8.2,
-        "delta_pts": 0.2,
+        "expected_pts": 8.1,
+        "delta_pts": 0.0,
         "ml": {
           "proj": 8.1,
-          "week": -0.1,
+          "week": -0.2,
           "call": "normal",
           "avg": 6.5,
           "why": [
             {
-              "label": "Vegas line",
-              "pts": 1.1
+              "label": "Teammates out",
+              "pts": -0.8
             },
             {
-              "label": "Teammates out",
-              "pts": -1.1
+              "label": "Vegas line",
+              "pts": 0.7
             }
           ]
         }

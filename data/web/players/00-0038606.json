@@ -76,7 +76,7 @@
         {
           "stat": "Targets per route (est.)",
           "value_fmt": "32.8%",
-          "pos_rank": "#6 of 137",
+          "pos_rank": "#4 of 137",
           "means": "How often he's thrown to when he's actually in a route. Around 20%+ is a featured receiver. This is what separates a real role from empty snaps."
         },
         {
@@ -362,11 +362,11 @@
           },
           {
             "metric": "air-yards share",
-            "him": 0.4180161066248589,
-            "role_avg": 0.3298394502675829,
-            "vs_role": 126.73320498374058,
-            "nfl_avg": 0.1494521921266045,
-            "vs_nfl": 279.6988794053603,
+            "him": 0.4171421939558342,
+            "role_avg": 0.32343808222581044,
+            "vs_role": 128.97126741699006,
+            "nfl_avg": 0.14796876938619968,
+            "vs_nfl": 281.9123222327339,
             "fmt": "{:.1%}"
           },
           {
@@ -380,20 +380,20 @@
           },
           {
             "metric": "TPRR (est.)",
-            "him": 0.35366852077686,
-            "role_avg": 0.2953204416661798,
-            "vs_role": 119.75754837067284,
-            "nfl_avg": 0.20417200316102135,
-            "vs_nfl": 173.22087029627534,
+            "him": 0.3524543487951168,
+            "role_avg": 0.29198387301733997,
+            "vs_role": 120.71021085955171,
+            "nfl_avg": 0.20241547786127143,
+            "vs_nfl": 174.1242085433194,
             "fmt": "{:.3f}"
           },
           {
             "metric": "1D/RR (est.)",
-            "him": 0.12953105038904356,
-            "role_avg": 0.12180872816498217,
-            "vs_role": 106.33971172706278,
-            "nfl_avg": 0.0796386625609723,
-            "vs_nfl": 162.64845016686846,
+            "him": 0.12918125661197316,
+            "role_avg": 0.12043251735730047,
+            "vs_role": 107.26443276836673,
+            "nfl_avg": 0.0789535180580001,
+            "vs_nfl": 163.61684670855985,
             "fmt": "{:.3f}"
           },
           {
@@ -434,11 +434,11 @@
           },
           {
             "metric": "xFP share",
-            "him": 0.19992219796684949,
-            "role_avg": 0.15827010812243658,
-            "vs_role": 126.31709192502173,
-            "nfl_avg": 0.06900861264782038,
-            "vs_nfl": 289.70615448702836,
+            "him": 0.19998661401700113,
+            "role_avg": 0.15860057744019135,
+            "vs_role": 126.09450560948717,
+            "nfl_avg": 0.06922461970723577,
+            "vs_nfl": 288.8952151167937,
             "fmt": "{:.1%}"
           }
         ]
@@ -451,21 +451,26 @@
         "out_reason": null,
         "projection": 14.7,
         "proj_source": "ffanalytics",
-        "matchup_mult": 1.033,
-        "matchup_pct": 3.3,
+        "matchup_mult": 1.019,
+        "matchup_pct": 1.9,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 8,
         "matchup_def_pct": 4.5,
-        "matchup_vegas_pct": 1.7,
+        "matchup_vegas_pct": 0.3,
         "matchup_baseline": 9.9,
-        "expected_pts": 10.2,
-        "delta_pts": 0.3,
+        "expected_pts": 10.1,
+        "delta_pts": 0.2,
         "ml": {
-          "proj": 11.5,
-          "week": 0.2,
+          "proj": 11.8,
+          "week": 0.5,
           "call": "normal",
           "avg": 11.7,
-          "why": []
+          "why": [
+            {
+              "label": "Teammates out",
+              "pts": 0.6
+            }
+          ]
         }
       }
     },
