@@ -87,7 +87,7 @@
         },
         {
           "stat": "Air-yards share",
-          "value_fmt": "40.5%",
+          "value_fmt": "40.6%",
           "pos_rank": "#6 of 149",
           "means": "Share of the team's downfield targets."
         },
@@ -390,8 +390,8 @@
             "him": 0.3218435598938771,
             "role_avg": 0.2608359133126935,
             "vs_role": 123.38928171599086,
-            "nfl_avg": 0.11042334475516746,
-            "vs_nfl": 291.4633319679586,
+            "nfl_avg": 0.11041114058355438,
+            "vs_nfl": 291.49554854052053,
             "fmt": "{:.1%}"
           },
           {
@@ -399,8 +399,8 @@
             "him": 0.4675822382243502,
             "role_avg": 0.32343808222581044,
             "vs_role": 144.56622887650707,
-            "nfl_avg": 0.14796876938619968,
-            "vs_nfl": 316.0006264591934,
+            "nfl_avg": 0.14799535617433843,
+            "vs_nfl": 315.9438581799409,
             "fmt": "{:.1%}"
           },
           {
@@ -414,20 +414,20 @@
           },
           {
             "metric": "TPRR (est.)",
-            "him": 0.33531455715942576,
-            "role_avg": 0.29198387301733997,
-            "vs_role": 114.84009500055934,
-            "nfl_avg": 0.20241547786127143,
-            "vs_nfl": 165.6565795770019,
+            "him": 0.3353065387324197,
+            "role_avg": 0.29196110650660306,
+            "vs_role": 114.84630358627456,
+            "nfl_avg": 0.20237119347010213,
+            "vs_nfl": 165.68886756205112,
             "fmt": "{:.3f}"
           },
           {
             "metric": "1D/RR (est.)",
-            "him": 0.12434002356057568,
-            "role_avg": 0.12043251735730047,
-            "vs_role": 103.24456076234159,
-            "nfl_avg": 0.0789535180580001,
-            "vs_nfl": 157.48509581198667,
+            "him": 0.12433772624885041,
+            "role_avg": 0.12042312701607663,
+            "vs_role": 103.25070385545725,
+            "nfl_avg": 0.07893624463348328,
+            "vs_nfl": 157.51664755040636,
             "fmt": "{:.3f}"
           },
           {
@@ -435,8 +435,8 @@
             "him": 12.483274885352035,
             "role_avg": 10.302670623145401,
             "vs_role": 121.16542731462083,
-            "nfl_avg": 11.142142142142141,
-            "vs_nfl": 112.03657901775836,
+            "nfl_avg": 11.144144144144144,
+            "vs_nfl": 112.01645208359545,
             "fmt": "{:.1f}"
           },
           {
@@ -485,28 +485,32 @@
         "out_reason": null,
         "projection": 15.5,
         "proj_source": "ffanalytics",
-        "matchup_mult": 1.01,
-        "matchup_pct": 1.0,
+        "matchup_mult": 1.008,
+        "matchup_pct": 0.8,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 18,
         "matchup_def_pct": -2.1,
-        "matchup_vegas_pct": 1.8,
+        "matchup_vegas_pct": 1.6,
         "matchup_baseline": 14.2,
         "expected_pts": 14.3,
         "delta_pts": 0.1,
         "ml": {
-          "proj": 13.9,
-          "week": -0.1,
-          "call": "normal",
+          "proj": 15.4,
+          "week": 1.3,
+          "call": "good",
           "avg": 13.8,
           "why": [
             {
-              "label": "Vegas line",
-              "pts": 0.4
+              "label": "Teammates out",
+              "pts": 1.2
             },
             {
               "label": "Game setting",
               "pts": -0.4
+            },
+            {
+              "label": "Vegas line",
+              "pts": 0.3
             }
           ]
         }

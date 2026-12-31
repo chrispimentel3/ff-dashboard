@@ -87,14 +87,14 @@
         },
         {
           "stat": "Air-yards share",
-          "value_fmt": "17.9%",
+          "value_fmt": "18.0%",
           "pos_rank": "#71 of 149",
           "means": "Share of the team's downfield targets."
         },
         {
           "stat": "WOPR",
           "value_fmt": "0.36",
-          "pos_rank": "#63 of 149",
+          "pos_rank": "#64 of 149",
           "means": "1.5 \u00d7 target share + 0.7 \u00d7 air-yards share. About 0.5+ is a starter's role."
         },
         {
@@ -407,8 +407,8 @@
             "him": 0.10237115888091046,
             "role_avg": 0.13203098686426407,
             "vs_role": 77.53570681566916,
-            "nfl_avg": 0.11042334475516746,
-            "vs_nfl": 92.70789533489457,
+            "nfl_avg": 0.11041114058355438,
+            "vs_nfl": 92.71814269814593,
             "fmt": "{:.1%}"
           },
           {
@@ -416,8 +416,8 @@
             "him": 0.10721742843217331,
             "role_avg": 0.20135140538163207,
             "vs_role": 53.248909899068444,
-            "nfl_avg": 0.14796876938619968,
-            "vs_nfl": 72.45949863402254,
+            "nfl_avg": 0.14799535617433843,
+            "vs_nfl": 72.4464815678887,
             "fmt": "{:.1%}"
           },
           {
@@ -431,20 +431,20 @@
           },
           {
             "metric": "TPRR (est.)",
-            "him": 0.11185882039125884,
-            "role_avg": 0.1605557193879223,
-            "vs_role": 69.66978243920057,
-            "nfl_avg": 0.20241547786127143,
-            "vs_nfl": 55.261989632987955,
+            "him": 0.11184506154639805,
+            "role_avg": 0.16051364365971107,
+            "vs_role": 69.67947334340597,
+            "nfl_avg": 0.20237119347010213,
+            "vs_nfl": 55.26728366254448,
             "fmt": "{:.3f}"
           },
           {
             "metric": "1D/RR (est.)",
-            "him": 0.03811196019104536,
-            "role_avg": 0.058979652020053085,
-            "vs_role": 64.6188285039174,
-            "nfl_avg": 0.0789535180580001,
-            "vs_nfl": 48.27138945606946,
+            "him": 0.038108490624589826,
+            "role_avg": 0.05896419563009795,
+            "vs_role": 64.62988296093631,
+            "nfl_avg": 0.07893624463348328,
+            "vs_nfl": 48.2775571621568,
             "fmt": "{:.3f}"
           },
           {
@@ -452,8 +452,8 @@
             "him": 11.926323071601521,
             "role_avg": 12.846938775510203,
             "vs_role": 92.83396830952734,
-            "nfl_avg": 11.142142142142141,
-            "vs_nfl": 107.037972765519,
+            "nfl_avg": 11.144144144144144,
+            "vs_nfl": 107.0187438114607,
             "fmt": "{:.1f}"
           },
           {
@@ -502,24 +502,28 @@
         "out_reason": null,
         "projection": 4.8,
         "proj_source": "ffanalytics",
-        "matchup_mult": 1.054,
-        "matchup_pct": 5.4,
+        "matchup_mult": 1.058,
+        "matchup_pct": 5.8,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 6,
         "matchup_def_pct": 6.6,
-        "matchup_vegas_pct": 3.0,
+        "matchup_vegas_pct": 3.3,
         "matchup_baseline": 5.6,
         "expected_pts": 5.9,
         "delta_pts": 0.3,
         "ml": {
-          "proj": 6.6,
-          "week": 0.1,
+          "proj": 6.3,
+          "week": -0.3,
           "call": "normal",
           "avg": 7.6,
           "why": [
             {
+              "label": "Quarterback",
+              "pts": -0.5
+            },
+            {
               "label": "Vegas line",
-              "pts": 0.3
+              "pts": 0.4
             }
           ]
         }

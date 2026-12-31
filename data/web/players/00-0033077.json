@@ -76,7 +76,7 @@
         {
           "stat": "CPOE",
           "value_fmt": "+1.2",
-          "pos_rank": "#14 of 32",
+          "pos_rank": "#12 of 32",
           "means": "Completion % over expected, given throw difficulty. Plus is accurate."
         },
         {
@@ -424,24 +424,28 @@
         "out_reason": null,
         "projection": 20.9,
         "proj_source": "ffanalytics",
-        "matchup_mult": 1.075,
-        "matchup_pct": 7.5,
+        "matchup_mult": 1.072,
+        "matchup_pct": 7.2,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 2,
         "matchup_def_pct": 18.8,
-        "matchup_vegas_pct": 2.3,
+        "matchup_vegas_pct": 2.0,
         "matchup_baseline": 21.1,
-        "expected_pts": 22.7,
-        "delta_pts": 1.6,
+        "expected_pts": 22.6,
+        "delta_pts": 1.5,
         "ml": {
-          "proj": 21.8,
-          "week": 0.9,
+          "proj": 21.3,
+          "week": 0.4,
           "call": "normal",
           "avg": 22.0,
           "why": [
             {
               "label": "Vegas line",
-              "pts": 1.2
+              "pts": 1.0
+            },
+            {
+              "label": "Teammates out",
+              "pts": -0.4
             },
             {
               "label": "Game setting",
