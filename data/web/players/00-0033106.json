@@ -26,8 +26,8 @@
     "2026": {
       "games": 15,
       "pts_pg": 17.98,
-      "xfp_pg": 19.54764,
-      "vs_exp_pg": -1.567640000000002,
+      "xfp_pg": 19.54769333333333,
+      "vs_exp_pg": -1.5676933333333334,
       "usage_label": "Pass att/g",
       "usage_value": 32.53333333333333,
       "usage_fmt": "32.5",
@@ -88,7 +88,7 @@
         {
           "stat": "EPA/dropback",
           "value_fmt": "+0.18",
-          "pos_rank": "#2 of 32",
+          "pos_rank": "#3 of 32",
           "means": "Points added per dropback, sacks included. Above +0.10 is good."
         },
         {
@@ -148,8 +148,8 @@
           "rushing_yards": 7,
           "rushing_tds": 0,
           "half_ppr": 29.779999999999998,
-          "xfp": 22.101799999999997,
-          "vs_exp": 7.6782
+          "xfp": 22.101399999999998,
+          "vs_exp": 7.678599999999999
         },
         {
           "week": 3,
@@ -165,8 +165,8 @@
           "rushing_yards": 6,
           "rushing_tds": 0,
           "half_ppr": 19.36,
-          "xfp": 19.941600000000005,
-          "vs_exp": -0.5816000000000052
+          "xfp": 19.942800000000002,
+          "vs_exp": -0.5828000000000024
         },
         {
           "week": 4,
@@ -380,38 +380,38 @@
         "rows": [
           {
             "metric": "carry share",
-            "him": 0.10971280409827622,
-            "role_avg": 0.14602998334258746,
-            "vs_role": 75.13032706501728,
-            "nfl_avg": 0.11207499650202882,
-            "vs_nfl": 97.89231097258178,
+            "him": 0.10973228172076566,
+            "role_avg": 0.14627363737486096,
+            "vs_role": 75.01849526005195,
+            "nfl_avg": 0.11179602129448024,
+            "vs_nfl": 98.15401339885028,
             "fmt": "{:.1%}"
           },
           {
             "metric": "inside-10 share",
-            "him": 0.30622370833782764,
-            "role_avg": 0.2992125984251969,
-            "vs_role": 102.34318673395818,
-            "nfl_avg": 0.26755852842809363,
-            "vs_nfl": 114.45111099126308,
+            "him": 0.3055678303137428,
+            "role_avg": 0.29838709677419356,
+            "vs_role": 102.40651610514624,
+            "nfl_avg": 0.2668918918918919,
+            "vs_nfl": 114.49123768717452,
             "fmt": "{:.1%}"
           },
           {
             "metric": "snap %",
-            "him": 0.9976430725695348,
-            "role_avg": 0.9691588785046729,
-            "vs_role": 102.9390634184573,
-            "nfl_avg": 0.7610997473228251,
-            "vs_nfl": 131.0791490969157,
+            "him": 0.9977512564492994,
+            "role_avg": 0.9705744978981784,
+            "vs_role": 102.80006930019009,
+            "nfl_avg": 0.7615324472243941,
+            "vs_nfl": 131.01887648856817,
             "fmt": "{:.1%}"
           },
           {
             "metric": "xFP share",
-            "him": 0.2307715302950443,
-            "role_avg": 0.2544712385965767,
-            "vs_role": 90.6866848952213,
-            "nfl_avg": 0.1820139399494375,
-            "vs_nfl": 126.78783304133266,
+            "him": 0.23102777445866363,
+            "role_avg": 0.25568505461917873,
+            "vs_role": 90.3563858289488,
+            "nfl_avg": 0.1824421116162364,
+            "vs_nfl": 126.63072818660763,
             "fmt": "{:.1%}"
           }
         ]
@@ -420,19 +420,19 @@
         "bye": false,
         "opponent": "CHI",
         "home": false,
-        "ease_rank": 9,
+        "ease_rank": 10,
         "out_reason": null,
         "projection": 16.3,
         "proj_source": "ffanalytics",
-        "matchup_mult": 0.973,
-        "matchup_pct": -2.7,
+        "matchup_mult": 0.962,
+        "matchup_pct": -3.8,
         "matchup_basis": "defense+vegas",
         "matchup_def_rank": 3,
-        "matchup_def_pct": 16.3,
-        "matchup_vegas_pct": -6.8,
+        "matchup_def_pct": 16.4,
+        "matchup_vegas_pct": -7.9,
         "matchup_baseline": 17.2,
-        "expected_pts": 16.7,
-        "delta_pts": -0.5,
+        "expected_pts": 16.5,
+        "delta_pts": -0.7,
         "ml": {
           "proj": 17.1,
           "week": -3.6,
@@ -441,11 +441,15 @@
           "why": [
             {
               "label": "Vegas line",
-              "pts": -2.8
+              "pts": -3.3
             },
             {
               "label": "Game setting",
               "pts": -0.7
+            },
+            {
+              "label": "Teammates out",
+              "pts": 0.5
             }
           ]
         }
